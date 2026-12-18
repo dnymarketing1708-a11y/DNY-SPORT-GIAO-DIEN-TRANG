@@ -1,0 +1,132 @@
+/* Homepage palette */
+header.dny-masthead form button { background:#0087ff !important; color:#fff !important }
+.dny-section-rail a span, .intro-cta a:first-child, .collection-cta a {
+  background:#0758c9 !important; color:#fff !important; border-color:#0758c9 !important;
+}
+.dny-section-rail a[aria-current=location] span { background:#10213a !important }
+.line { background:#d82930 !important }
+main #gioi-thieu, main #doi-tac {
+  color:#101317 !important;
+  background:#fff !important;
+  box-shadow:0 0 0 100vmax #fff;
+  clip-path: inset(0 -100vmax);
+}
+main #doi-tac > :is(h2,p), #feedback .feedback-caption { color:#101317 !important }
+main #gioi-thieu .intro-copy, main #san-pham > .wrap { background:transparent !important }
+main #gioi-thieu .dny-highlights { background:#0758ca !important }
+main {
+  --dny-section-blue:radial-gradient(at 100% 0%,#dbeaff,transparent 55%),linear-gradient(145deg,#f8fbff,#edf3fb);
+}
+main #cam-ket {
+  background:var(--dny-section-blue) !important;
+  color:#111 !important;
+}
+main #cam-ket h2 { color:#102a4a !important }
+main #cam-ket h2 em { color:#0673ed !important }
+main #cam-ket .dny-reasons-grid h3 { color:#111 !important }
+main #cam-ket .dny-reasons-grid p { color:#333 !important }
+main #cam-ket .dny-reason-icon { background:#fff !important }
+main #cam-ket .dny-service-promises article {
+  background:#fff !important; border-color:#dbe5ef !important; border-top-color:#0758ca !important;
+  box-shadow:0 8px 24px #102a4a12 !important;
+}
+main #cam-ket .dny-service-promises h3 { color:#102b4e !important }
+main #cam-ket .dny-service-promises p { color:#40536d !important }
+main #cam-ket .promise-number { background:#1059b1 !important; color:#fff !important }
+main #cam-ket .dny-customer-message {
+  background:linear-gradient(112deg,#0b2345 8%,#103663 55%,#115085) !important;
+  box-shadow:0 12px 32px #102a4a26 !important;
+}
+main #cam-ket .dny-customer-message p { color:#eff5ff !important }
+main #cam-ket .dny-customer-message span { color:#abd9ff !important }
+main #san-pham { background:#f1f5fb !important }
+main #san-pham .catalog>div, main #san-pham .catalog a:not(.category-cover),
+main #san-pham .featured .province-card {
+  background:#fff !important; color:#173358 !important; border-color:#dbe5ef !important;
+}
+main #san-pham .province-card .province-name { color:#10213a !important }
+main #san-pham .wrap > p:not(.collection-cta), main #san-pham .province-card small { color:#40536d !important }
+#dny-catalog .cat-group { --dny-ink:#122840; background:#fff !important; color:var(--dny-ink) !important }
+#dny-catalog .cat-group :is(header a,.cat-product span) { color:#bb2439 !important }
+@media screen and (min-width:761px) {
+  /* Extend each background to the edges, keeping the original product alignment. */
+  main #dny-catalog {
+    --catalog-gutter:max(18px,calc((100% - 1164px) / 2));
+    max-width:none;
+    padding-inline:0;
+  }
+  main #dny-catalog > .cat-features { margin-inline:var(--catalog-gutter) }
+  main #dny-catalog > .cat-group {
+    padding-inline:calc(var(--catalog-gutter) + clamp(12px,2vw,22px));
+    border-color:transparent !important;
+    border-radius:0;
+  }
+  main #dny-catalog > .cat-group:nth-of-type(odd) { background:var(--dny-section-blue) !important }
+  main #dny-catalog > .cat-group:nth-of-type(even) { background:#fff !important }
+}
+.dny-guide-full { --dny-ink:#172b45 }
+main #doi-tac .logo-window {
+  position: relative;
+  max-width: 1280px;
+  padding-block: clamp(12px, 2vw, 24px);
+  border-block: 1px solid #dbe5ef;
+}
+main #doi-tac .logo-window .logos {
+  align-items: center;
+  row-gap: 12px;
+}
+main #doi-tac .logo-window .logos img {
+  box-sizing: content-box;
+  width: auto;
+  height: auto;
+  max-width: clamp(105px, 12vw, 158px);
+  max-height: clamp(42px, 5vw, 64px);
+  padding: 10px 14px;
+  margin-inline: 7px;
+  border-radius: 14px;
+  background: #fff !important;
+}
+@media (prefers-reduced-motion: no-preference) {
+  main #doi-tac .logo-window::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 25%;
+    height: 2px;
+    pointer-events: none;
+    background: linear-gradient(90deg, transparent, #cb2721, transparent);
+    animation: dny-partner-light 4s linear infinite;
+  }
+  @keyframes dny-partner-light {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(400%); }
+  }
+}
+
+/* Dấu ấn DNY */
+main #hoat-dong {
+  background:linear-gradient(145deg,#f8fbff,#edf3fb) !important;
+  border-color:#dbe5ef !important;
+  box-shadow:0 16px 40px #102a4a0d !important;
+}
+main #hoat-dong .milestones-brand { color:#0758ca !important }
+main #hoat-dong .milestones-panel > h2,
+main #hoat-dong .milestones-grid h3 { color:#102a4a !important }
+main #hoat-dong .milestones-panel > p,
+main #hoat-dong .milestones-grid p { color:#40536d !important }
+main #hoat-dong .milestones-panel > p::after { background:#0758ca !important }
+main #hoat-dong .milestones-grid li {
+  background:#fff !important;
+  border-color:#dbe5ef !important;
+  border-top-color:#0758ca !important;
+  box-shadow:0 8px 24px #102a4a12;
+}
+main #hoat-dong .milestones-grid li:hover { filter:none; box-shadow:0 12px 30px #102a4a20 }
+main #hoat-dong .milestones-grid :is(h3,p,.milestone-more) { text-shadow:none }
+main #hoat-dong .milestone-more { background:#0758ca; color:#fff !important }
+main #hoat-dong .milestone-page:is(:hover,:focus-visible) .milestone-more { background:#073e8d }
+main #cam-ket h2::after { background-image:linear-gradient(90deg,#0758ca 20%,#abd9ff 50%,#0758ca 80%) }
+main #cam-ket .dny-customer-message::before { background-image:linear-gradient(114deg,transparent 42%,#abd9ff30 48%,#ffffff36 50%,transparent 56%) }
+main #cam-ket .dny-customer-message::after { background-image:conic-gradient(from var(--dny-message-angle,0deg),#abd9ff44 0deg 215deg,#abd9ff 270deg,#fff 295deg,#abd9ff44) }
+.dny-guide-full .dny-full-toc li::marker, .dny-guide-full .article-section h2::before { color:#0758ca }

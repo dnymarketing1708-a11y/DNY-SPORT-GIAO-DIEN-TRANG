@@ -1,0 +1,94 @@
+.category-seo {
+  box-sizing: border-box;
+  max-width: 960px;
+  margin: 36px auto;
+  padding: clamp(18px, 4vw, 48px);
+  border-top: 3px solid #0758ca;
+  background: #ffffff;
+  color: #101317;
+  font: 16px/1.75 Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+.category-seo :is(h2,h3,h4) { color: #102b4e; line-height: 1.35; margin: 1.5em 0 .6em; }
+.category-seo p { margin: .9em 0; }
+.category-seo a { color: #0758ca; text-decoration: underline; }
+#bai-viet-danh-muc img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 960px);
+  aspect-ratio: auto;
+  object-fit: contain;
+  margin: 1em auto;
+}
+.category-seo :is(ul,ol) { padding-inline-start: 1.5em; }
+.category-seo table { display: block; overflow-x: auto; max-width: 100%; border-collapse: collapse; }
+.category-seo :is(td,th) { border: 1px solid #555; padding: .5em; }.category-seo { max-width: 1190px; padding: clamp(14px,2vw,26px); }
+#bai-viet-danh-muc .seo-toc {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: clamp(16px, 2.5vw, 28px);
+  border: 1px solid #dbe5ef;
+  border-radius: 14px;
+  background: linear-gradient(115deg, #f1f5fb, #ffffff 70%);
+}
+#bai-viet-danh-muc .seo-toc summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  color: #102b4e;
+  font-size: clamp(18px, 2vw, 22px);
+  font-weight: 700;
+}
+.seo-toc summary::-webkit-details-marker { display: none; }
+.seo-toc summary::before { content: ""; width: 4px; height: 1em; background: #0758ca; border-radius: 4px; }
+.seo-toc summary span { margin-left: auto; color: #0758ca; font-size: 14px; }
+.seo-toc .seo-hide, .seo-toc[open] .seo-show { display: none; }
+.seo-toc[open] .seo-hide { display: inline; }
+#bai-viet-danh-muc .seo-toc ol {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 16px 0 0;
+  border-top: 1px solid #dbe5ef;
+  list-style: none;
+  counter-reset: seo-item;
+}
+#bai-viet-danh-muc .seo-toc li { margin: 0; padding: 0; counter-increment: seo-item; }
+#bai-viet-danh-muc .seo-toc li a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #dbe5ef;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #101317;
+  font: 600 15px/1.5 Arial,sans-serif;
+  text-align: left;
+  text-decoration: none;
+}
+.seo-toc li a::before {
+  content: counter(seo-item, decimal-leading-zero);
+  flex: 0 0 32px;
+  line-height: 32px;
+  text-align: center;
+  background: #f1f5fb;
+  color: #0758ca;
+  border-radius: 6px;
+}
+#bai-viet-danh-muc .seo-toc li a:hover { background: #392329; border-color: #bd454c; }
+.seo-toc :is(summary,a):focus-visible { outline: 2px solid #0758ca; outline-offset: 2px; }
+@media (max-width: 700px) {
+  #bai-viet-danh-muc .seo-toc ol { grid-template-columns: 1fr; }
+}
+.category-seo h2.seo-title { text-align: center; font-size: clamp(22px,2.6vw,30px); margin: 18px 0; }
+.category-seo h2[id] { scroll-margin-top: 160px; font-size: clamp(19px,2vw,23px); }
+.category-seo div + div { margin-top: .65em; }

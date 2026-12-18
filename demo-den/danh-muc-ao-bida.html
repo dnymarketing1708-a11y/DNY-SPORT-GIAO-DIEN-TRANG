@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="dny-mobile.css" media="screen and (max-width: 760px)"><script defer src="dny-mobile.js"></script>
+<title>ÁO BIDA | DNY SPORT</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#161616;color:#f5f5f7;font:16px/1.5 Arial,sans-serif}main{max-width:1290px;margin:auto;padding:24px clamp(16px,4vw,52px) 60px}a{color:inherit}nav{font-size:14px;margin-bottom:16px}.hero{background:linear-gradient(115deg,#0d0d0d,#0d0d0d);color:#ffffff;border-radius:22px;padding:clamp(25px,6vw,68px);border-bottom:5px solid #ffbe00}.hero span,small{font-weight:700;letter-spacing:.08em}.hero span{color:#ffbe00}h1{font-size:clamp(34px,7vw,80px);line-height:1;margin:12px 0}.hero p{display:block;width:100%;max-width:none!important;margin:16px 0 20px;color:#ffffff;font-size:clamp(16px,1.5vw,19px);line-height:1.65}.hero a{display:inline-block;background:#ffbe00;color:#f5f5f7;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700}.section-head{display:flex;gap:12px;justify-content:space-between;align-items:baseline;flex-wrap:wrap;margin:26px 0 12px}.section-head h2{margin:0}.section-head a{color:#f5f5f7}.product-count{font-size:16px;font-weight:400;color:#f5f5f7}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}article{overflow:hidden;background:#161616;border:1px solid #333333;border-radius:16px;box-shadow:0 6px 16px rgba(0,0,0,0.051)}article img{display:block;width:100%;height:auto;aspect-ratio:1}.card-body{padding:14px}small{color:#f5f5f7;font-size:11px}h3{font-size:19px;margin:4px 0}article p{margin:0 0 12px;color:#f5f5f7;font-size:14px}.cta{display:block;padding:8px;border:1px solid #333333;border-radius:8px;text-align:center;color:#f5f5f7;font-weight:700;text-decoration:none}article:first-child .cta,.cta:hover{background:#da251d;color:#ffffff}.cta:focus-visible{outline:3px solid #da251d;outline-offset:2px}@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}@media(max-width:365px){.grid{grid-template-columns:1fr}}
+.seo-section{margin-top:30px;padding:clamp(22px,4vw,42px);border:1px solid #333333;border-radius:18px;background:#161616;box-shadow:0 10px 28px rgba(0,0,0,0.039)}
+.seo-heading{max-width:850px}
+.seo-kicker{color:#f5f5f7;font-size:11px;letter-spacing:.14em}
+.seo-heading h2{margin:8px 0 10px;font-size:clamp(24px,3vw,34px);line-height:1.2;color:#f5f5f7}
+.seo-heading p,.seo-article p{color:#f5f5f7}
+.seo-heading p{margin:0;max-width:75ch}
+.seo-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:22px 0 24px}
+.seo-toc a{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid #333333;border-radius:9px;background:#161616;color:#f5f5f7;text-decoration:none;font-size:14px;font-weight:700}
+.seo-toc a:hover{border-color:#da251d;color:#f5f5f7}
+.seo-toc b{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:8px;background:#da251d;color:#ffffff;font-size:12px}
+.seo-article{max-width:900px}
+.seo-article h3{margin:22px 0 7px;color:#f5f5f7;font-size:20px}
+.seo-article p{margin:0 0 12px;line-height:1.75}
+.seo-article .seo-contact{margin-top:20px;padding:16px;border-left:3px solid #da251d;border-radius:0 8px 8px 0;background:#161616;color:#f5f5f7}
+.seo-contact a{color:#f5f5f7;font-weight:700;text-decoration:none}
+.seo-contact a:hover{text-decoration:underline}
+@media(max-width:600px){.seo-toc{grid-template-columns:1fr}.seo-section{padding:20px 16px}.seo-article h3{font-size:18px}}.seo-section{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:0!important}
+.seo-article .seo-contact{border-left:0!important;border-radius:8px!important}.seo-section{display:block!important;width:100%!important;max-width:none!important;margin-top:30px!important;padding:clamp(24px,4vw,40px)!important;background:#161616!important;border:0!important;border-radius:14px!important;box-shadow:none!important}
+.seo-heading{max-width:1000px!important}
+.seo-article{max-width:1100px!important}</style><link rel="stylesheet" href="dny-khung-trang.css"><link rel="stylesheet" href="category-seo.css"><style>
+/* Nội dung SEO hiển thị trực tiếp trên nền trắng, không có khung bao quanh. */
+main .seo-section{--seo-gutter:clamp(16px,4vw,52px);display:block!important;width:calc(100% + var(--seo-gutter) + var(--seo-gutter))!important;max-width:none!important;margin:36px calc(-1 * var(--seo-gutter)) 0!important;padding:clamp(28px,4vw,48px) var(--seo-gutter)!important;background:#161616!important;border:0!important;outline:0!important;border-radius:0!important;box-shadow:none!important}
+main .seo-article{width:100%;max-width:none!important;overflow:visible;background:#161616;border:0;border-radius:0;box-shadow:none;padding:0} main .seo-article p{font-size:16px;line-height:1.8} main .seo-article h3{margin-top:28px} main .seo-heading{max-width:none!important}
+</style>
+<header class="dny-masthead"><a href="index.html"><img src="assets/eb094750cd71a8ec5e5b16d6.jpg" alt="DNY SPORT"></a><form action="https://www.google.com/search"><input type="hidden" name="as_sitesearch" value="dny.com.vn"><input name="q" aria-label="Từ khóa tìm kiếm" placeholder="Nhập từ khóa tìm kiếm..." required><button>Tìm</button></form><small>Hotline tư vấn: <a href="tel:0909362079">0909 362 079</a> - <a href="tel:0906362079">0906 362 079</a><br>Email <a href="mailto:vanphong@dny.com.vn">vanphong@dny.com.vn</a><br>98/1A2 Đông Hưng Thuận 17, P. Đông Hưng Thuận, TP Hồ Chí Minh</small></header><style id="dny-shared-navigation-style">
+nav.dny-shared-navigation{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;align-items:center!important;gap:12px 38px!important;width:100%!important;max-width:none!important;margin:0!important;padding:10px 20px!important;background:#da251d!important;color:#ffffff!important;font:700 14px/1.55 Arial,sans-serif!important;border:0!important;border-radius:0!important;box-shadow:none!important;min-height:0!important}
+nav.dny-shared-navigation>a{display:inline-block!important;color:#ffffff!important;font:inherit!important;text-decoration:none!important;background:transparent!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;letter-spacing:normal!important;white-space:nowrap}
+nav.dny-shared-navigation>a::after,nav.dny-shared-navigation>a::before{display:none!important}
+nav.dny-shared-navigation>a:hover{text-decoration:underline!important}
+nav.dny-shared-navigation>a:focus-visible{outline:2px solid #333333;outline-offset:4px}
+nav.dny-shared-navigation .dny-nav-favorites{position:relative;display:inline-flex;align-items:center;margin-left:26px;width:32px;height:22px;color:#ffffff}
+nav.dny-shared-navigation .dny-nav-favorites svg{width:28px;height:28px;fill:currentColor}
+nav.dny-shared-navigation .dny-nav-favorites b{position:absolute;right:-1px;top:-9px;background:#da251d;color:#ffffff;border-radius:50%;width:15px;height:15px;text-align:center;font:700 10px/15px Arial,sans-serif}
+@media(max-width:900px){nav.dny-shared-navigation{gap:12px 20px!important}nav.dny-shared-navigation .dny-nav-favorites{margin-left:0}}
+</style><nav class="dny-shared-navigation" aria-label="Điều hướng"><a href="index.html">TRANG CHỦ</a><style id="dny-about-menu-style">.dny-about-menu{position:relative;display:inline-block;color:#ffffff;font:inherit}.dny-about-menu>a{color:#ffffff;text-decoration:none;font:inherit}.dny-about-sub{display:none;position:absolute;top:100%;left:0;min-width:210px;padding-top:12px;z-index:9999;text-align:left}.dny-about-sub>a{display:block;background:#da251d;color:#ffffff!important;padding:12px 14px;border-bottom:1px solid rgba(51,51,51,0.188);text-decoration:none;font:14px Arial,sans-serif;white-space:nowrap}.dny-about-sub>a:hover{background:#0d0d0d}.dny-about-menu:hover>.dny-about-sub,.dny-about-menu:focus-within>.dny-about-sub{display:block}</style><span class="dny-about-menu"><a href="gioi-thieu-cong-ty.html">GIỚI THIỆU</a><span class="dny-about-sub"><a href="thu-ngo.html">Thư ngỏ</a><a href="gioi-thieu-cong-ty.html">Giới thiệu công ty</a><a href="ly-do-chon-chung-toi.html">Lý do chọn chúng tôi</a><a href="quy-trinh-san-xuat.html">Quy trình sản xuất</a></span></span><a href="index.html#san-pham">QUẦN ÁO THỂ THAO</a><span class="dny-policy-menu"><a class="dny-policy-trigger" href="chinh-sach.html" aria-haspopup="true" aria-expanded="false">CHÍNH SÁCH</a><span class="dny-policy-dropdown"><a href="chinh-sach.html#thanh-toan">Thanh toán</a><a href="chinh-sach.html#van-chuyen">Vận chuyển</a><a href="chinh-sach.html#chinh-sach-bao-hanh">Chính sách bảo hành</a><a href="chinh-sach.html#chinh-sach-va-quy-dinh-chung">Chính sách và quy định chung</a><a href="chinh-sach.html#bao-mat-thong-tin">Bảo mật thông tin</a></span></span><a href="font-so-chu.html">FONT SỐ - CHỮ</a><a href="vai-thun-the-thao.html">VẢI THUN THỂ THAO</a><a href="tin-tuc.html">TIN TỨC</a><a href="lien-he.html">LIÊN HỆ</a><span class="dny-nav-favorites" role="img" aria-label="Sản phẩm yêu thích: 0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.2 12.4C-2 7.3 5.2-.8 12 6.1 18.8-.8 26 7.3 20.8 12.4Z"/></svg><b>0</b></span></nav><style id="catalog-paging-style">
+.catalog-controls{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 22px}.catalog-search{display:flex;flex-direction:column;gap:7px;font-weight:700;color:#f5f5f7;flex:1;max-width:440px}.catalog-search input{padding:12px 15px;border:1px solid #333333;border-radius:10px;font:inherit;background:#161616;width:100%;box-sizing:border-box}.catalog-status{color:#ffbe00;font-size:14px}.catalog-pagination{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin:26px 0 12px}.catalog-pagination button{min-width:42px;min-height:42px;padding:9px 14px;border:1px solid #333333;border-radius:9px;background:#161616;color:#f5f5f7;font-weight:700;cursor:pointer}.catalog-pagination button[aria-current="page"]{background:#da251d;border-color:#da251d;color:#ffffff}.catalog-pagination button:disabled{opacity:.4;cursor:default}.catalog-pagination button:focus-visible,.catalog-search input:focus-visible{outline:3px solid #ffbe00;outline-offset:3px}#mau-ao .grid>article[hidden]{display:none!important}.catalog-empty{text-align:center;padding:30px;color:#ffbe00}
+</style><main><nav aria-label="Đường dẫn"><a href="index.html">Trang chủ</a> / ÁO BIDA</nav><header class="hero"><span>DNY SPORT · DANH MỤC SẢN PHẨM</span><h1>ÁO BIDA</h1><p>Khám phá các mẫu áo bida của DNY SPORT. Chọn mẫu để xem hình ảnh, thông tin sản phẩm và liên hệ tư vấn theo yêu cầu.</p><a href="#mau-ao">Xem các mẫu sản phẩm ↓</a></header><section id="mau-ao" aria-labelledby="collection"><div class="section-head"><h2 id="collection">ÁO BIDA <span class="product-count">(56 sản phẩm)</span></h2><a href="./danh-muc-ao-bida.html">Xem trên website DNY →</a></div><div class="catalog-controls" hidden id="catalog-controls"><label class="catalog-search">Tìm mẫu sản phẩm<input id="catalog-search" type="search" placeholder="Nhập tên hoặc mã sản phẩm" autocomplete="off"></label><p class="catalog-status" id="catalog-status" role="status" aria-live="polite"></p></div><div class="grid"><article><a href="./san-pham-cc69d6226fc0a06b.html"><img loading="lazy" width="265" height="265" src="assets/catalog-0f7dc6d16952534b.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2610170056"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2610170056</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-cc69d6226fc0a06b.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-4d3c357a28933dec.html"><img loading="lazy" width="265" height="265" src="assets/catalog-886beda73a648b20.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2610170055"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2610170055</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-4d3c357a28933dec.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-f001cf96a563acb6.html"><img loading="lazy" width="265" height="265" src="assets/catalog-2a4d820f519e048b.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2610170054"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2610170054</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-f001cf96a563acb6.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-ac64e60c24d5650a.html"><img loading="lazy" width="265" height="265" src="assets/catalog-c0a5420f3d2e0804.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2610170053"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2610170053</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-ac64e60c24d5650a.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-19ffe03455240ff4.html"><img loading="lazy" width="265" height="265" src="assets/catalog-9c89ece793aab228.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2609100052"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2609100052</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-19ffe03455240ff4.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-009e0151b5ff26a7.html"><img loading="lazy" width="265" height="265" src="assets/catalog-226a1384eb7da1e0.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2609100051"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2609100051</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-009e0151b5ff26a7.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-02f3356fca10d591.html"><img loading="lazy" width="265" height="265" src="assets/catalog-32c8356e5ba3f66a.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2609100050"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2609100050</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-02f3356fca10d591.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-26e977a6fa715fd0.html"><img loading="lazy" width="265" height="265" src="assets/catalog-9563839c83ebf7c7.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2609100049"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2609100049</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-26e977a6fa715fd0.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-8e0d2bf5c2daf048.html"><img loading="lazy" width="265" height="265" src="assets/catalog-0e4d12e4fa4f5e79.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2606200048"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2606200048</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-8e0d2bf5c2daf048.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-15b0c88ae9de599c.html"><img loading="lazy" width="265" height="265" src="assets/catalog-4ee540dcb5093138.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2606200047"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2606200047</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-15b0c88ae9de599c.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-e710abf677ac385e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-805780c249704f1c.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2606200046"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2606200046</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-e710abf677ac385e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d75cd1ec839b9e76.html"><img loading="lazy" width="265" height="265" src="assets/catalog-7df67c2ab7c79af1.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2606200045"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2606200045</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d75cd1ec839b9e76.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-1ae7d087fcdd8f15.html"><img loading="lazy" width="265" height="265" src="assets/catalog-80947dcf55ea3ce4.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2604240044"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2604240044</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-1ae7d087fcdd8f15.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c9a7916f1dbc4f5a.html"><img loading="lazy" width="265" height="265" src="assets/catalog-7a07e44e86ece145.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2604240043"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2604240043</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c9a7916f1dbc4f5a.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-f834b9128b7f038e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-ee9cccb96aa9cc41.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2604240042"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2604240042</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-f834b9128b7f038e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a08395c7211243f4.html"><img loading="lazy" width="265" height="265" src="assets/catalog-163cbb23cdf89928.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2604240041"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2604240041</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a08395c7211243f4.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-76c3200ef0fe9c32.html"><img loading="lazy" width="265" height="265" src="assets/catalog-b73e054cb630e8f0.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2602270040"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2602270040</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-76c3200ef0fe9c32.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-5261ebd13ce6a16c.html"><img loading="lazy" width="265" height="265" src="assets/catalog-fa0a5de8b7ea4948.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2602270039"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2602270039</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-5261ebd13ce6a16c.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-3df074931a937e30.html"><img loading="lazy" width="265" height="265" src="assets/catalog-919ce38f0198b2c9.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2602270038"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2602270038</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-3df074931a937e30.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-458eabba3222cf2d.html"><img loading="lazy" width="265" height="265" src="assets/catalog-4266a34f9a5853b0.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2602270037"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2602270037</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-458eabba3222cf2d.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-f170a5aa5b227f92.html"><img loading="lazy" width="265" height="265" src="assets/catalog-21f9961d3989433f.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510210036"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510210036</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-f170a5aa5b227f92.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-88b63ad77d5aa509.html"><img loading="lazy" width="265" height="265" src="assets/catalog-cf13eb0653dcd1b8.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510210035"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510210035</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-88b63ad77d5aa509.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-7f2d018867f991e0.html"><img loading="lazy" width="265" height="265" src="assets/catalog-fb0d866e4899be4a.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510210034"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510210034</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-7f2d018867f991e0.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-76f1387cbcefcce0.html"><img loading="lazy" width="265" height="265" src="assets/catalog-a17528cd701eac96.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510210033"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510210033</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-76f1387cbcefcce0.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-6308af8aef32f433.html"><img loading="lazy" width="265" height="265" src="assets/catalog-fe6ac7878f9ed51c.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510080032"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510080032</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-6308af8aef32f433.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-095a72afdf8a818b.html"><img loading="lazy" width="265" height="265" src="assets/catalog-35539a4a4305bbee.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510080031"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510080031</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-095a72afdf8a818b.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-3e8665cb2e600732.html"><img loading="lazy" width="265" height="265" src="assets/catalog-6a0cb845fec33e73.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510080030"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510080030</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-3e8665cb2e600732.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-4c6e043c98b43423.html"><img loading="lazy" width="265" height="265" src="assets/catalog-7ffce72d00aa43fa.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510080029"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2510080029</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-4c6e043c98b43423.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-f3670ffe2dac1084.html"><img loading="lazy" width="265" height="265" src="assets/catalog-569f88b95aebdbc7.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508300028"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508300028</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-f3670ffe2dac1084.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-ce1da2b13a18c72e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-d8cedcd0e7c13ccd.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508300027"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508300027</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-ce1da2b13a18c72e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-88b79128645702bb.html"><img loading="lazy" width="265" height="265" src="assets/catalog-3f15a11753912293.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508300026"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508300026</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-88b79128645702bb.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-968657acffd9f9a8.html"><img loading="lazy" width="265" height="265" src="assets/catalog-884cc7a79da00d3b.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508300025"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508300025</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-968657acffd9f9a8.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c4ccfc97f91a2747.html"><img loading="lazy" width="265" height="265" src="assets/catalog-4187984baf143c4d.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508110024"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508110024</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c4ccfc97f91a2747.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-75748dfa236dde1e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-25b026675e449609.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508110023"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508110023</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-75748dfa236dde1e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-0f9052ed67d8b5d7.html"><img loading="lazy" width="265" height="265" src="assets/catalog-ae74f646df2886c6.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508110022"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508110022</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-0f9052ed67d8b5d7.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-b49d4d9cba139fb5.html"><img loading="lazy" width="265" height="265" src="assets/catalog-77be5bcc08a48b50.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508110021"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2508110021</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-b49d4d9cba139fb5.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a71afd2a240913d6.html"><img loading="lazy" width="265" height="265" src="assets/catalog-005d22545bfa49e9.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2506280020"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2506280020</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a71afd2a240913d6.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-18de25e2b86509e1.html"><img loading="lazy" width="265" height="265" src="assets/catalog-8f4fc87155410b80.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2506280019"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2506280019</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-18de25e2b86509e1.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-1bb76e2dc4824420.html"><img loading="lazy" width="265" height="265" src="assets/catalog-ddc468184a1fe648.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2506280018"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2506280018</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-1bb76e2dc4824420.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a0e8e83e16deb7a4.html"><img loading="lazy" width="265" height="265" src="assets/catalog-262361ed634021af.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2506280017"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2506280017</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a0e8e83e16deb7a4.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-5ec9a1b81b25c3a7.html"><img loading="lazy" width="265" height="265" src="assets/catalog-27342ba31ee01b3b.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2505090016"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2505090016</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-5ec9a1b81b25c3a7.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-8908d9cf6152c5c4.html"><img loading="lazy" width="265" height="265" src="assets/catalog-428b6c83ccfe970b.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2505090015"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2505090015</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-8908d9cf6152c5c4.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c1ccd791abcecf06.html"><img loading="lazy" width="265" height="265" src="assets/catalog-060ffbe944d696f7.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2505090014"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2505090014</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c1ccd791abcecf06.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-cae07689eb469c85.html"><img loading="lazy" width="265" height="265" src="assets/catalog-889abda60f74a2cb.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2505090013"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2505090013</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-cae07689eb469c85.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-6f6aaae1836a5793.html"><img loading="lazy" width="265" height="265" src="assets/catalog-25caee21d1368210.jpg" alt="ÁO BIDA THIẾT KẾ THEO YÊU CẦU DNY-BIDA2504010012"></a><div class="card-body"><h3>ÁO BIDA THIẾT KẾ THEO YÊU CẦU DNY-BIDA2504010012</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-6f6aaae1836a5793.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-79403bcb861e3507.html"><img loading="lazy" width="265" height="265" src="assets/catalog-0f64570fdf7de53f.jpg" alt="ÁO BIDA THIẾT KẾ THEO YÊU CẦU DNY-BIDA2504010011"></a><div class="card-body"><h3>ÁO BIDA THIẾT KẾ THEO YÊU CẦU DNY-BIDA2504010011</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-79403bcb861e3507.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d13ab5c333d44edd.html"><img loading="lazy" width="265" height="265" src="assets/catalog-b643130c9d8eca86.jpg" alt="ÁO BIDA THIẾT KẾ THEO YÊU CẦU DNY-BIDA2504010010"></a><div class="card-body"><h3>ÁO BIDA THIẾT KẾ THEO YÊU CẦU DNY-BIDA2504010010</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d13ab5c333d44edd.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-4946924b4bd6fff9.html"><img loading="lazy" width="265" height="265" src="assets/catalog-86ffec150288dae2.jpg" alt="ÁO BIDA THIẾT KẾ THEO YÊU CẦU DNY-BIDA2504010009"></a><div class="card-body"><h3>ÁO BIDA THIẾT KẾ THEO YÊU CẦU DNY-BIDA2504010009</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-4946924b4bd6fff9.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-bee1412b3d558027.html"><img loading="lazy" width="265" height="265" src="assets/catalog-269db2930304c739.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2503180008"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2503180008</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-bee1412b3d558027.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d15dcc6bd8caa21c.html"><img loading="lazy" width="265" height="265" src="assets/catalog-05d196af8be7c7e4.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2503180007"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2503180007</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d15dcc6bd8caa21c.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-938520eaf9b5fb98.html"><img loading="lazy" width="265" height="265" src="assets/catalog-19ee793a566fe300.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2503180006"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2503180006</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-938520eaf9b5fb98.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-3c71606cf3c85a05.html"><img loading="lazy" width="265" height="265" src="assets/catalog-acf954229a52887d.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2503180005"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2503180005</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-3c71606cf3c85a05.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-034dab8d515e5846.html"><img loading="lazy" width="265" height="265" src="assets/catalog-be7118a5b18c77a3.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2502120004"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2502120004</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-034dab8d515e5846.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-50c2933a791d0804.html"><img loading="lazy" width="265" height="265" src="assets/catalog-d88738f36ab31634.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2502120003"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2502120003</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-50c2933a791d0804.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-e92fb1918de2a7f4.html"><img loading="lazy" width="265" height="265" src="assets/catalog-1132667ddabf1450.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2502120002"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2502120002</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-e92fb1918de2a7f4.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-68639c292ead9903.html"><img loading="lazy" width="265" height="265" src="assets/catalog-a1af64e48482eaff.jpg" alt="MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2502120001"></a><div class="card-body"><h3>MẪU ÁO BIDA THIẾT KẾ THEO YÊU CẦU | DNY-BIDA2502120001</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-68639c292ead9903.html">Xem chi tiết →</a></div></article></div><p id="catalog-empty" class="catalog-empty" hidden>Chưa tìm thấy mẫu phù hợp. Bạn thử tên hoặc mã sản phẩm khác nhé.</p><nav class="catalog-pagination" id="catalog-pagination" aria-label="Chuyển trang sản phẩm"></nav></section><article class="category-seo" id="bai-viet-danh-muc"><details class="seo-toc" open><summary>Tóm tắt nội dung <span class="seo-hide">[Ẩn]</span><span class="seo-show">[Hiện]</span></summary><ol><li><a href="#seo-muc-1">Lịch Sử Hình Thành Và Phát Triển Của Bida</a></li><li><a href="#seo-muc-2">Luật Chơi Bida</a></li><li><a href="#seo-muc-3">Các Giải Đấu Bida Hàng Đầu Thế Giới</a></li><li><a href="#seo-muc-4">Top Cơ Thủ Hàng Đầu Trong Lịch Sử Bida</a></li><li><a href="#seo-muc-5">Trang Phục Thi Đấu Trong Bida</a></li><li><a href="#seo-muc-6">Lựa Chọn Trang Phục Bida Chất Lượng</a></li></ol></details><div>
+    	<h2 class="seo-title">Tất tần tật về Bida – Môn thể thao trí tuệ và nghệ thuật điều bi</h2>
+<h2 id="seo-muc-1">
+	<strong>Lịch Sử Hình Thành Và Phát Triển Của Bida</strong></h2>
+<div>
+	<strong>Nguồn Gốc Bida</strong></div>
+<div>
+	Bida (billiards) có lịch sử phát triển lâu đời, bắt nguồn từ các trò chơi ngoài trời ở châu Âu từ thế kỷ 15. Môn thể thao này ban đầu được chơi trên sân cỏ, tương tự như trò croquet, nhưng về sau được đưa vào trong nhà và phát triển thành trò chơi trên bàn phủ vải với các thanh chắn xung quanh.</div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/bida-mon-the-thao-co-lich-su-phat-trien-lau-doi1.jpg" alt="Bida môn thể thao được yêu thích từ khi ra mắt"></div>
+<h3>
+	Bida môn thể thao được yêu thích từ khi ra mắt</h3>
+<div>
+	Một trong những tài liệu sớm nhất ghi nhận về bida là từ thế kỷ 16, khi vua Louis XI của Pháp đặt làm một bàn bida cho hoàng cung. Trò chơi nhanh chóng lan rộng khắp các tầng lớp quý tộc châu Âu và dần phát triển thành những biến thể khác nhau.</div>
+<div>
+	<strong>Sự Phát Triển Ở Châu Âu</strong></div>
+<div>
+	Bước sang thế kỷ 18-19, bida không còn chỉ dành riêng cho giới quý tộc mà bắt đầu phổ biến rộng rãi trong xã hội. Nhiều quán bar và câu lạc bộ bida xuất hiện khắp châu Âu, đặc biệt là ở Anh và Pháp.</div>
+<div>
+	 <img loading="lazy" src="https://dny.com.vn/upload/images/su-phat-trien-cua-bida-o-chau-au-the-ki-18-191.jpg" alt="Sự phát triển mạnh mẽ của bida ở Châu Âu vào thế kỉ 18-19"> </div>
+<h3>
+	Sự phát triển mạnh mẽ của bida ở Châu Âu vào thế kỉ 18-19</h3>
+<div>
+	Thời điểm này cũng chứng kiến sự cải tiến về bàn bida, bi bida và cơ bida. Các nhà sản xuất đã thay thế mặt bàn bằng vải len, giúp các viên bi lăn mượt mà hơn. Thành bàn cũng được làm từ cao su tự nhiên, tạo ra độ nảy chính xác cho các cú đánh.</div>
+<div>
+	Năm 1823, kỹ thuật &quot;cue tip&quot; (đầu cơ có bọc da) được giới thiệu, cho phép người chơi kiểm soát đường đi của bi tốt hơn, mở ra những kỹ thuật đánh xoáy (spin) và kỹ thuật &quot;masse&quot; (đánh bi cong).</div>
+<div>
+	<strong>Sự Phát Triển Ở Mỹ</strong></div>
+<div>
+	Khi bida lan sang Mỹ vào thế kỷ 19, nó nhanh chóng trở thành một trong những môn thể thao phổ biến. Các quán bida mọc lên khắp nơi, trở thành điểm đến yêu thích của những người lao động sau giờ làm việc.</div>
+<div>
+	Bida pool (bida lỗ) ra đời tại Mỹ và trở thành một biến thể quan trọng của bida. Vào cuối thế kỷ 19, các giải đấu bida chuyên nghiệp bắt đầu được tổ chức, đánh dấu bước tiến quan trọng trong việc tiêu chuẩn hóa luật chơi và thiết bị thi đấu.</div>
+<div>
+	 <img loading="lazy" src="https://dny.com.vn/upload/images/loi-choi-cuon-hut-de-lam-quen-bida-duoc-ua-chuong-tai-my-vao-the-ky-191.jpg" alt="Bida được được yêu thích và phát triển rất mạnh mẽ tại Mỹ"> </div>
+<h3>
+	Bida được được yêu thích và phát triển rất mạnh mẽ tại Mỹ</h3>
+<div>
+	Một nhân vật quan trọng trong lịch sử bida Mỹ là Ralph Greenleaf, người đã giành nhiều chức vô địch bida pool vào những năm 1920-1930 và giúp môn thể thao này được công nhận rộng rãi hơn.</div>
+<div>
+	<strong>Bida Trong Thế Kỷ 20 Và 21</strong></div>
+<div>
+	Bước sang thế kỷ 20, bida tiếp tục phát triển mạnh mẽ trên toàn thế giới. Tại châu Âu, bida carom (bida không lỗ) thống trị, trong khi tại Mỹ và châu Á, bida pool (8 bóng, 9 bóng) và snooker ngày càng phổ biến.</div>
+<div>
+	Năm 1961, bộ phim The Hustler với diễn xuất của Paul Newman đã góp phần đưa bida trở thành một hiện tượng văn hóa tại Mỹ. Sau đó, bộ phim The Color of Money (1986) tiếp tục tạo ra làn sóng hâm mộ bida, đặc biệt là bida 9 bóng.</div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/the-color-of-money-bo-phim-lay-chu-de-tu-bida-lo-9-bi1.jpg" alt="Bộ môn bida trở thành hiện tượng sau những bộ phim he Color of Money"></div>
+<h3>
+	Bộ môn bida trở thành hiện tượng sau những bộ phim he Color of Money</h3>
+<div>
+	Trong thế kỷ 21, bida đã trở thành một môn thể thao chuyên nghiệp với các giải đấu quốc tế lớn, thu hút hàng triệu người chơi và người hâm mộ trên toàn cầu.</div>
+<div>
+	<strong>Bida Ở Việt Nam</strong></div>
+<div>
+	Bida du nhập vào Việt Nam từ thời Pháp thuộc và dần trở thành một bộ môn phổ biến. Ban đầu, bida chủ yếu được chơi trong các quán bida nhỏ, nhưng đến thập niên 1990, các giải đấu chuyên nghiệp bắt đầu xuất hiện.</div>
+<div>
+	Việt Nam hiện có nhiều cơ thủ nổi bật trên đấu trường quốc tế, như Trần Quyết Chiến, Nguyễn Đức Anh Chiến... Họ đã giúp bida Việt Nam vươn lên tầm thế giới, đặc biệt là ở thể loại bida carom 3 băng.</div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/tran-quyet-chien-co-thu-bida-hang-dau-viet-nam-trong-carom-3-bang1.jpg" alt="Cơ thủ Trần Quyết Chiến người thành công nhất trong bộ môn bida 3 băng ở Việt Nam"></div>
+<h3>
+	Cơ thủ Trần Quyết Chiến người thành công nhất trong bộ môn bida 3 băng ở Việt Nam</h3>
+<h2 id="seo-muc-2">
+	<strong>Luật Chơi Bida</strong></h2>
+<div>
+	Bida là một môn thể thao đa dạng với nhiều biến thể khác nhau, mỗi loại có những luật lệ riêng. Dưới đây là luật chơi cơ bản của ba thể loại bida phổ biến nhất: bida carom, bida pool (bida lỗ), và bida snooker.</div>
+<div>
+	<strong>Bida Carom</strong></div>
+<div>
+	Bida carom là thể loại bida không lỗ, yêu cầu người chơi ghi điểm bằng cách đánh bi cái chạm vào hai bi mục tiêu theo các quy tắc nhất định.</div>
+<div>
+	 <img loading="lazy" src="https://dny.com.vn/upload/images/bida-carom-duoc-yeu-thich-o-thanh-pho-Ho-Chi-Minh.jpg" alt="Bida carom được yêu thích ở Tp Hồ Chí Minh"></div>
+<h3>
+	<strong>Bida carom được yêu thích ở Tp Hồ Chí Minh </strong></h3>
+<div>
+	<strong>Luật cơ bản:</strong></div>
+<div>
+	Bida carom không có lỗ trên bàn, mà yêu cầu người chơi ghi điểm bằng cách làm cho bi cái chạm liên tiếp vào hai bi mục tiêu. Có hai loại bida carom phổ biến: 1 băng và 3 băng.</div>
+<div>
+	Trong bida 1 băng, người chơi cần đánh bi cái chạm vào một bi mục tiêu trước, sau đó chạm vào bi còn lại để tính điểm. Ở bida 3 băng, bi cái phải chạm vào ít nhất 3 băng trước khi tiếp xúc bi thứ hai, tạo nên độ khó cao hơn nhiều. Bida carom đòi hỏi kỹ thuật điều bi chính xác, khả năng phán đoán đường đi của bi và sự khéo léo trong cách đánh.</div>
+<div>
+	Bida 3 băng được đánh giá khó chơi và thú vị hơn bida 1 băng</div>
+<div>
+	- Cách tính điểm và thắng cuộc</div>
+<div>
+	Mỗi lần người chơi thực hiện thành công một cú đánh hợp lệ, họ được 1 điểm và tiếp tục lượt đánh.</div>
+<div>
+	Nếu đánh trượt hoặc phạm lỗi, lượt chơi chuyển cho đối thủ.</div>
+<div>
+	Trận đấu kết thúc khi một trong hai cơ thủ đạt đủ số điểm quy định (thường là 40 điểm trong các giải chuyên nghiệp).</div>
+<div>
+	- Các lỗi thường gặp</div>
+<div>
+	Không chạm đủ băng trước khi chạm vào bi thứ hai.</div>
+<div>
+	Bi cái không chạm vào cả hai bi mục tiêu.</div>
+<div>
+	Đánh bi ra khỏi bàn.</div>
+<div>
+	<strong>Bida Pool (Bida Lỗ)</strong></div>
+<div>
+	Bida pool được chơi trên bàn có 6 lỗ (4 góc, 2 giữa), với bi cái (bi trắng) và các bi mục tiêu được đánh số từ 1 đến 15. Người chơi dùng cơ để đánh bi cái sao cho bi mục tiêu rơi vào lỗ theo luật quy định. Bida pool có nhiều biến thể, nhưng phổ biến nhất là 8 bi, 9 bi và 10 bi.</div>
+<div>
+	- Luật chơi bida 8 bi: Trò chơi bắt đầu với 15 bi mục tiêu được sắp xếp theo hình tam giác. Mỗi người chơi sẽ chọn một nhóm bi: bi số nhỏ (từ 1 đến 7) hoặc bi số lớn (từ 9 đến 15). Mục tiêu là đưa toàn bộ bi của nhóm mình vào lỗ trước, sau đó đánh bi số 8 vào lỗ hợp lệ để giành chiến thắng. Nếu bi số 8 bị đánh vào lỗ trước khi hoàn thành nhóm bi của mình, người chơi sẽ thua ngay lập tức.</div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/luat-choi-bida-8-bong-danh-soc-tron1.jpg" alt="Bida 8 bi thường được nhiều người lựa chọn để làm quen với bida"></div>
+<h3>
+	<strong>Bida 8 bi thường được nhiều người lựa chọn để làm quen với bida</strong></h3>
+<div>
+	- Luật chơi bida 9 bi: Chỉ sử dụng 9 bi mục tiêu được đánh số từ 1 đến 9 và xếp theo hình kim cương. Người chơi phải đánh vào bi có số thấp nhất trên bàn trước tiên, nhưng có thể tận dụng kỹ thuật combo (đánh trúng bi này để đẩy bi khác vào lỗ). Trò chơi kết thúc khi bi số 9 rơi vào lỗ hợp lệ, bất kể số lượng bi còn lại trên bàn.</div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/luat-choi-bida-9-bi-rat-can-su-dung-nhieu-tri-tue-va-ky-nang1.jpg" alt="Bida 9 bi đang là bộ môn bida được yêu thích nhất tại Việt Nam"></div>
+<h3>
+	<strong>Bida 9 bi đang là bộ môn bida được yêu thích nhất tại Việt Nam</strong></h3>
+<div>
+	- Luật chơi bida 10 bi: Tương tự như 9 bi nhưng khó hơn vì không có chiến thắng sớm bằng combo với bi số 10. Người chơi phải đưa từng bi vào lỗ theo thứ tự tăng dần, với bi số 10 là bi cuối cùng.</div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/bida-10-bi-co-luat-choi-gan-giong-bida-9-bi.jpg" alt="Bida 10 bi được xem là môn khó nhất trong bida pool"></div>
+<h3>
+	<strong>Bida 10 bi được xem là môn khó nhất trong bida pool</strong></h3>
+<div>
+	Trong bida pool, nếu người chơi không đánh trúng bi hợp lệ hoặc bi cái rơi vào lỗ, đối thủ sẽ được quyền &quot;ball in hand&quot;, tức là đặt bi cái ở bất kỳ vị trí nào trên bàn để đánh lượt tiếp theo. Những lỗi phổ biến bao gồm đánh sai bi, không chạm băng sau khi tiếp xúc bi mục tiêu hoặc đánh bi rơi ra khỏi bàn.</div>
+
+<div>
+	<strong>Bida Snooker</strong></div>
+<div>
+	Snooker là loại bida phổ biến ở Anh và một số nước châu Âu, sử dụng bàn bida lớn hơn và có luật chơi phức tạp hơn.</div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/snooker-bo-mon-bida-chua-pho-bien-tai-Viet-Nam.jpg" alt="Bộ môn dành cho giới quý tộc đang được phổ biến rộng rãi hơn"></div>
+<h3>
+	<strong>Bộ môn dành cho giới quý tộc đang được phổ biến rộng rãi hơn</strong></h3>
+<div>
+	Cách chơi bàn có 21 viên bi gồm: 15 bi đỏ (mỗi bi có giá trị 1 điểm). 6 bi màu (trắng, vàng, xanh lá, nâu, xanh dương, hồng, đen, có giá trị từ 2 đến 7 điểm). Người chơi đánh bi đỏ trước, sau đó chọn đánh một bi màu. Khi tất cả bi đỏ đã vào lỗ, người chơi phải đánh bi màu theo thứ tự giá trị từ thấp đến cao. Tính điểm và thắng cuộc điểm số được tính dựa trên bi vào lỗ theo quy định. Trận đấu kết thúc khi tất cả các bi đã được đánh vào lỗ và người có điểm số cao hơn sẽ thắng.</div>
+<div>
+	Các lỗi thường gặp: Đánh sai thứ tự bi, đánh bi cái rơi lỗ, đánh bi ra khỏi bàn.</div>
+<div>
+	Snooker là một trò chơi có tính chiến thuật cao, yêu cầu người chơi lên kế hoạch tỉ mỉ để ghi nhiều điểm nhất có thể trong một lượt đánh (còn gọi là &quot;break&quot;). Một cơ thủ giỏi có thể đạt điểm số tối đa 147 điểm trong một lượt chơi hoàn hảo.</div>
+<h2 id="seo-muc-3">
+	<strong>Các Giải Đấu Bida Hàng Đầu Thế Giới</strong></h2>
+<div>
+	Bida không chỉ là một trò chơi giải trí mà còn là một môn thể thao chuyên nghiệp với nhiều giải đấu danh giá trên toàn thế giới. Các giải đấu bida chuyên nghiệp được tổ chức theo từng thể loại, bao gồm bida carom, bida pool và snooker. Dưới đây là danh sách những giải đấu bida hàng đầu và tầm quan trọng của chúng trong làng bida quốc tế.</div>
+<div>
+	<strong>Giải Đấu Bida Carom Hàng Đầu</strong></div>
+<div>
+	<strong>- Giải Vô Địch Bida 3 Băng Thế Giới (UMB World Three-Cushion Championship)</strong></div>
+<div>
+	Đây là giải đấu danh giá nhất trong bộ môn bida carom 3 băng, được tổ chức bởi Liên đoàn Bida Thế giới (UMB - Union Mondiale de Billard). Giải đấu ra đời từ năm 1928 và được tổ chức hàng năm, quy tụ những cơ thủ xuất sắc nhất thế giới.</div>
+<div>
+	Thể thức thi đấu:</div>
+<div>
+	Các cơ thủ tham gia thi đấu vòng loại để giành suất vào vòng chung kết.</div>
+<div>
+	Trận chung kết thường diễn ra giữa hai tay cơ có điểm số cao nhất.</div>
+<div>
+	Trận đấu có thể kéo dài đến 50 điểm trong các vòng loại hoặc 40 điểm trong các trận chung kết.</div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/UMB%20World-Three-Cushion%20Championship.jpg" alt="UMB World Three-Cushion Championship 2022"></div>
+<h3>
+	<strong>UMB World Three-Cushion Championship 2022</strong></h3>
+
+<div>
+	<strong>- Giải World Cup Bida 3 Băng (UMB World Cup)</strong></div>
+<div>
+	Giải đấu này là chuỗi các giải đấu nhỏ diễn ra nhiều lần trong năm, mỗi giải tổ chức ở một quốc gia khác nhau. Đây là cơ hội để các cơ thủ tích lũy điểm số trên bảng xếp hạng thế giới.</div>
+<div>
+	Điểm đặc biệt:</div>
+<div>
+	Một năm có từ 6 đến 8 chặng World Cup tổ chức tại các nước như Hàn Quốc, Bỉ, Tây Ban Nha, Thổ Nhĩ Kỳ, Việt Nam…</div>
+<div>
+	Mỗi giải đấu có phần thưởng hấp dẫn và điểm ranking cao cho nhà vô địch.</div>
+<div>
+	UMB World Cup</div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/UMB-World-Cup1.jpg" alt="World Pool Championship"></div>
+<h3>
+	<strong>World Pool Championship</strong></h3>
+
+<div>
+	<strong>Giải Đấu Bida Pool Hàng Đầu</strong></div>
+<div>
+	<strong>- Giải World Pool Championship (Vô Địch Bida Pool Thế Giới)</strong></div>
+<div>
+	Giải đấu danh giá nhất trong làng bida pool (bida lỗ), tổ chức lần đầu vào năm 1990. Đây là sân chơi của những tay cơ giỏi nhất thể loại 9 bóng.</div>
+<div>
+	Thể thức thi đấu:</div>
+<div>
+	Hình thức đấu loại trực tiếp.</div>
+<div>
+	Trận chung kết thường chơi đến 17 ván thắng trước (race to 17).</div>
+<div>
+	  <img loading="lazy" src="https://dny.com.vn/upload/images/World-Pool-Championship1(1).jpg" alt="World Pool Championship">  </div>
+<h3>
+	<strong>World Pool Championship</strong></h3>
+
+
+<div>
+	<strong>- Giải US Open 9-Ball Championship</strong></div>
+<div>
+	Là một trong những giải đấu lâu đời nhất của bida 9 bóng, ra đời từ năm 1976 tại Mỹ. Giải đấu có sự tham gia của hơn 256 cơ thủ đến từ khắp nơi trên thế giới.</div>
+<div>
+	Điểm nổi bật:</div>
+<div>
+	Được tổ chức bởi Matchroom Sport, nhà tổ chức thể thao hàng đầu.</div>
+<div>
+	Phần thưởng cao, lên đến hàng trăm nghìn đô la Mỹ.</div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/US-Open-9-Ball-Championship1.jpg" alt="Giải đấu có sự tham gia của hơn 256 cơ thủ đến từ khắp nơi trên thế giới"></div>
+<h3>
+	<strong>Giải đấu có sự tham gia của hơn 256 cơ thủ đến từ khắp nơi trên thế giới</strong></h3>
+<div>
+	<strong>Giải Đấu Bida Snooker Hàng Đầu</strong></div>
+<div>
+	- World Snooker Championship (Giải Vô Địch Snooker Thế Giới)</div>
+<div>
+	Đây là giải đấu danh giá nhất trong bộ môn snooker, được tổ chức lần đầu vào năm 1927 tại Anh.</div>
+<div>
+	Thể thức thi đấu:</div>
+<div>
+	Giải đấu có sự tham gia của 32 cơ thủ xuất sắc nhất thế giới.</div>
+<div>
+	Trận chung kết kéo dài 35 ván (best of 35 frames).</div>
+<div>
+	<strong>Giải Bida Ở Việt Nam</strong></div>
+<div>
+	Việt Nam đã có nhiều giải đấu bida chuyên nghiệp, giúp các tay cơ trong nước có cơ hội cọ xát với các đối thủ quốc tế.</div>
+<div>
+	<strong>- Giải Vô Địch Bida Carom 3 Băng Quốc Gia: </strong>Giải đấu cấp quốc gia quan trọng nhất, thu hút nhiều tay cơ hàng đầu Việt Nam.</div>
+<div>
+	<strong>- Giải Bida World Cup Tổ Chức Tại Việt Nam:</strong> Thành phố Hồ Chí Minh và Bình Dương đã từng đăng cai tổ chức các giải đấu này, giúp bida Việt Nam vươn tầm thế giới.</div>
+<div>
+	<strong>- Giải Billiards Vô địch Pool 9 bóng Hà Nội mở rộng (Hanoi Open Pool Championship):</strong> là một giải đấu quốc tế uy tín, thuộc hệ thống World Nineball Tour, được tổ chức hàng năm tại Hà Nội. Giải đấu này thu hút sự tham gia của nhiều cơ thủ hàng đầu thế giới, tạo cơ hội cho các tay cơ Việt Nam cọ xát và nâng cao trình độ.</div>
+<div>
+	 <img loading="lazy" src="https://dny.com.vn/upload/images/Hanoi-Open-Pool-Championship1.jpg" alt="Giải Billiards Vô địch Pool 9 bóng Hà Nội mở rộng"></div>
+<h3>
+	<strong>Giải Billiards Vô địch Pool 9 bóng Hà Nội mở rộng </strong></h3>
+<div>
+	Lịch sử và tổ chức: Năm 2023: Giải đấu lần đầu tiên được tổ chức và đã thành công rực rỡ, trở thành điểm nhấn trong chuỗi sự kiện văn hóa thể thao nhân dịp kỷ niệm Ngày Giải phóng Thủ đô 10/10.</div>
+<div>
+	Năm 2024: Giải diễn ra từ ngày 8/10 đến 13/10 tại Cung thể thao Điền kinh trong nhà Mỹ Đình, với tổng giá trị giải thưởng 200.000 USD và sự tham gia của 256 cơ thủ, trong đó có 128 cơ thủ thuộc top xếp hạng của World Nineball Tour. </div>
+<div>
+	Kết quả đáng chú ý:</div>
+<div>
+	Năm 2023: Cơ thủ Jayson Shaw giành chức vô địch sau trận chung kết kịch tính với Albin Ouschan, kết thúc với tỉ số 13-12. </div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/Jayson-Shaw-gianh-chuc-vo-dich-sau-tran-chung-ket-kich-tinh-voi-Albin%20Ouschan.jpg" alt="Jayson Shaw giành chức vô địch"></div>
+<h3>
+	<strong>Jayson Shaw giành chức vô địch</strong></h3>
+<div>
+	Năm 2024: Cơ thủ người Philippines Johann Chua đăng quang ngôi vô địch sau khi đánh bại Ko Pin Yi với tỉ số 13-7 trong trận chung kết. Đây là chức vô địch Major đầu tiên của Johann Chua, sau khi anh bỏ lỡ tại European Open 2024. </div>
+<div>
+	 <img loading="lazy" src="https://dny.com.vn/upload/images/Co-thu-nguoi-Philippines-Johann-Chua-dang-quang-ngoi-vo-dich.jpg" alt="Cơ thủ người Philippines Johann Chua đăng quang ngôi vô địch"> </div>
+<h3>
+	<strong>Cơ thủ người Philippines Johann Chua đăng quang ngôi vô địch</strong></h3>
+<h2 id="seo-muc-4">
+	<strong>Top Cơ Thủ Hàng Đầu Trong Lịch Sử Bida</strong></h2>
+<div>
+	Trong suốt lịch sử phát triển của bida, nhiều cơ thủ xuất sắc đã ghi dấu ấn với kỹ thuật điêu luyện, những chiến thắng vĩ đại và kỷ lục ấn tượng. Dưới đây là danh sách những cơ thủ hàng đầu trong ba thể loại bida chính: bida carom, bida pool, và bida snooker.</div>
+<div>
+	<strong>Top Cơ Thủ Bida Carom Hàng Đầu</strong></div>
+<div>
+	<strong>- Torbjörn Blomdahl (Thụy Điển)</strong></div>
+<ul>
+	<li>
+		6 lần vô địch thế giới bida 3 băng (UMB World Three-Cushion Championship).</li>
+	<li>
+		Được biết đến với lối chơi tấn công mạnh mẽ và khả năng thực hiện các đường cơ chính xác.</li>
+</ul>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/Torbjorn-Blomdahl1.jpg" alt="Một trong những người có công lớn trong việc phổ biến bida carom ở châu Âu"></div>
+<h3>
+	<strong>Một trong những người có công lớn trong việc phổ biến bida carom ở châu Âu</strong></h3>
+<div>
+	<strong>- Frederic Caudron (Bỉ)</strong></div>
+<ul>
+	<li>
+		Là một trong những tay cơ xuất sắc nhất của bida 3 băng với nhiều chức vô địch thế giới.</li>
+	<li>
+		Được biết đến với khả năng sáng tạo ra những cú đánh độc đáo, khiến đối thủ khó lường trước được.</li>
+</ul>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/Frederic-Caudron.jpg" alt="Một trong những tay cơ xuất sắc nhất của bida 3 băng"></div>
+<h3>
+	<strong>Một trong những tay cơ xuất sắc nhất của bida 3 băng</strong></h3>
+<div>
+	<strong>-Trần Quyết Chiến (Việt Nam)</strong></div>
+<ul>
+	<li>
+		Tay cơ Việt Nam xuất sắc nhất hiện nay, từng vô địch World Cup 2018.</li>
+	<li>
+		Hiện nằm trong top 10 thế giới, đưa bida Việt Nam vươn tầm quốc tế.</li>
+</ul>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/Tran-Quyet-Chien.jpg" alt="Tay cơ Việt Nam xuất sắc nhất hiện nay"></div>
+<h3>
+	<strong>Tay cơ Việt Nam xuất sắc nhất hiện nay</strong></h3>
+<div>
+	<strong>Top Cơ Thủ Bida Pool Hàng Đầu</strong></div>
+<div>
+	<strong>- Efren &quot;Bata&quot; Reyes (Philippines)</strong></div>
+<ul>
+	<li>
+		Được coi là cơ thủ vĩ đại nhất trong lịch sử bida pool.</li>
+	<li>
+		Người đầu tiên giành chức vô địch thế giới ở cả hai thể loại: 8 bóng và 9 bóng.</li>
+	<li>
+		Biệt danh &quot;Phù Thủy Bida&quot; vì những cú đánh khó tin và khả năng điều bi tuyệt đỉnh.</li>
+</ul>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/Efren-Bata-Reyes.jpg" alt="Efren "></div>
+<h3>
+	<strong>Efren &quot;Bata&quot; Reyes cơ thủ vĩ đại nhất trong lịch sử bida pool</strong></h3>
+<div>
+	<strong>- Shane Van Boening (Mỹ)</strong></div>
+<ul>
+	<li>
+		Nhiều lần vô địch US Open 9-Ball Championship, khẳng định vị thế của mình trong làng bida pool.</li>
+	<li>
+		Được biết đến với lối chơi chắc chắn và tinh thần thi đấu kiên cường.</li>
+</ul>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/Shane-Van-Boening1.jpg" alt="Shane Van Boening khẳng định vị thế của mình trong làng bida pool"></div>
+<h3>
+	<strong>Shane Van Boening khẳng định vị thế của mình trong làng bida pool</strong></h3>
+<div>
+	<strong>- Ko Pin-Yi (Đài Loan)</strong></div>
+<ul>
+	<li>
+		Một trong những cơ thủ hàng đầu châu Á, từng vô địch World Pool Championship.</li>
+	<li>
+		Có kỹ thuật đánh bi chuẩn xác và tâm lý thi đấu vững vàng.</li>
+</ul>
+<div>
+	 <img loading="lazy" src="https://dny.com.vn/upload/images/Ko-Pin-Yi(1).jpg" alt="Ko Pin-Yi cơ thủ hàng đầu châu Á"> </div>
+<h3>
+	<strong>Ko Pin-Yi cơ thủ hàng đầu châu Á</strong></h3>
+<div>
+	<strong>- Fedor Gorst (Nga/Mỹ)</strong></div>
+<ul>
+	<li>
+		Nhà vô địch World Pool Championship 2019 và là một trong những cơ thủ trẻ xuất sắc nhất thế giới.</li>
+	<li>
+		Có phong cách thi đấu lạnh lùng, khả năng kiểm soát bi cực kỳ chính xác.</li>
+	<li>
+		Hiện đang thi đấu dưới quốc tịch Mỹ và thường xuyên nằm trong top đầu bảng xếp hạng thế giới.</li>
+</ul>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/Fedor-Gorst1.jpg" alt="Fedor Gorst là một trong những cơ thủ trẻ xuất sắc nhất thế giới"></div>
+<h3>
+	<strong>Fedor Gorst là một trong những cơ thủ trẻ xuất sắc nhất thế giới</strong></h3>
+<div>
+	<strong>- Dương Quốc Hoàng (Việt Nam)</strong></div>
+<ul>
+	<li>
+		Là cơ thủ bida pool số một Việt Nam, nhiều lần tham dự các giải đấu quốc tế lớn.</li>
+	<li>
+		Thành tích đáng chú ý: Lọt vào vòng 1/8 tại US Open 9-Ball Championship 2022, đánh bại nhiều tay cơ hàng đầu thế giới.</li>
+	<li>
+		Được biết đến với khả năng thi đấu ổn định, tâm lý vững vàng và kỹ thuật xử lý bi chính xác.</li>
+	<li>
+		Là đại diện tiêu biểu của bida pool Việt Nam trên đấu trường quốc tế, góp phần nâng cao vị thế của bida Việt Nam.</li>
+</ul>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/Duong-Quoc-Hoang1.jpg" alt="Là cơ thủ bida pool số một Việt Nam"></div>
+<h3>
+	<strong>Là cơ thủ bida pool số một Việt Nam</strong></h3>
+<div>
+	<strong>Top Cơ Thủ Bida Snooker Hàng Đầu</strong></div>
+<div>
+	<strong>- Ronnie O’Sullivan (Anh)</strong></div>
+<ul>
+	<li>
+		7 lần vô địch World Snooker Championship, giữ nhiều kỷ lục trong lịch sử snooker.</li>
+	<li>
+		Biệt danh &quot;The Rocket&quot; do tốc độ đánh bi cực nhanh và khả năng tạo break ấn tượng.</li>
+	<li>
+		Được nhiều người xem là cơ thủ snooker vĩ đại nhất mọi thời đại.</li>
+</ul>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/Ronnie-OSullivan.jpg" alt="Ronnie O’Sullivan cơ thủ snooker vĩ đại nhất mọi thời đại"></div>
+<h3>
+	<strong>Ronnie O’Sullivan cơ thủ snooker vĩ đại nhất mọi thời đại</strong></h3>
+<div>
+	<strong>- Stephen Hendry (Scotland)</strong></div>
+<ul>
+	<li>
+		7 lần vô địch thế giới, từng thống trị snooker trong suốt những năm 1990.</li>
+	<li>
+		Phong cách đánh bi chính xác, chiến thuật thông minh và khả năng break-building xuất sắc.</li>
+</ul>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/Stephen-Hendry1.jpg" alt="Stephen Hendry thống trị snooker trong suốt những năm 1990"></div>
+<h3>
+	<strong>Stephen Hendry thống trị snooker trong suốt những năm 1990</strong></h3>
+<div>
+	<strong>- Mark Selby (Anh)</strong></div>
+<div>
+	4 lần vô địch thế giới, nổi tiếng với lối chơi phòng thủ khó chịu và tâm lý thi đấu vững vàng.</div>
+<div>
+	 <img loading="lazy" src="https://dny.com.vn/upload/images/Mark-Selby1.jpg" alt="Mark Selby nổi tiếng với lối chơi phòng thủ khó chịu"> </div>
+<h3>
+	<strong>Mark Selby nổi tiếng với lối chơi phòng thủ khó chịu</strong></h3>
+<h2 id="seo-muc-5">
+	<strong>Trang Phục Thi Đấu Trong Bida</strong></h2>
+<div>
+	Bida là một môn thể thao đòi hỏi sự tập trung cao độ, tính chính xác và phong cách chuyên nghiệp. Do đó, trang phục thi đấu không chỉ đảm bảo tính thẩm mỹ mà còn phải mang lại sự thoải mái, linh hoạt khi thi đấu. Tùy vào từng thể loại bida (carom, pool, snooker), quy định về trang phục cũng có sự khác biệt.</div>
+<div>
+	Trang Phục Bida Carom</div>
+<div>
+	<strong>- Bida carom, snooker</strong> có yêu cầu nghiêm ngặt về trang phục, đặc biệt trong các giải đấu chuyên nghiệp.</div>
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/trang-phuc-trong-bida-3-bang1.jpg" alt="Trang phục trong bida băng được quy định nghiêm ngặt"></div>
+<h3>
+	<strong>Trang phục trong bida băng được quy định nghiêm ngặt</strong></h3>
+
+<div>
+	<strong>- Trang Phục Bida Pool: </strong>Bida pool có quy định trang phục thoải mái hơn bida carom, đặc biệt là trong các giải đấu mở rộng.</div>
+<div>
+	 <img loading="lazy" src="https://dny.com.vn/upload/images/trang-phuc-trong-bida-lo1.jpg" alt="Bida pool có không có quá nhiều quy định về trang phục"> </div>
+<h3>
+	<strong>Bida pool có không có quá nhiều quy định về trang phục</strong></h3>
+<div>
+	<h2 id="seo-muc-6">
+		<strong>Lựa Chọn Trang Phục Bida Chất Lượng</strong></h2>
+	<div>
+		Nếu bạn là người yêu thích bida và muốn sở hữu trang phục thi đấu chuyên nghiệp, hãy chọn những sản phẩm có <a href="vai-thun-the-thao.html">chất liệu co giãn tốt, thấm hút mồ hôi và bền bỉ</a>. Tại DNY Sport, chúng tôi cung cấp các mẫu áo thể thao, áo khoác, quần thi đấu dành cho cơ thủ bida được làm từ vải thể thao cao cấp: <a href="https://dny.com.vn/vai-thun-lanh-cao-cap.html">vải thun lạnh</a>, <a href="https://dny.com.vn/vai-thun-me-thai.html">vải hạt mè</a>,<a href="https://dny.com.vn/vai-thun-me-kim-cuong.html"> vải mè kim cương</a>,<a href="https://dny.com.vn/vai-thun-me-han-quoc.html"> vải mè Hàn Quốc</a>.... Chất liệu cao cấp giúp người chơi bida luôn cảm thấy thoải mái, tự tin trong mọi trận đấu.</div>
+	<div>
+		<strong>Tại sao nên đặt may áo bida theo yêu cầu tại DNY Sport?</strong></div>
+	<div>
+		Bida là một bộ môn thể thao được yêu thích bởi nhiều người tại Việt Nam. Tuy nhiên, trang phục thi đấu bida không phổ biến trên thị trường hoặc không đáp ứng được sở thích, yêu cầu của người chơi. Vì vậy, nhu cầu đặt may áo bida theo yêu cầu đang ngày càng tăng cao. <a href="index.html">Công ty TNHH May Mặc Đạt Như Ý (DNY Sport)</a> chuyên nhận thiết kế và sản xuất áo bida theo yêu cầu, giúp khách hàng sở hữu trang phục thi đấu đẹp, chuyên nghiệp và phù hợp với phong cách cá nhân hoặc đồng đội.</div>
+	<div>
+		<strong>Xu hướng đặt may áo bida theo yêu cầu</strong></div>
+	<div>
+		<a href="danh-muc-ao-bida.html">Áo bida</a> không chỉ là trang phục mà còn thể hiện phong cách cá nhân hoặc đồng đội. Một bộ áo bida đẹp giúp người chơi cảm thấy tự tin hơn khi thi đấu. Mỗi đội nhóm thường có áo riêng với thiết kế đặc trưng, mang logo, tên đội và màu sắc khác nhau để tạo dấu ấn riêng.</div>
+	<div>
+		<img loading="lazy" src="https://dny.com.vn/upload/images/ao-bida-nam-nu-thiet-ke-the-thao-dny-bida2502120001-5(2).jpg" alt="Đặt may áo bida cho đội nhóm CLB đang là xu hướng được nhiều khách hàng lựa chọn"></div>
+	<h3>
+		<strong>Đặt may áo bida cho đội nhóm CLB đang là xu hướng được nhiều khách hàng lựa chọn</strong></h3>
+	<div>
+		<strong>Tại sao nên đặt may áo bida tại DNY Sport?</strong></div>
+	<div>
+		Mặc dù nhu cầu đặt may áo bida theo yêu cầu ngày càng tăng, nhưng hầu hết các cửa hàng trên thị trường hiện nay chỉ cung cấp sản phẩm may sẵn, không thể tùy chỉnh theo mong muốn của khách hàng. Áo may sẵn thường thiếu sự độc đáo và cá tính, không có tên đội, logo, số áo hoặc thiết kế riêng biệt.</div>
+	<div>
+		DNY Sport cung cấp dịch vụ may áo bida theo yêu cầu, giúp khách hàng có được những mẫu áo ưng ý nhất với những ưu điểm vượt trội:</div>
+	<ul>
+		<li>
+			Thiết kế theo yêu cầu: Đội ngũ thiết kế chuyên nghiệp giúp khách hàng tạo nên những mẫu áo độc đáo, phù hợp với phong cách riêng.</li>
+		<li>
+			Chất liệu cao cấp: Sử dụng các loại vải chuyên dụng cho thể thao, co giãn tốt, thấm hút mồ hôi hiệu quả, mang lại sự thoải mái tối đa.</li>
+		<li>
+			Công nghệ in hiện đại: Công nghệ in chuyển nhiệt, thêu sắc nét, bền đẹp, không bong tróc sau thời gian dài sử dụng.</li>
+		<li>
+			Sản xuất cả đơn hàng nhỏ: Nhận đơn hàng chỉ từ 6 bộ, có thể đặt bổ sung thêm từ 1 áo ngay cả khi đơn hàng đã hoàn thành.</li>
+		<li>
+			Giao hàng nhanh chóng: Đáp ứng đơn hàng gấp chỉ trong vòng 36 tiếng.</li>
+		<li>
+			Giá cả cạnh tranh: Không qua trung gian, sản xuất trực tiếp tại xưởng, đảm bảo mức giá tốt nhất trên thị trường.</li>
+	</ul>
+	<div>
+		<strong>Quy trình đặt may áo bida tại DNY Sport</strong></div>
+	<div>
+		DNY Sport có quy trình đặt hàng chuyên nghiệp, giúp khách hàng dễ dàng sở hữu bộ áo bida ưng ý</div>
+	<div>
+		<div>
+			1. Lựa chọn mẫu áo: Khách hàng chọn mẫu áo bida yêu thích từ hình ảnh trên mạng, báo chí hoặc tự vẽ tay.</div>
+		<div>
+			2. Gửi yêu cầu thiết kế: Khách hàng gửi hình ảnh và yêu cầu chi tiết (logo, tên đội, số áo, chất liệu vải,...) qua email hoặc Zalo.</div>
+		<div>
+			3. Thiết kế sản phẩm: DNY Sport sẽ tiến hành thiết kế mẫu áo dựa trên yêu cầu của khách hàng và gửi mẫu thiết kế để duyệt.</div>
+		<div>
+			4. Sản xuất và hoàn thiện: Khi mẫu thiết kế được duyệt, công ty sẽ tiến hành sản xuất, in ấn và hoàn thiện áo.</div>
+		<div>
+			5. Giao hàng: Sản phẩm hoàn chỉnh sẽ được giao tận nơi cho khách hàng hoặc các shop theo yêu cầu.</div>
+		<div>
+			Với quy trình này, khách hàng sẽ dễ dàng sở hữu những chiếc áo bida đẹp và độc đáo cho đội của mình mà không lo lắng về chất lượng hay thời gian giao hàng.</div>
+	</div>
+	<p>
+		<img loading="lazy" src="https://dny.com.vn/upload/images/ao-bida-dep-thiet-ke-thoang-mat-ben-bi-dny-bida2502120004-1(2).jpg" alt="Quy trình đặt may áo bida ở DNY Sport rất dễ dàng và chuyên nghiệp"></p>
+	<h3>
+		<strong>Quy trình đặt may áo bida ở DNY Sport rất dễ dàng và chuyên nghiệp</strong> </h3>
+	<div>
+		<div>
+			Như vậy bạn đã biết đặt may áo bida tại DNY Sport mang đến vô số những lợi ích. Công ty cũng luôn có những chính sách hấp dẫn cho cho các đối tác là shop kinh doanh thời trang thể thao, hoặc khách hàng đặt may với số lượng lớn. Hãy liên hệ với chúng tôi theo theo địa chỉ : </div>
+		
+		<div>
+			<em>Công Ty TNHH May Mặc Đạt Như Ý</em></div>
+		<div>
+			<em>Địa chỉ: 98/1A2 Đông Hưng Thuận, Phường Đông Hưng Thuận, Q 12, TP. HCM</em></div>
+		<div>
+			<em>Hotline tư vấn: 0903 848 079</em></div>
+		<div>
+			<em>Email: thaonguyen@dny.com.vn</em></div>
+		
+		<div>
+			Ngoài đặt may <a href="danh-muc-ao-bida.html">áo bida</a> theo yêu cầu của khách hàng, DNY sport nhận đặt may các loại <a href="http://dny.com.vn/">quần áo thể thao</a> theo yêu cầu như :</div>
+		
+		<div>
+			<div>
+				<a href="danh-muc-ao-bong-da.html"><em>Áo bóng đá</em></a></div>
+			<div>
+				<a href="danh-muc-ao-pickleball.html"><em>Áo pickleball</em></a></div>
+			<div>
+				<a href="danh-muc-quan-ao-thu-mon.html"><em>Quần áo thủ môn</em></a></div>
+			<div>
+				<a href="https://dny.com.vn/quan-ao-trong-tai.html"><em>Quần áo trọng tài</em></a></div>
+			<div>
+				<a href="danh-muc-ao-cau-long.html"><em>Áo cầu lông</em></a></div>
+			<div>
+				<a href="danh-muc-ao-bong-chuyen.html"><em>Áo bóng chuyền</em></a></div>
+			<div>
+				<a href="https://dny.com.vn/ao-tennis.html"><em>Áo tennis</em></a></div>
+			<div>
+				<a href="danh-muc-ao-bong-chay.html"><em>Áo bóng chày</em></a></div>
+			<div>
+				<a href="https://dny.com.vn/ao-bong-nem.html"><em>Áo bóng ném</em></a></div>
+			<div>
+				<a href="danh-muc-ao-polo-t-shirt.html"><em>Áo polo – Áo T-shirt</em></a></div>
+			<div>
+				<a href="https://dny.com.vn/ao-runner.html"><em>Áo runner</em></a></div>
+			<div>
+				<a href="danh-muc-ao-cua-ro-xe-dap.html"><em>Áo cua-rơ xe đạp</em></a></div>
+			<div>
+				<a href="https://dny.com.vn/ao-dien-kinh.html"><em>Áo điền kinh</em></a></div>
+			<div>
+				<a href="danh-muc-ao-tap-gym.html"><em>Quần tập Gym</em></a></div>
+			<div>
+				<a href="danh-muc-ao-khoac.html"><em>Áo khoác</em></a></div>
+			<div>
+				<a href="danh-muc-quan-muay-thai.html"><em>Quần Muay Thai</em></a></div>
+			<div>
+				<a href="https://dny.com.vn/quan-vay-tennis.html"><em>Quần/Váy tennis</em></a></div>
+			<div>
+				<a href="danh-muc-dong-phuc-hoc-sinh.html"><em>Đồng phục học sinh</em></a></div>
+			<div>
+				<a href="https://dny.com.vn/dong-phuc-cong-so.html"><em>Đồng phục công sở</em></a></div>
+		</div>
+	</div>
+</div>
+                            
+        </div></article></main><footer id="bao-gia" class="dny-footer"><div class="footer-grid">
+<div class="company"><h2>Công ty TNHH May Mặc Đạt Như Ý</h2><p>Địa chỉ: <strong>98/1A2 Đông Hưng Thuận 17, P. Đông Hưng Thuận, TP Hồ Chí Minh</strong></p><p><small>MST: <strong>0313393486</strong> · Cấp ngày: <strong>11/08/2015</strong></small></p><p><small>Nơi cấp: <strong>Sở KH &amp; ĐT TP.HCM</strong></small></p><p>Hotline tư vấn: <a href="tel:0909362079">0909 362 079</a> - <a href="tel:0906362079">0906 362 079</a></p><p>Email: <a href="mailto:vanphong@dny.com.vn">vanphong@dny.com.vn</a></p><img class="badge" src="assets/082d5432afaa633ae205cc83.png" alt="Đã thông báo Bộ Công Thương"></div>
+<div><h2>CHÍNH SÁCH</h2><ul><li><a href="chinh-sach.html#thanh-toan">Thanh toán</a></li><li><a href="chinh-sach.html#van-chuyen">Vận chuyển</a></li><li><a href="chinh-sach.html#chinh-sach-bao-hanh">Chính sách bảo hành</a></li><li><a href="chinh-sach.html#chinh-sach-va-quy-dinh-chung">Chính sách và quy định chung</a></li><li><a href="chinh-sach.html#bao-mat-thong-tin">Bảo mật thông tin</a></li></ul><h2>Kết nối với DNY Sport</h2><div class="social"><a href="https://www.facebook.com/DNYsportSince2015" aria-label="Facebook"><img src="assets/ea0c0b6a81630851bc577db3.png" alt=""></a><a href="https://www.youtube.com/channel/UChRXoK1uPESP1sQuIye7qFw" aria-label="YouTube"><img src="assets/d0e868aa830c04cd26b4c654.png" alt=""></a><a href="https://www.tiktok.com/search?q=DNY%20Sport" aria-label="Tìm DNY Sport trên TikTok"><img src="assets/c61d8f0622315217a6675bec.png" alt=""></a></div></div>
+<a class="footer-media" href="https://www.google.com/maps/search/?api=1&amp;query=C%C3%B4ng%20ty%20TNHH%20May%20M%E1%BA%B7c%20%C4%90%E1%BA%A1t%20Nh%C6%B0%20%C3%9D"><img src="assets/c41cffe8c37679858459d51d.png" alt="Mở vị trí công ty trên Google Maps"></a>
+<a class="footer-media" href="https://www.youtube.com/channel/UChRXoK1uPESP1sQuIye7qFw" title="Mở kênh YouTube DNY Sport"><img src="assets/7a8e1def191a79f766e75976.png" alt="Ảnh giới thiệu xưởng may DNY Sport"></a>
+</div><div class="dny-copyright">Bản quyền thuộc về <strong>dny.com.vn</strong>. Thiết kế bởi <strong>Hpsoft.vn</strong></div></footer>
+<script>
+(()=>{const section=document.getElementById('mau-ao'),cards=Array.from(section.querySelectorAll('.grid>article')),input=document.getElementById('catalog-search'),pager=document.getElementById('catalog-pagination'),status=document.getElementById('catalog-status');const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();let page=1;const size=12;document.getElementById('catalog-controls').hidden=false;function render(scroll){const query=normalize(input.value.trim()),matches=cards.filter(c=>normalize(c.textContent+' '+(c.querySelector('img')?.alt||'')).includes(query)),pages=Math.ceil(matches.length/size);page=Math.min(page,Math.max(1,pages));cards.forEach(c=>c.hidden=true);matches.slice((page-1)*size,page*size).forEach(c=>c.hidden=false);status.textContent=matches.length?'Hiển thị '+((page-1)*size+1)+'–'+Math.min(page*size,matches.length)+' / '+matches.length+' mẫu':'0 mẫu phù hợp';document.getElementById('catalog-empty').hidden=matches.length>0;pager.replaceChildren();function button(label,target,disabled,current){const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=disabled;b.setAttribute('aria-label',typeof label==='number'?'Trang '+label:label);if(current)b.setAttribute('aria-current','page');b.onclick=()=>{page=target;render(true)};pager.append(b)}if(pages>1){button('← Trước',page-1,page===1);for(let i=1;i<=pages;i++)button(i,i,false,i===page);button('Sau →',page+1,page===pages)}if(scroll){section.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}}input.addEventListener('input',()=>{page=1;render(false)});render(false)})();
+</script>
+<link rel="stylesheet" href="./dny-theme-34tt.css?v=3"><script>document.addEventListener("click",function(event){const trigger=event.target.closest(".dny-policy-trigger");document.querySelectorAll(".dny-policy-menu.is-open").forEach(function(menu){if(!trigger||!menu.contains(trigger)){menu.classList.remove("is-open");menu.querySelector(".dny-policy-trigger").setAttribute("aria-expanded","false");}});if(trigger){event.preventDefault();const menu=trigger.closest(".dny-policy-menu"),open=menu.classList.toggle("is-open");trigger.setAttribute("aria-expanded",String(open));}});document.addEventListener("keydown",function(event){if(event.key==="Escape"){document.querySelectorAll(".dny-policy-menu.is-open").forEach(function(menu){menu.classList.remove("is-open");menu.querySelector(".dny-policy-trigger").setAttribute("aria-expanded","false");});}});</script></html>

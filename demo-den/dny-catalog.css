@@ -1,0 +1,21 @@
+#dny-catalog {max-width:1200px; margin:30px auto 48px; padding:0 18px; color:#101317; scroll-margin-top:60px}
+.cat-features {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cat-feature {position:relative;overflow:hidden;border-radius:12px;background:#ffffff}
+.cat-feature strong {position:absolute;top:0;right:5%;background:#da251d;color:#ffffff;padding:10px 12px;border-radius:0 0 6px 6px;text-transform:uppercase}
+.cat-cover {display:block;width:100%;aspect-ratio:1;object-fit:contain}
+.cat-thumbs {position:absolute;bottom:4%;left:5%;width:90%;display:flex;gap:8px;overflow:auto;padding:4px;background:rgba(13,13,13,0.502);border-radius:6px}
+.cat-thumbs button {border:2px solid transparent;padding:0;flex:0 0 22%;cursor:pointer;border-radius:5px;overflow:hidden}
+.cat-thumbs button[aria-pressed=true] {border-color:#da251d}
+.cat-thumbs img {width:100%;aspect-ratio:1.5;object-fit:cover;display:block}
+#dny-catalog .cat-group {margin:26px 0;background:#ffffff;border:1px solid #dbe5ef;border-radius:12px;padding:clamp(12px,2vw,22px);position:relative}
+#dny-catalog .cat-group header {position:static;display:flex;align-items:center;justify-content:space-between;background:#ffffff;border-bottom:1px solid #dbe5ef;padding:0 0 12px;gap:12px;box-shadow:none}
+#dny-catalog .cat-group h2 {font-size:clamp(16px,2vw,21px);line-height:1.3;color:#101317;margin:0;text-align:left}
+.cat-group header a {color:#bb2439;font-weight:700;white-space:nowrap}
+.cat-track {margin-top:16px;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 42px)/4);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.cat-product {display:grid;align-content:start;gap:6px;text-decoration:none;color:inherit;scroll-snap-align:start}
+.cat-product b {font-size:14px;line-height:1.4;min-height:2.8em}
+.cat-product img {width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:6px;background:#ffffff}
+.cat-product span {color:#bb2439}
+.cat-controls {display:flex;justify-content:flex-end;gap:6px;margin-top:6px}
+.cat-controls button {background:#ffffff;color:#101317;border:0;border-radius:6px;font-size:22px;width:36px;cursor:pointer}
+@media(max-width:700px){.cat-features{grid-template-columns:1fr}.cat-track{grid-auto-columns:calc((100% - 14px)/2)}}

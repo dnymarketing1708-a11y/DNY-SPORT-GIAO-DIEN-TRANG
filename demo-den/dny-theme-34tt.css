@@ -1,0 +1,432 @@
+/* DNY SPORT shared palette */
+:root{--dny-action:#0758ca;--dny-ink:#101317;--dny-muted:#40536d;--dny-border:#dbe5ef;--dny-paper:#ffffff;
+  --dny-page-gradient:none;
+  --dny-feature-gradient:#0668ff;
+  --dny-soft:#f1f5fb;color-scheme:light}
+html{background:var(--dny-paper)!important;color:var(--dny-ink)!important}
+body{background:var(--dny-page-gradient) var(--dny-paper)!important;color:var(--dny-ink)!important}
+body :is(h1,h2,h3,h4,h5,h6){color:var(--dny-ink)}
+a{color:inherit}a:hover{color:#0758ca}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--dny-action)!important;outline-offset:3px}
+::selection{background:var(--dny-action);color:#fff}
+header.dny-masthead,.header{background:#fff!important;color:#19191d!important;border-color:#dedee2!important;color-scheme:light}
+.dny-masthead>a:first-child,.logo_des{background:#fff!important;border-radius:5px;display:inline-block;padding:8px 12px}
+.dny-masthead small,.dny-masthead small a,.header .hotline_t,.header .hotline_t :is(p,strong,a),.header .right_mn{color:#19191d!important}
+.dny-masthead input[name=q],.header .search_top input[type=text]{background:#f5f5f6!important;color:#19191d!important;border-color:#d5d5da!important;color-scheme:light}
+.dny-masthead input[name=q]::placeholder,.header .search_top input[type=text]::placeholder{color:#65656e!important}
+nav.dny-shared-navigation,nav.dny-site-nav,.wap_menu,.menu_mb{border-bottom:2px solid var(--dny-action);background:var(--dny-feature-gradient)!important;color:#fff!important}
+nav.dny-shared-navigation>a,nav.dny-site-nav>a,.dny-about-menu>a,.sf-menu>li>a,.menu_mb>li>a{color:#fff!important}
+.dny-about-sub>a,.sf-menu ul,.sf-menu ul a{background:#0753c5!important;color:#fff!important;border-color:#333!important}
+.dny-about-sub>a:hover,.sf-menu ul a:hover{background:var(--dny-action)!important;color:#fff!important}
+.breadcrumb,main>nav[aria-label="Đường dẫn"]{background:transparent!important;color:var(--dny-muted)!important}.breadcrumb a{color:var(--dny-ink)!important}
+#gioi-thieu{background:transparent!important;color:var(--dny-ink)!important}
+#gioi-thieu :is(h1,h2,p,strong){color:var(--dny-ink)!important}
+.line{background:var(--dny-action)!important}
+.intro-cta a,.collection-cta a{background:var(--dny-action)!important;color:#fff!important;border-color:var(--dny-action)!important}
+.intro-cta a~a{background:#10213a!important;border:1px solid #717178!important;color:#fff!important}
+.dny-highlights{background:transparent!important;color:#fff!important;border-top:2px solid var(--dny-action)}
+#gioi-thieu .dny-highlights :is(strong,span,svg){color:#fff!important}
+.dny-highlights li+li{border-color:#ffffff55!important}
+#cam-ket{background:var(--dny-feature-gradient)!important;color:#fff!important}
+#cam-ket>div>h2,#cam-ket>div>h2 em,#cam-ket .dny-reasons-grid :is(h3,p){color:#fff!important}
+#cam-ket .dny-reason-icon{background:#f1f5fb!important;color:#0758ca!important}
+#cam-ket .dny-service-promises{border-color:#ffffff44!important}
+#cam-ket .dny-service-promises article{background:transparent!important;color:var(--dny-ink)!important;border-color:#ffffff55!important;border-top-color:var(--dny-action)!important;box-shadow:0 8px 24px #6e0f1726!important}
+#cam-ket .dny-service-promises :is(h3,p){color:var(--dny-ink)!important}
+#cam-ket .dny-service-promises strong{color:#0758ca!important}
+#cam-ket .promise-number{background:#f1f5fb!important;color:#0758ca!important}
+#cam-ket .dny-customer-message{background:transparent!important;border-color:#fff!important;color:#fff!important;box-shadow:0 12px 32px #600c1526!important}
+#cam-ket .dny-customer-message :is(h3,p,span){color:#fff!important}
+#cam-ket .dny-customer-message::before,#cam-ket .dny-customer-message::after{border-color:#ffffff66!important}
+#doi-tac{background:transparent!important;color:var(--dny-ink)!important}
+#doi-tac :is(h2,p){color:var(--dny-ink)!important}
+.logo-window,.logo-window .logos{background:#fff!important;border-radius:10px}
+#feedback{background:#fff!important;color:#101317!important;max-width:none}
+#feedback :is(h2,p){color:#101317!important}
+#feedback .cards{max-width:1170px;margin-left:auto;margin-right:auto}
+#feedback .cards a,#feedback .cards img{background:transparent!important;border-color:#333!important}
+#san-pham{background:transparent!important;color:var(--dny-ink)!important}
+#san-pham h2,#san-pham .featured-title{color:var(--dny-ink)!important}
+#san-pham .catalog>div{background:transparent!important;border-color:var(--dny-border)!important;box-shadow:0 6px 22px #15151508!important}
+#san-pham .catalog a:not(.category-cover){background:transparent!important;color:var(--dny-ink)!important;border-color:var(--dny-border)!important}
+#san-pham .catalog a:not(.category-cover):hover{background:#f1f5fb!important;color:#0758ca!important}
+#san-pham .catalog a:not(.category-cover)::after{color:var(--dny-action)!important}
+#san-pham .category-cover,#san-pham .category-cover span{color:#fff!important}
+#san-pham .featured img{background:#fff!important}
+#hoat-dong{background:#fff!important;color:#13232c!important;border-color:var(--dny-action)!important;box-shadow:0 16px 40px #0758ca12!important}
+#hoat-dong:before{background:#ffffff10!important}
+#hoat-dong .milestones-brand,#hoat-dong .milestones-panel>h2,#hoat-dong .milestones-panel>p{color:#13232c!important}
+#hoat-dong .milestones-panel>p::after{background:var(--dny-soft)!important}
+#hoat-dong .milestones-grid li{background:transparent!important;border-color:#dbe5ef!important;border-top-color:#13232c!important}
+#hoat-dong .milestones-grid :is(h3,p),#hoat-dong .milestone-top{color:#13232c!important}
+#hoat-dong .milestone-top svg{background:#edf3fb!important;color:#13232c!important}
+#hoat-dong .milestone-more{color:#13232c!important}
+#dny-catalog{background:transparent!important;color:var(--dny-ink)!important}
+#dny-catalog .cat-group{background:transparent!important;border-color:var(--dny-border)!important}
+#dny-catalog .cat-group:nth-of-type(even){background:transparent!important}
+#dny-catalog .cat-group header{background:transparent!important;border-color:var(--dny-border)!important}
+#dny-catalog .cat-group h2,.cat-product b{color:var(--dny-ink)!important}
+.cat-group header a,.cat-product span{color:#0758ca!important}
+.cat-controls button{background:var(--dny-action)!important;color:#fff!important}
+.cat-thumbs button[aria-pressed=true]{border-color:var(--dny-action)!important}
+header.hero{background:var(--dny-feature-gradient)!important;border-bottom-color:var(--dny-action)!important;color:#fff!important}
+header.hero>span{color:#fff!important}header.hero h1,header.hero p{color:#fff!important}
+header.hero>a{background:var(--dny-action)!important;color:#fff!important}
+.list-head,.list-head h2,.catalog-head,.catalog-head h2{color:var(--dny-ink)!important}
+.grid>article{background:transparent!important;border-color:var(--dny-border)!important;box-shadow:0 6px 20px #15151508!important}
+.card-body h3{color:var(--dny-ink)!important}.card-body p,.product-count,.catalog-status{color:var(--dny-muted)!important}
+.card-body .cta{background:var(--dny-action)!important;border-color:var(--dny-action)!important;color:#fff!important}
+.card-body .cta:hover{background:#073e8d!important}
+.catalog-pagination button,.catalog-pager button{background:var(--dny-soft)!important;color:var(--dny-ink)!important;border-color:var(--dny-border)!important}
+.catalog-pagination button[aria-current=page],.catalog-pager button[aria-current=page],button[aria-current=page]{background:var(--dny-action)!important;color:#fff!important}
+.dny-guide,.dny-guide-full,.article-section,.theh,.tab-content{background:transparent!important;color:var(--dny-ink)!important}
+.dny-guide :is(h2,h3,p,span,div,strong),.dny-guide-full :is(h2,h3,p,span,div,strong),.article-section :is(h2,h3,p,span,div,strong),.theh :is(h1,h2,h3,h4,p,span,div,strong){color:var(--dny-ink)!important}
+.dny-guide a,.dny-guide-full a,.article-section a,.theh a,.gs-guide a:not(.cta){color:#0758ca!important}
+.article-eyebrow,.article-section h2 small{color:#0758ca!important}
+.dny-full-toc,.guide-toc{background:transparent!important;border-color:var(--dny-border)!important;color:var(--dny-ink)!important}
+.dny-guide.dny-guide-full,
+.dny-guide-full .dny-full-toc,
+.dny-guide-full .article-section {
+  background: transparent !important;
+}
+.guide-toc :is(span,a){color:#0758ca!important}
+.article-section,.gs-prep,.gs-specs td,.gs-specs th,.gs-order-grid>*{border-color:var(--dny-border)!important}
+.name_pro_de,.name_pro,.title_caten h1{color:var(--dny-ink)!important}
+.row-product > .product-info{background:transparent!important;color:var(--dny-ink)!important}
+.product-info .gg .giabnct{color:#0758ca!important}
+.dny-contact-actions a,.dny-product-contact{background:var(--dny-action)!important;color:#fff!important;border-color:var(--dny-action)!important}
+.dny-product-contact:hover{background:#073e8d!important}
+.themvaogio{color:#0758ca!important;border-color:var(--dny-action)!important;background:#f1f5fb!important}
+.mg-main-box,.mg-thumb-item{background:#fff!important}.mg-thumb-item{border-color:var(--dny-border)!important}.mg-thumb-item.active{border-color:var(--dny-action)!important}
+.sz-card,.sz-result-box,.size-suggestion-widget,.gs-quote,.gs-note,.box_dkkm{background:transparent!important;border-color:var(--dny-border)!important;color:var(--dny-ink)!important}
+.sz-gender-tabs,.tab-list{background:transparent!important;border-color:var(--dny-border)!important}
+.sz-tab,.tab{color:var(--dny-muted)!important}.sz-tab.active,.tab.active{background:var(--dny-action)!important;color:#fff!important}
+.title_box_dm,.title_f,.titlef,.title_box_r,.title_box_r>span{background:var(--dny-action)!important;color:#fff!important;border-color:var(--dny-action)!important}
+.title_box_r:before,.title_box_r:after{border-color:#801711!important}
+.boxright,.ct_br{border-color:var(--dny-border)!important}.box_hotline a{color:#0758ca!important}
+input:not([type=submit]):not([type=button]),select,textarea,.sz-input{background:var(--dny-soft)!important;color:var(--dny-ink)!important;border-color:var(--dny-border)!important;color-scheme:light}
+input::placeholder,textarea::placeholder{color:var(--dny-muted)!important}
+.dny-masthead form button,.search_top input[type=submit],.sz-btn{background:var(--dny-action)!important;color:#fff!important;border-color:var(--dny-action)!important}
+#bao-gia,footer.dny-footer,.dny-footer,.wap_col_f{background:#073e8d!important;color:#fff!important;border-top:3px solid var(--dny-action)!important}
+.dny-footer :is(h2,h3,p,li,a,strong,span),.wap_col_f :is(h2,h3,p,li,a,strong,span){color:#f1f1f3!important}
+.dny-footer a:hover{color:#fff!important}.dny-copyright{background:#000!important;color:#fff!important}
+#footer{background:#073e8d!important;color:#fff!important}
+#footer .wap_col_f{background:#073e8d!important;color:#fff!important}
+#footer .wap_bqtt{background:#000!important;color:#fff!important;border-top:1px solid rgba(255,255,255,.14)!important}
+#footer .wap_bqtt :is(.bq,a,b,strong,span){color:#f1f1f3!important}
+#footer .wap_col_f :is(.title_f,.titlef){background:transparent!important;color:#fff!important;border-color:transparent!important;box-shadow:none!important}
+#footer .wap_col_f .title_f>a,#footer .wap_col_f .titlef>span{background:transparent!important;color:#fff!important;border:0!important;box-shadow:none!important;padding:0!important}
+.dny-section-rail a span{background:var(--dny-soft)!important;color:var(--dny-ink)!important;border-color:var(--dny-border)!important}
+.dny-section-rail a[aria-current=location] span{background:var(--dny-action)!important;color:#fff!important}
+.catalog-search,.section-head,.section-head h2,.featured-title{color:var(--dny-ink)!important}
+.section-head>a{color:#0758ca!important}
+.catalog-empty,.dny-guide figcaption,.dny-guide-full figcaption,.article-section figcaption{color:var(--dny-muted)!important}
+.guide-toc summary,.dny-full-toc summary{color:var(--dny-ink)!important}
+.featured-title+p{color:var(--dny-muted)!important}
+.gs-guide{background:transparent!important;color:var(--dny-ink)!important}
+.gs-guide :is(h2,h3,h4,p,li,td,th,figcaption,strong,span,div){color:var(--dny-ink)!important}
+.gs-guide a:not(.cta){color:#0758ca!important;background:transparent!important;border-color:var(--dny-border)!important}
+.gs-guide .cta{background:var(--dny-action)!important;color:#fff!important;border-color:var(--dny-action)!important}
+.wap_ml{background:transparent!important;color:var(--dny-ink)!important;border-color:var(--dny-border)!important}
+.wap_ml :is(p,span,a,li){color:var(--dny-ink)!important}
+.wap_ml a:hover{color:#0758ca!important}
+.product-info .box_mota,.product-info .box_mota :is(p,div,span,strong){color:var(--dny-ink)!important}
+.product-info .box_mota a,.product-info .box_mota a *{color:#0758ca!important}
+.dny-guide a *,.dny-guide-full a *,.article-section a *{color:inherit!important}
+#goi-y-size{color:var(--dny-ink)!important}
+#goi-y-size .sz-result-box :is(div,span,strong,b,i,p),#goi-y-size label{color:var(--dny-ink)!important}
+#goi-y-size .sz-result-box .sz-num,#goi-y-size .sz-result-box .sz-badge{background:var(--dny-action)!important;color:#fff!important}
+#goi-y-size .sz-info i{color:var(--dny-muted)!important}
+@media(min-width:901px) and (max-width:1200px){nav.dny-shared-navigation{gap:12px 20px!important}nav.dny-shared-navigation .dny-nav-favorites{margin-left:0}}
+
+.dny-guide-full .partner-contact {
+  border: 1px solid #0758ca;
+  border-left-width: 4px;
+  border-radius: 12px;
+  padding: clamp(16px, 3vw, 28px);
+  margin-top: 24px;
+  overflow-wrap: anywhere;
+}
+.dny-guide-full .partner-contact > p:first-child { margin-top: 0; }
+.dny-guide-full .partner-contact > div:last-child { margin-bottom: 0; }
+
+/* Map and workshop preview */
+@media (min-width: 951px) {
+  .dny-footer .footer-grid {
+    grid-template-columns: minmax(0, 1.26fr) minmax(0, .84fr) repeat(2, minmax(0, 1fr));
+  }
+}
+.dny-footer .footer-grid > .footer-media {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .32);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .2);
+}
+.dny-footer .footer-grid > .footer-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+}
+.dny-footer .footer-grid > .footer-media:is(:hover, :focus-visible) {
+  border-color: #0758ca;
+}
+@media (max-width: 550px) {
+  .dny-footer .footer-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Local menu destinations */
+body:has(.dny-resource) {
+  margin: 0;
+  font: 16px/1.65 Arial, sans-serif;
+}
+.dny-resource {
+  box-sizing: border-box;
+  max-width: 1080px;
+  margin: auto;
+  padding: 36px 22px 64px;
+}
+.dny-resource h1 { font-size: clamp(28px, 4vw, 44px); margin: 12px 0 24px; }
+.dny-resource h2 { font-size: 22px; margin: 0 0 8px; }
+.dny-resource p { max-width: 75ch; margin: 0 0 12px; }
+.dny-resource section {
+  border-top: 1px solid rgba(255,255,255,.23);
+  padding: 20px 0;
+  scroll-margin-top: 20px;
+}
+.dny-resource a { color: #ffa39c; }
+.dny-font-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,270px),1fr)); gap: 24px; }
+.dny-font-list img { display: block; width: 100%; height: auto; margin-bottom: 12px; }
+
+.dny-policy .theh,
+.dny-policy .theh :is(p, div, span, li, strong, b, em, h1, h2, h3, h4, td, th) {
+  color: var(--dny-ink) !important;
+  background-color: transparent !important;
+}
+.dny-policy .theh a, .dny-policy .theh a * { color: #ffa39c !important; }
+.dny-policy .theh { overflow-x: auto; }
+.dny-policy .theh img { max-width: 100%; height: auto; }
+
+/* Policy pages: clear white reading cards with DNY red accents */
+.dny-policy.dny-resource {
+  max-width: 1240px;
+  padding: 38px clamp(16px, 4vw, 48px) 72px;
+}
+.dny-policy .policy-main > h1 {
+  color: #102b4e !important;
+  border-left: 5px solid #0758ca;
+  padding-left: 16px;
+  margin-bottom: 28px;
+}
+.dny-policy .policy-main > section {
+  background: #fff;
+  color: #242329;
+  border: 1px solid #dbe5ef;
+  border-top: 4px solid #0758ca;
+  border-radius: 12px;
+  padding: clamp(20px, 3vw, 38px);
+  margin: 0 0 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .16);
+}
+.dny-policy .policy-main > section > h2 {
+  color: #073e8d !important;
+  font-size: clamp(21px, 2.4vw, 27px);
+  line-height: 1.3;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #dbe5ef;
+  margin-bottom: 20px;
+}
+.dny-policy .theh,
+.dny-policy .theh :is(p, div, span, li, strong, b, em, h1, h2, h3, h4, td, th, blockquote) {
+  color: #29272a !important;
+  background-color: transparent !important;
+  line-height: 1.75;
+}
+.dny-policy .theh {
+  font-size: 16px;
+  overflow-x: auto;
+}
+.dny-policy .theh :is(h1, h2, h3, h4) {
+  color: #a91d19 !important;
+  margin: 1.25em 0 .5em;
+}
+.dny-policy .theh a,
+.dny-policy .theh a * {
+  color: #073e8d !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.dny-policy .theh img { max-width: 100%; height: auto; }
+.dny-policy .theh table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+.dny-policy .theh :is(th, td) {
+  border: 1px solid #e5d5d4;
+  padding: 10px 12px;
+}
+.dny-policy .theh th {
+  background: #f1f5fb !important;
+  color: #8e1b17 !important;
+}
+@media (max-width: 600px) {
+  .dny-policy.dny-resource { padding: 26px 14px 48px; }
+  .dny-policy .policy-main > section { padding: 20px 16px; }
+  .dny-policy .theh { font-size: 15px; }
+}
+
+.dny-policy-menu{position:relative;display:inline-flex;align-items:center}
+.dny-policy-menu>.dny-policy-trigger{display:inline-block;color:#fff;text-decoration:none;white-space:nowrap}
+.dny-policy-dropdown{display:none;position:absolute;top:100%;left:0;z-index:10000;min-width:240px;padding-top:8px;text-align:left}
+.dny-policy-dropdown>a{display:block;padding:12px 15px;background:#0753c5;color:#fff!important;border-bottom:1px solid rgba(255,255,255,.24);font:14px/1.35 Arial,sans-serif;text-decoration:none;white-space:normal}
+.dny-policy-dropdown>a:hover{background:#073e8d!important;color:#fff!important}
+.dny-policy-menu:hover>.dny-policy-dropdown,.dny-policy-menu:focus-within>.dny-policy-dropdown,.dny-policy-menu.is-open>.dny-policy-dropdown{display:block}
+.dny-policy-menu>.dny-policy-trigger::after{content:"";display:inline-block;margin:0 0 3px 7px;border:4px solid transparent;border-top-color:currentColor;transform:translateY(2px)}
+
+/* DNY light palette */
+:root, html body {
+  --dny-page-gradient:none;
+  --dny-feature-gradient:#0668ff;
+  --dny-paper: #ffffff;
+  --dny-soft: #f1f5fb;
+  --dny-ink: #101317;
+  --dny-muted: #40536d;
+}
+html:root, html body, html body.dny-original-page, html body:has(.dny-resource) {
+  background: #ffffff !important; color: #101317 !important; color-scheme: light;
+}
+html body header.dny-masthead, html body .news-top, html body.dny-original-page .header {
+  background: #fff !important; color: #171719 !important;
+}
+html body header.dny-masthead :is(small,small a), html body .header .hotline_t :is(p,strong,a) {color:#171719!important}
+html body header.dny-masthead > a:first-child {background:#fff!important; padding:6px 10px;border-radius:4px}
+html body header.dny-masthead form input[name=q] {color-scheme:light;background:#f5f5f6!important;color:#171719!important;border:1px solid #aaa!important}
+html body header.dny-masthead form input[name=q]::placeholder {color:#595960!important}
+html body nav:is(.dny-site-nav,.dny-shared-navigation),html body .wap_menu {background:#0668ff!important;border-bottom:1px solid #dbe5ef!important}
+html body .reader,html body .news-layout {color:#101317}
+html body .reader > nav,html body .reader article header p {color:#40536d}
+html body .reader :is(footer,article>header,th,td),html body .news-sidebar section {border-color:#dbe5ef}
+html body .news-sidebar section {background:#ffffff}
+html body .news-sidebar h2 {background:#0753c5;color:#fff}
+html body .dny-policy.dny-resource,html body .dny-policy .policy-main > section,html body .dny-policy .theh table {background:#ffffff!important;color:#101317!important}
+html body .dny-policy .theh :is(p,span,li,strong,td) {color:#101317!important}
+html body .dny-policy .theh th {background:#0753c5!important;color:#fff!important}
+html body .dny-policy .theh a,html body .dny-policy .theh a * {color:#0758ca!important}
+
+/* Main-site information widgets on the policy page. */
+.dny-policy.policy-layout{display:grid;grid-template-columns:minmax(0,1fr) 273px;gap:28px;align-items:start}
+.policy-main{min-width:0}
+.policy-sidebar{min-width:0;display:grid;gap:20px}
+.policy-widget{overflow:hidden;background:#fff;color:#171717;border:1px solid #777;padding:0 10px 10px}
+.policy-widget h2{margin:8px -10px 18px!important;padding:12px 14px;background:#073d91;color:#fff!important;font-size:16px!important;line-height:1.3;border:0}
+.policy-video{position:relative;width:100%;aspect-ratio:16/9;background:#111}
+.policy-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.policy-support{position:relative;display:block;color:#fff!important;text-decoration:none}
+.policy-support img{display:block;width:100%;height:auto}
+.policy-support span{position:absolute;left:0;right:0;bottom:0;padding:5px 10px;background:rgba(255,255,255,.82);color:#e21f26;font-size:18px;font-weight:700;text-align:center}
+.policy-fanpage{min-height:305px;overflow:hidden}
+.policy-fanpage .fb-page,.policy-fanpage blockquote{max-width:100%}
+@media(max-width:900px){.dny-policy.policy-layout{grid-template-columns:minmax(0,1fr)}.policy-sidebar{width:min(100%,300px);margin:20px auto 0}}
+
+.dny-resource .policy-sidebar .policy-widget {
+  box-sizing: border-box;
+  padding: 0 0 10px;
+  overflow: visible;
+  border: 1px solid #777;
+}
+.policy-sidebar .policy-widget h2 {
+  position: relative;
+  box-sizing: border-box;
+  width: 84%;
+  margin: 7px 0 8px -8px !important;
+  padding: 10px 14px;
+}
+.policy-widget h2::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  border: 4px solid transparent;
+  border-top-color: #042358;
+  border-right-color: #042358;
+}
+.policy-widget .policy-video { width: auto; margin: 18px 10px 0; }
+.policy-video a,.policy-video img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.policy-video b { position: absolute; inset: 50% auto auto 50%; transform: translate(-50%,-50%); padding: 5px 23px; background: #f00; color: white; border-radius: 10px; }
+.policy-sidebar .policy-widget:has(.policy-support) { padding-bottom: 0; }
+.policy-support span { bottom: 8px; }
+.policy-sidebar .policy-facebook { display: block; position: relative; margin: 16px 10px 0; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; background: white; color: #171717; text-decoration: none; }
+.policy-cover { display: block; width: 100%; height: 108px; object-fit: cover; }
+.policy-avatar { position: absolute; top: 83px; left: 10px; width: 60px; height: 60px; border: 2px solid white; border-radius: 50%; background: white; object-fit: contain; }
+.policy-facebook strong,.policy-facebook small { display: block; padding-left: 80px; }
+.policy-facebook small { padding-bottom: 14px; color: #174681; }
+@media (min-width:901px) and (min-height:700px) {
+  .policy-sidebar { position: sticky; top: 10px; }
+}
+/* Keep policy section titles distinct from headings inside the text. */
+html body .dny-policy .policy-main > section {
+  background: #ffffff !important;
+  border-color: #dbe5ef;
+  border-top-color: #0758ca;
+  margin-bottom: 28px;
+}
+.dny-policy .policy-main > section > h2 {
+  background: linear-gradient(105deg, #073e8d, #0753c5);
+  color: #fff !important;
+  border: 0;
+  border-left: 4px solid #ff746b;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin: 0 0 20px;
+}
+/* Draw the breadcrumb icon without the legacy Glyphicons font. */
+.breadcrumb .glyphicon.glyphicon-link {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  background: currentColor;
+  vertical-align: -.1em;
+  clip-path: polygon(50% 0,100% 43%,85% 43%,85% 100%,60% 100%,60% 68%,40% 68%,40% 100%,15% 100%,15% 43%,0 43%);
+}
+.breadcrumb .glyphicon.glyphicon-link::before {
+  content: none;
+}
+/* Product copy may contain legacy font colors inside the link. */
+#chitiet a[href]:not(.cta, .gs-actions a) {
+  color: #0758ca !important;
+}
+#chitiet a[href]:not(.cta, .gs-actions a) :is(font, span, strong, b, i, em, u) {
+  color: inherit !important;
+}
+#chitiet a[href]:not(.cta, .gs-actions a):is(:hover, :focus-visible) {
+  color: #073e8d !important;
+  text-decoration: underline;
+}
+/* Colors for legacy styles embedded in the individual pages. */
+html body.dny-original-page, html body.dny-original-page > .container,
+html body.dny-original-page :is(.icon-wrapper,.icon-wrapper .bottom strong,.icon-wrapper .bottom span,.title_yk,.theh,.title_caten,.breadcrumb),
+html body .dny-consult-form, .dny-consult-form .dny-form-divider span,
+html body :is(.input-contact-form,.message-contact-form,.inputtext,.catalog-search input,.sz-input,.dny-form-input,.dny-form-textarea),
+main .grid article, html body main :is(.seo-section,.seo-article,.seo-contact,.seo-toc a) {
+  background-color:#fff !important;
+  color:#101317 !important;
+  border-color:#dbe5ef !important;
+}
+html body.dny-original-page { background-image:none !important }
+html body header.dny-masthead form button { background:#0087ff !important; color:white !important }
+html body nav.dny-shared-navigation .dny-nav-favorites b { background:#bb2439 }
+html body .dny-form-title, .register-field label, .title_caten, .title_hotn :is(h1,a),
+main .grid article :is(small,p,h3), main .seo-section :is(h2,h3,p,small), main .seo-article :is(h2,h3,p,li) {
+  color:#172b45 !important;
+}
+main .seo-section :is(.seo-kicker,.seo-contact a), .dny-form-label,
+.dny-consult-form .dny-form-divider span { color:#0758ca !important }
+main .grid article .cta, .dny-consult-form .dny-form-submit, .dny-consult-form .dny-social-btn,
+main .seo-toc b { background:#0758c9 !important; color:white !important }
+main .grid article .cta:hover, .dny-consult-form .dny-form-submit:hover { background:#073e8d !important }
+main .seo-section .seo-toc a:hover { color:#0758ca !important; border-color:#0758ca !important }

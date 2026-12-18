@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DNY SPORT · Xem trên điện thoại</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#edf3fb;color:#102a4a;font:15px/1.45 Arial,sans-serif}
+header{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;padding:14px;background:white;border-bottom:1px solid #dbe5ef}
+strong{color:#0758ca;margin-right:8px}
+button,select{background:#fff;border:1px solid #b9cce4;border-radius:8px;color:inherit;font:inherit;padding:9px 12px;cursor:pointer}
+button:hover,button:focus-visible{background:#edf3fb}
+button:first-of-type{background:#0758ca;color:white;border-color:#0758ca}
+main{display:grid;justify-items:center;gap:12px;padding:12px 0 20px}
+p{margin:0;text-align:center;color:#40536d;padding:0 10px;font-size:14px}
+iframe{display:block;border:0;background:white;box-shadow:0 0 0 5px #102a4a,0 12px 30px #102a4a25;border-radius:12px;max-width:100%;height:min(844px,calc(100dvh - 150px));min-height:360px}
+</style>
+</head>
+<body>
+<header>
+  <strong>DNY SPORT</strong>
+  <select aria-label="Chiều rộng màn hình">
+    <option>320 px</option><option>360 px</option><option>375 px</option>
+    <option selected>390 px</option><option>412 px</option><option>430 px</option>
+  </select>
+  <button data-page="index.html">Trang chủ</button>
+  <button data-page="danh-muc-ao-bong-da.html">Danh mục</button>
+  <button data-page="san-pham-d5d97c1b816efc98.html">Chi tiết sản phẩm</button>
+</header>
+<main>
+  <p>Cuộn trong khung để xem trang. Bấm ☰ Menu để thử điều hướng.</p>
+  <iframe title="Giao diện điện thoại DNY SPORT" width="390" src="demo-den/index.html"></iframe>
+</main>
+<script>
+const frame = document.querySelector('iframe');
+const size = document.querySelector('select');
+size.onchange = () => frame.width = parseInt(size.value, 10);
+size.onchange();
+for (const button of document.querySelectorAll('button')) {
+  button.onclick = () => frame.src = 'demo-den/' + button.dataset.page;
+}
+</script>
+</body>
+</html>

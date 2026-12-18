@@ -1,0 +1,75 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #171717; font-family: Arial, sans-serif; }
+.reader { width: min(100% - 40px, 800px); margin: 36px auto 72px; overflow-wrap: anywhere; }
+.reader > nav, .reader article header p { color: #555; font-size: 14px; }
+.reader a { color: inherit; text-underline-offset: .18em; }
+.reader h1 { font-size: clamp(30px, 4vw, 48px); line-height: 1.14; letter-spacing: -.025em; margin: 28px 0 14px; }
+.reader article > header { padding-bottom: 18px; border-bottom: 1px solid #ccc; margin-bottom: 30px; }
+.story { font-size: 17px; line-height: 1.7; }
+.story img { display: block; max-width: 100%; height: auto; margin: 1em auto; }
+.story table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.story td, .story th { border: 1px solid #ccc; padding: 6px; }
+.reader footer { margin-top: 40px; border-top: 1px solid #ccc; padding-top: 20px; font-weight: bold; }
+:root { --dny-feature-gradient:#0668ff; }
+.news-top .dny-masthead > a:first-child { padding: 8px 12px; }
+.news-top .dny-masthead small a { text-decoration: none; }
+.news-top .dny-masthead form button { background: #0758ca; }
+.news-top .dny-policy-trigger::after { content: ""; display: inline-block; margin-left: 7px; border: 4px solid transparent; border-top-color: currentColor; }
+.news-top .dny-policy-dropdown a { background: #0753c5; color: #fff; }
+.dny-policy-menu { position: relative; }
+.dny-policy-menu a { color: inherit; text-decoration: none; }
+.dny-policy-dropdown { display: none; position: absolute; top: 100%; left: 0; min-width: 210px; z-index: 5; }
+.dny-policy-dropdown a { display: block; padding: 10px; }
+.dny-policy-menu:hover .dny-policy-dropdown, .dny-policy-menu:focus-within .dny-policy-dropdown { display: block; }
+.news-top { position: sticky; top: 0; z-index: 10; background: #fff; }
+.news-layout { width: min(calc(100% - 40px), 1170px); margin: 32px auto 72px; display: grid; grid-template-columns: minmax(0,1fr) 272px; align-items: start; gap: clamp(24px,4vw,60px); }
+.news-layout .reader { width: 100%; min-width: 0; margin: 0; }
+.news-sidebar { position: sticky; top: calc(var(--news-header-height) + 12px); max-height: calc(100dvh - var(--news-header-height) - 24px); overflow: auto; scrollbar-width: thin; }
+.news-sidebar section { border: 1px solid #ddd; margin-bottom: 16px; }
+.news-sidebar h2 { background: #191919; color: #fff; font: bold 14px/1.4 Arial,sans-serif; padding: 12px 16px; margin: 0; text-transform: uppercase; }
+.news-sidebar h2 a { color: inherit; text-decoration: none; }
+.news-sidebar iframe { display: block; width: 100%; height: 300px; border: 0; }
+.news-sidebar section:first-child iframe { height: auto; aspect-ratio: 16/9; }
+.news-hotline { display: grid; color: #171717; font-weight: bold; text-decoration: none; text-align: center; }
+.news-hotline img { width: 100%; display: block; grid-area: 1/1; }
+.news-hotline span { grid-area: 1/1; align-self: end; background: #fffffff0; padding: 6px; }
+@media (max-width: 800px) {
+  .news-layout { grid-template-columns: minmax(0,1fr); }
+  .news-sidebar { position: static; max-height: none; width: min(100%, 272px); margin: auto; }
+  .news-top .dny-masthead { gap: 6px 14px; padding: 8px 14px; }
+  .news-top .dny-masthead img { width: 78px; }
+  .news-top .dny-masthead form { flex: 1 1 155px; }
+  .news-top .dny-masthead small { font-size: 11px; }
+  .news-top nav.dny-shared-navigation { flex-wrap: nowrap!important; justify-content: start!important; overflow-x: auto; }
+  .news-top nav.dny-shared-navigation:focus-within { flex-wrap: wrap!important; overflow: visible; }
+}
+
+/* DNY light palette */
+:root, html body {
+  --dny-page-gradient:none;
+  --dny-feature-gradient:#0668ff;
+  --dny-paper: #ffffff;
+  --dny-soft: #f1f5fb;
+  --dny-ink: #101317;
+  --dny-muted: #40536d;
+}
+html:root, html body, html body.dny-original-page, html body:has(.dny-resource) {
+  background: #ffffff !important; color: #101317 !important; color-scheme: light;
+}
+html body header.dny-masthead, html body .news-top, html body.dny-original-page .header {
+  background: #fff !important; color: #171719 !important;
+}
+html body header.dny-masthead :is(small,small a), html body .header .hotline_t :is(p,strong,a) {color:#171719!important}
+html body header.dny-masthead > a:first-child {background:#fff!important; padding:6px 10px;border-radius:4px}
+html body header.dny-masthead form input[name=q] {color-scheme:light;background:#f5f5f6!important;color:#171719!important;border:1px solid #aaa!important}
+html body header.dny-masthead form input[name=q]::placeholder {color:#595960!important}
+html body nav:is(.dny-site-nav,.dny-shared-navigation),html body .wap_menu {background:#0668ff!important;border-bottom:1px solid #dbe5ef!important}
+html body .reader,html body .news-layout {color:#101317}
+html body .reader > nav,html body .reader article header p {color:#40536d}
+html body .reader :is(footer,article>header,th,td),html body .news-sidebar section {border-color:#dbe5ef}
+html body .news-sidebar section {background:#ffffff}
+html body .news-sidebar h2 {background:#0753c5;color:#fff}
+html body .dny-policy.dny-resource,html body .dny-policy > section,html body .dny-policy .theh table {background:#ffffff!important;color:#101317!important}
+html body .dny-policy .theh :is(p,span,li,strong,td) {color:#101317!important}
+html body .dny-policy .theh th {background:#0753c5!important;color:#fff!important}
+html body .dny-policy .theh a,html body .dny-policy .theh a * {color:#0758ca!important}

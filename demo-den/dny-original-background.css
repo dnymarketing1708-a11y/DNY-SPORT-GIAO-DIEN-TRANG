@@ -1,0 +1,52 @@
+html:has(body.dny-original-page) {
+  min-height: 100%;
+  background: #ffffff !important;
+}
+body.dny-original-page {
+  min-height: 100vh;
+  color: #101317 !important;
+  background: linear-gradient(90deg, #ffffff 8%, #fff 50%, #fff 100%) fixed !important;
+}
+body.dny-original-page .header {
+  background: #fff !important;
+  color: #19191d !important;
+}
+body.dny-original-page .header :is(p, strong, a) { color: #19191d !important; }
+body.dny-original-page .container,
+body.dny-original-page .row,
+body.dny-original-page .theh,
+body.dny-original-page .title_caten,
+body.dny-original-page .breadcrumb,
+body.dny-original-page .item_n,
+body.dny-original-page .item_nh {
+  background: transparent !important;
+}
+body.dny-original-page > .container {
+  color: #101317 !important;
+}
+body.dny-original-page :is(.breadcrumb, .breadcrumb a, .title_caten h1, .theh, .theh p, .theh li, .theh span, .theh strong, .theh h1, .theh h2, .theh h3, .item_n, .item_n a, .item_nh, .item_nh a, .mt_n, .list_info_new) {
+  color: #101317 !important;
+}
+body.dny-original-page .theh a,
+body.dny-original-page .theh a * { color: #0758ca !important; }
+body.dny-original-page .item_n { border-bottom-color: #ffffff33 !important; }
+body.dny-original-page .header input[type=text] {
+  background: #f5f5f6 !important;
+  color: #19191d !important;
+}
+
+body.dny-original-page .sf-menu,
+body.dny-original-page .wap_menu,
+body.dny-original-page .menu_mb {
+  background: linear-gradient(105deg, #073e8d 12%, #073e8d 64%, #073e8d 100%) !important;
+  color: #fff !important;
+}
+body.dny-original-page .sf-menu > li > a,
+body.dny-original-page .menu_mb > li > a {
+  color: #fff !important;
+}
+body.dny-original-page .sf-menu ul a,
+body.dny-original-page .menu_mb ul a {
+  background: #0753c5 !important;
+  color: #fff !important;
+}

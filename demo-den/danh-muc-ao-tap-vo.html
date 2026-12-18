@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="dny-mobile.css" media="screen and (max-width: 760px)"><script defer src="dny-mobile.js"></script>
+<title>ÁO TẬP VÕ | DNY SPORT</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#161616;color:#f5f5f7;font:16px/1.5 Arial,sans-serif}main{max-width:1290px;margin:auto;padding:24px clamp(16px,4vw,52px) 60px}a{color:inherit}nav{font-size:14px;margin-bottom:16px}.hero{background:linear-gradient(115deg,#0d0d0d,#0d0d0d);color:#ffffff;border-radius:22px;padding:clamp(25px,6vw,68px);border-bottom:5px solid #ffbe00}.hero span,small{font-weight:700;letter-spacing:.08em}.hero span{color:#ffbe00}h1{font-size:clamp(34px,7vw,80px);line-height:1;margin:12px 0}.hero p{display:block;width:100%;max-width:none!important;margin:16px 0 20px;color:#ffffff;font-size:clamp(16px,1.5vw,19px);line-height:1.65}.hero a{display:inline-block;background:#ffbe00;color:#f5f5f7;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700}.section-head{display:flex;gap:12px;justify-content:space-between;align-items:baseline;flex-wrap:wrap;margin:26px 0 12px}.section-head h2{margin:0}.section-head a{color:#f5f5f7}.product-count{font-size:16px;font-weight:400;color:#f5f5f7}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}article{overflow:hidden;background:#161616;border:1px solid #333333;border-radius:16px;box-shadow:0 6px 16px rgba(0,0,0,0.051)}article img{display:block;width:100%;height:auto;aspect-ratio:1}.card-body{padding:14px}small{color:#f5f5f7;font-size:11px}h3{font-size:19px;margin:4px 0}article p{margin:0 0 12px;color:#f5f5f7;font-size:14px}.cta{display:block;padding:8px;border:1px solid #333333;border-radius:8px;text-align:center;color:#f5f5f7;font-weight:700;text-decoration:none}article:first-child .cta,.cta:hover{background:#da251d;color:#ffffff}.cta:focus-visible{outline:3px solid #da251d;outline-offset:2px}@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}@media(max-width:365px){.grid{grid-template-columns:1fr}}
+.seo-section{margin-top:30px;padding:clamp(22px,4vw,42px);border:1px solid #333333;border-radius:18px;background:#161616;box-shadow:0 10px 28px rgba(0,0,0,0.039)}
+.seo-heading{max-width:850px}
+.seo-kicker{color:#f5f5f7;font-size:11px;letter-spacing:.14em}
+.seo-heading h2{margin:8px 0 10px;font-size:clamp(24px,3vw,34px);line-height:1.2;color:#f5f5f7}
+.seo-heading p,.seo-article p{color:#f5f5f7}
+.seo-heading p{margin:0;max-width:75ch}
+.seo-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:22px 0 24px}
+.seo-toc a{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid #333333;border-radius:9px;background:#161616;color:#f5f5f7;text-decoration:none;font-size:14px;font-weight:700}
+.seo-toc a:hover{border-color:#da251d;color:#f5f5f7}
+.seo-toc b{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:8px;background:#da251d;color:#ffffff;font-size:12px}
+.seo-article{max-width:900px}
+.seo-article h3{margin:22px 0 7px;color:#f5f5f7;font-size:20px}
+.seo-article p{margin:0 0 12px;line-height:1.75}
+.seo-article .seo-contact{margin-top:20px;padding:16px;border-left:3px solid #da251d;border-radius:0 8px 8px 0;background:#161616;color:#f5f5f7}
+.seo-contact a{color:#f5f5f7;font-weight:700;text-decoration:none}
+.seo-contact a:hover{text-decoration:underline}
+@media(max-width:600px){.seo-toc{grid-template-columns:1fr}.seo-section{padding:20px 16px}.seo-article h3{font-size:18px}}.seo-section{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:0!important}
+.seo-article .seo-contact{border-left:0!important;border-radius:8px!important}.seo-section{display:block!important;width:100%!important;max-width:none!important;margin-top:30px!important;padding:clamp(24px,4vw,40px)!important;background:#161616!important;border:0!important;border-radius:14px!important;box-shadow:none!important}
+.seo-heading{max-width:1000px!important}
+.seo-article{max-width:1100px!important}</style><link rel="stylesheet" href="dny-khung-trang.css"><link rel="stylesheet" href="category-seo.css"><style>
+/* Nội dung SEO hiển thị trực tiếp trên nền trắng, không có khung bao quanh. */
+main .seo-section{--seo-gutter:clamp(16px,4vw,52px);display:block!important;width:calc(100% + var(--seo-gutter) + var(--seo-gutter))!important;max-width:none!important;margin:36px calc(-1 * var(--seo-gutter)) 0!important;padding:clamp(28px,4vw,48px) var(--seo-gutter)!important;background:#161616!important;border:0!important;outline:0!important;border-radius:0!important;box-shadow:none!important}
+main .seo-article{width:100%;max-width:none!important;overflow:visible;background:#161616;border:0;border-radius:0;box-shadow:none;padding:0} main .seo-article p{font-size:16px;line-height:1.8} main .seo-article h3{margin-top:28px} main .seo-heading{max-width:none!important}
+</style>
+<header class="dny-masthead"><a href="index.html"><img src="assets/eb094750cd71a8ec5e5b16d6.jpg" alt="DNY SPORT"></a><form action="https://www.google.com/search"><input type="hidden" name="as_sitesearch" value="dny.com.vn"><input name="q" aria-label="Từ khóa tìm kiếm" placeholder="Nhập từ khóa tìm kiếm..." required><button>Tìm</button></form><small>Hotline tư vấn: <a href="tel:0909362079">0909 362 079</a> - <a href="tel:0906362079">0906 362 079</a><br>Email <a href="mailto:vanphong@dny.com.vn">vanphong@dny.com.vn</a><br>98/1A2 Đông Hưng Thuận 17, P. Đông Hưng Thuận, TP Hồ Chí Minh</small></header><style id="dny-shared-navigation-style">
+nav.dny-shared-navigation{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;align-items:center!important;gap:12px 38px!important;width:100%!important;max-width:none!important;margin:0!important;padding:10px 20px!important;background:#da251d!important;color:#ffffff!important;font:700 14px/1.55 Arial,sans-serif!important;border:0!important;border-radius:0!important;box-shadow:none!important;min-height:0!important}
+nav.dny-shared-navigation>a{display:inline-block!important;color:#ffffff!important;font:inherit!important;text-decoration:none!important;background:transparent!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;letter-spacing:normal!important;white-space:nowrap}
+nav.dny-shared-navigation>a::after,nav.dny-shared-navigation>a::before{display:none!important}
+nav.dny-shared-navigation>a:hover{text-decoration:underline!important}
+nav.dny-shared-navigation>a:focus-visible{outline:2px solid #333333;outline-offset:4px}
+nav.dny-shared-navigation .dny-nav-favorites{position:relative;display:inline-flex;align-items:center;margin-left:26px;width:32px;height:22px;color:#ffffff}
+nav.dny-shared-navigation .dny-nav-favorites svg{width:28px;height:28px;fill:currentColor}
+nav.dny-shared-navigation .dny-nav-favorites b{position:absolute;right:-1px;top:-9px;background:#da251d;color:#ffffff;border-radius:50%;width:15px;height:15px;text-align:center;font:700 10px/15px Arial,sans-serif}
+@media(max-width:900px){nav.dny-shared-navigation{gap:12px 20px!important}nav.dny-shared-navigation .dny-nav-favorites{margin-left:0}}
+</style><nav class="dny-shared-navigation" aria-label="Điều hướng"><a href="index.html">TRANG CHỦ</a><style id="dny-about-menu-style">.dny-about-menu{position:relative;display:inline-block;color:#ffffff;font:inherit}.dny-about-menu>a{color:#ffffff;text-decoration:none;font:inherit}.dny-about-sub{display:none;position:absolute;top:100%;left:0;min-width:210px;padding-top:12px;z-index:9999;text-align:left}.dny-about-sub>a{display:block;background:#da251d;color:#ffffff!important;padding:12px 14px;border-bottom:1px solid rgba(51,51,51,0.188);text-decoration:none;font:14px Arial,sans-serif;white-space:nowrap}.dny-about-sub>a:hover{background:#0d0d0d}.dny-about-menu:hover>.dny-about-sub,.dny-about-menu:focus-within>.dny-about-sub{display:block}</style><span class="dny-about-menu"><a href="gioi-thieu-cong-ty.html">GIỚI THIỆU</a><span class="dny-about-sub"><a href="thu-ngo.html">Thư ngỏ</a><a href="gioi-thieu-cong-ty.html">Giới thiệu công ty</a><a href="ly-do-chon-chung-toi.html">Lý do chọn chúng tôi</a><a href="quy-trinh-san-xuat.html">Quy trình sản xuất</a></span></span><a href="index.html#san-pham">QUẦN ÁO THỂ THAO</a><span class="dny-policy-menu"><a class="dny-policy-trigger" href="chinh-sach.html" aria-haspopup="true" aria-expanded="false">CHÍNH SÁCH</a><span class="dny-policy-dropdown"><a href="chinh-sach.html#thanh-toan">Thanh toán</a><a href="chinh-sach.html#van-chuyen">Vận chuyển</a><a href="chinh-sach.html#chinh-sach-bao-hanh">Chính sách bảo hành</a><a href="chinh-sach.html#chinh-sach-va-quy-dinh-chung">Chính sách và quy định chung</a><a href="chinh-sach.html#bao-mat-thong-tin">Bảo mật thông tin</a></span></span><a href="font-so-chu.html">FONT SỐ - CHỮ</a><a href="vai-thun-the-thao.html">VẢI THUN THỂ THAO</a><a href="tin-tuc.html">TIN TỨC</a><a href="lien-he.html">LIÊN HỆ</a><span class="dny-nav-favorites" role="img" aria-label="Sản phẩm yêu thích: 0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.2 12.4C-2 7.3 5.2-.8 12 6.1 18.8-.8 26 7.3 20.8 12.4Z"/></svg><b>0</b></span></nav><style id="catalog-paging-style">
+.catalog-controls{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 22px}.catalog-search{display:flex;flex-direction:column;gap:7px;font-weight:700;color:#f5f5f7;flex:1;max-width:440px}.catalog-search input{padding:12px 15px;border:1px solid #333333;border-radius:10px;font:inherit;background:#161616;width:100%;box-sizing:border-box}.catalog-status{color:#ffbe00;font-size:14px}.catalog-pagination{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin:26px 0 12px}.catalog-pagination button{min-width:42px;min-height:42px;padding:9px 14px;border:1px solid #333333;border-radius:9px;background:#161616;color:#f5f5f7;font-weight:700;cursor:pointer}.catalog-pagination button[aria-current="page"]{background:#da251d;border-color:#da251d;color:#ffffff}.catalog-pagination button:disabled{opacity:.4;cursor:default}.catalog-pagination button:focus-visible,.catalog-search input:focus-visible{outline:3px solid #ffbe00;outline-offset:3px}#mau-ao .grid>article[hidden]{display:none!important}.catalog-empty{text-align:center;padding:30px;color:#ffbe00}
+</style><main><nav aria-label="Đường dẫn"><a href="index.html">Trang chủ</a> / ÁO TẬP VÕ</nav><header class="hero"><span>DNY SPORT · DANH MỤC SẢN PHẨM</span><h1>ÁO TẬP VÕ</h1><p>Khám phá các mẫu áo tập võ của DNY SPORT. Chọn mẫu để xem hình ảnh, thông tin sản phẩm và liên hệ tư vấn theo yêu cầu.</p><a href="#mau-ao">Xem các mẫu sản phẩm ↓</a></header><section id="mau-ao" aria-labelledby="collection"><div class="section-head"><h2 id="collection">ÁO TẬP VÕ <span class="product-count">(4 sản phẩm)</span></h2><a href="./danh-muc-ao-tap-vo.html">Xem trên website DNY →</a></div><div class="catalog-controls" hidden id="catalog-controls"><label class="catalog-search">Tìm mẫu sản phẩm<input id="catalog-search" type="search" placeholder="Nhập tên hoặc mã sản phẩm" autocomplete="off"></label><p class="catalog-status" id="catalog-status" role="status" aria-live="polite"></p></div><div class="grid"><article><a href="./san-pham-7189aac4ae0adac3.html"><img loading="lazy" width="265" height="265" src="assets/catalog-f3752f68628fa397.jpg" alt="MẪU ÁO TẬP VÕ THIẾT KẾ THEO YÊU CẦU | DNY ATV2608190004"></a><div class="card-body"><h3>MẪU ÁO TẬP VÕ THIẾT KẾ THEO YÊU CẦU | DNY ATV2608190004</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-7189aac4ae0adac3.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-ce9a04c73af0520e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-0e69b48ce7969ee9.jpg" alt="MẪU ÁO TẬP VÕ THIẾT KẾ THEO YÊU CẦU | DNY ATV2608190003"></a><div class="card-body"><h3>MẪU ÁO TẬP VÕ THIẾT KẾ THEO YÊU CẦU | DNY ATV2608190003</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-ce9a04c73af0520e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-f38b54a0c3097d02.html"><img loading="lazy" width="265" height="265" src="assets/catalog-11ffa88f7b2c7c11.jpg" alt="MẪU ÁO TẬP VÕ THIẾT KẾ THEO YÊU CẦU | DNY ATV2608190002"></a><div class="card-body"><h3>MẪU ÁO TẬP VÕ THIẾT KẾ THEO YÊU CẦU | DNY ATV2608190002</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-f38b54a0c3097d02.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-89f8e1822aa9c69f.html"><img loading="lazy" width="265" height="265" src="assets/catalog-dec86755197aa74b.jpg" alt="MẪU ÁO TẬP VÕ THIẾT KẾ THEO YÊU CẦU | DNY ATV2608190001"></a><div class="card-body"><h3>MẪU ÁO TẬP VÕ THIẾT KẾ THEO YÊU CẦU | DNY ATV2608190001</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-89f8e1822aa9c69f.html">Xem chi tiết →</a></div></article></div><p id="catalog-empty" class="catalog-empty" hidden>Chưa tìm thấy mẫu phù hợp. Bạn thử tên hoặc mã sản phẩm khác nhé.</p><nav class="catalog-pagination" id="catalog-pagination" aria-label="Chuyển trang sản phẩm"></nav></section><article class="category-seo" id="bai-viet-danh-muc"><details class="seo-toc" open><summary>Tóm tắt nội dung <span class="seo-hide">[Ẩn]</span><span class="seo-show">[Hiện]</span></summary><ol><li><a href="#seo-muc-1">Áo tập võ là gì?</a></li><li><a href="#seo-muc-2">Một chiếc áo tập võ tốt cần những yếu tố nào?</a></li><li><a href="#seo-muc-3">Chất liệu may áo tập võ</a></li><li><a href="#seo-muc-4">Thiết kế áo tập võ theo yêu cầu</a></li><li><a href="#seo-muc-5">Công nghệ in chuyển nhiệt cho áo tập võ</a></li><li><a href="#seo-muc-6">Tại sao nên đặt may áo tập võ tại DNY Sport?</a></li><li><a href="#seo-muc-7">Kinh nghiệm đặt áo võ thuật cho CLB</a></li></ol></details><div>
+    	<h2 class="seo-title">ÁO TẬP VÕ THIẾT KẾ THEO YÊU CẦU – MAY ĐỒNG PHỤC VÕ THUẬT ĐẸP, THOÁNG MÁT</h2>
+
+<div>
+	Áo tập võ không chỉ là trang phục sử dụng trong những buổi tập luyện. Với các câu lạc bộ, võ đường, đội tuyển hay nhóm võ thuật, chiếc áo còn thể hiện tinh thần tập thể, bản sắc môn phái và hình ảnh riêng của đội.</div>
+<div>
+	Thay vì sử dụng những mẫu áo thể thao có sẵn, ngày càng nhiều CLB lựa chọn đặt may áo tập võ thiết kế theo yêu cầu để chủ động về màu sắc, logo, họa tiết, tên võ đường và phong cách thiết kế.</div>
+<div>
+	<a href="index.html">DNY Sport</a> nhận thiết kế và sản xuất áo võ thuật theo yêu cầu dành cho CLB, võ đường, đội tuyển, trường học, nhóm võ sinh và các đơn vị tổ chức giải đấu với nhiều lựa chọn về kiểu dáng, màu sắc và chất liệu.</div>
+
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/ao-tap-vo-thiet-ke-theo-yeu-cau-dny-sport.jpg" alt="Áo tập võ thiết kế theo yêu cầu DNY Sport"></div>
+
+<h3>
+	<em>Bộ sưu tập áo tập võ thiết kế theo yêu cầu với phong cách sportswear hiện đại, phù hợp cho CLB, võ đường và đội tuyển.</em></h3>
+
+<h2 id="seo-muc-1">
+	<strong>Áo tập võ là gì?</strong></h2>
+<div>
+	Áo tập võ là loại trang phục được sử dụng trong quá trình luyện tập, khởi động, tập thể lực, sinh hoạt câu lạc bộ hoặc trong một số hoạt động thi đấu, biểu diễn và giao lưu võ thuật.</div>
+<div>
+	Khác với võ phục truyền thống có cấu trúc riêng của từng môn, áo tập võ hiện đại thường được phát triển theo phong cách sportswear với:</div>
+<ul>
+	<li>
+		Form áo gọn gàng.</li>
+	<li>
+		Chất liệu nhẹ.</li>
+	<li>
+		Khả năng co giãn phù hợp.</li>
+	<li>
+		Thoáng khí khi vận động.</li>
+	<li>
+		Nhanh khô.</li>
+	<li>
+		Màu sắc và họa tiết đa dạng.</li>
+	<li>
+		Có thể thiết kế đồng bộ cho cả đội.</li>
+	<li>
+		Có thể in logo CLB, tên võ đường, tên võ sĩ, số áo hoặc nhà tài trợ.</li>
+</ul>
+<div>
+	<strong>Một mẫu áo tập võ tốt cần cân bằng giữa thẩm mỹ – nhận diện – sự thoải mái khi vận động.</strong></div>
+
+<div>
+	Đặc biệt với những động tác xoay người, đấm, đá, né tránh hoặc tập luyện cường độ cao, áo cần đủ gọn để không gây vướng nhưng cũng không nên quá bó làm hạn chế chuyển động.</div>
+<div>
+	Áo tập võ có thể sử dụng cho những môn nào?</div>
+<div>
+	Tùy đặc điểm vận động và hình ảnh của từng bộ môn, DNY có thể phát triển những phong cách áo khác nhau.</div>
+<div>
+	Áo tập Võ Cổ Truyền Việt Nam</div>
+<div>
+	Áo tập Võ Cổ Truyền là một trong những dòng sản phẩm có nhiều không gian để phát triển thiết kế riêng.</div>
+<div>
+	Ngoài logo võ đường và tên môn phái, thiết kế có thể khai thác:</div>
+<ul>
+	<li>
+		Màu sắc đặc trưng của CLB.</li>
+	<li>
+		Hình ảnh địa phương.</li>
+	<li>
+		Đường nét kiến trúc Việt Nam.</li>
+	<li>
+		Núi, sông, biển.</li>
+	<li>
+		Thành cổ.</li>
+	<li>
+		Chuyển động quyền cước.</li>
+	<li>
+		Typography mạnh mẽ.</li>
+	<li>
+		Các họa tiết văn hóa được cách điệu.</li>
+</ul>
+<div>
+	Điểm quan trọng là không nhất thiết phải đưa thật nhiều hình ảnh truyền thống lên áo.</div>
+<div>
+	Một mẫu áo Võ Cổ Truyền hiện đại có thể chỉ sử dụng một vài đường nét gợi nhắc văn hóa Việt Nam kết hợp graphic thể thao để tạo bản sắc mà vẫn trẻ trung, tinh tế và dễ mặc.</div>
+
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/mau-ao-tap-vo-co-truyen-viet-nam-thiet-ke-hien-dai.jpg" alt="Mẫu áo tập Võ Cổ Truyền Việt Nam thiết kế hiện đại"></div>
+<h3>
+	<em>Áo tập Võ Cổ Truyền Việt Nam khai thác tinh thần võ thuật và bản sắc địa phương bằng ngôn ngữ thiết kế thể thao hiện đại, tinh tế.</em></h3>
+
+<div>
+	<strong>Áo tập Vovinam</strong></div>
+
+<div>
+	Vovinam có hệ thống nhận diện đặc trưng nên áo training có thể phát triển từ các gam xanh, vàng, đỏ hoặc màu sắc riêng của từng câu lạc bộ.</div>
+<div>
+	Logo võ đường, tên CLB, tên đội tuyển hoặc các graphic mang tinh thần Việt Võ Đạo có thể được bố trí tại ngực, tay áo hoặc mặt sau.</div>
+
+<div>
+	<strong>Áo tập Karate</strong></div>
+<div>
+	Ngoài karate-gi truyền thống, các CLB Karate có thể sử dụng áo thể thao trong:</div>
+<ul>
+	<li>
+		Tập thể lực.</li>
+	<li>
+		Khởi động.</li>
+	<li>
+		Di chuyển.</li>
+	<li>
+		Sinh hoạt CLB.</li>
+	<li>
+		Sự kiện.</li>
+	<li>
+		Giao lưu đội tuyển.</li>
+</ul>
+<div>
+	Thiết kế Karate thường phù hợp với phong cách tương đối tối giản, sắc nét và mạnh mẽ.</div>
+
+<div>
+	<strong>Áo tập Taekwondo</strong></div>
+<div>
+	Taekwondo có nhiều chuyển động tốc độ cao và các kỹ thuật chân có biên độ lớn.</div>
+<div>
+	Vì vậy áo tập cần tạo cảm giác nhẹ, gọn và linh hoạt.</div>
+<div>
+	Graphic có thể khai thác chuyển động của các đòn đá kết hợp màu sắc, logo và hệ nhận diện riêng của CLB.</div>
+
+<div>
+	<strong>Áo tập Boxing</strong></div>
+<div>
+	Áo Boxing có thể phát triển dưới nhiều kiểu:</div>
+<blockquote>
+	<ul>
+		<li>
+			Áo thun cổ tròn.</li>
+		<li>
+			Tank top.</li>
+		<li>
+			Áo sát nách.</li>
+		<li>
+			Áo training.</li>
+		<li>
+			Đồng phục CLB.</li>
+	</ul>
+</blockquote>
+<div>
+	Thiết kế thường khỏe khoắn, có độ tương phản cao và dễ kết hợp với quần Boxing.</div>
+
+<div>
+	<strong>Áo tập Muay Thai</strong></div>
+<div>
+	Các mẫu áo training Muay Thai nên ưu tiên sự nhẹ, thoáng và dễ vận động.</div>
+<div>
+	CLB có thể thiết kế áo đồng bộ với quần Muay Thai để xây dựng hình ảnh thống nhất cho võ sĩ và đội tuyển.</div>
+
+<div>
+	<strong>Áo tập MMA – Kickboxing</strong></div>
+<div>
+	MMA và Kickboxing phù hợp với phong cách thiết kế mạnh, hiện đại và có cá tính.</div>
+<div>
+	Các chi tiết thường được sử dụng gồm:</div>
+<ul>
+	<li>
+		Logo phòng tập.</li>
+	<li>
+		Tên võ sĩ.</li>
+	<li>
+		Biệt danh.</li>
+	<li>
+		Tên đội.</li>
+	<li>
+		Nhà tài trợ.</li>
+	<li>
+		Graphic riêng.</li>
+	<li>
+		Slogan.</li>
+	<li>
+		Họa tiết nhận diện thương hiệu.</li>
+</ul>
+<h2 id="seo-muc-2">
+	<strong>Một chiếc áo tập võ tốt cần những yếu tố nào?</strong></h2>
+<div>
+	<strong>Thoải mái khi vận động</strong></div>
+<div>
+	Võ thuật có rất nhiều động tác sử dụng biên độ vai, cánh tay và thân người lớn.</div>
+<div>
+	Do đó áo không nên quá cứng hoặc quá bó ở:</div>
+<ul>
+	<li>
+		Vai.</li>
+	<li>
+		Nách.</li>
+	<li>
+		Ngực.</li>
+	<li>
+		Thân áo.</li>
+</ul>
+<div>
+	Form áo cần có độ rộng hợp lý để võ sĩ vận động tự nhiên nhưng vẫn giữ được vẻ gọn gàng.</div>
+
+<div>
+	<strong>Chất liệu phù hợp với luyện tập</strong></div>
+<div>
+	Áo tập võ thường được sử dụng trong môi trường vận động mạnh và tiết nhiều mồ hôi.</div>
+<div>
+	Chất liệu vì vậy nên ưu tiên:</div>
+<ul>
+	<li>
+		Nhẹ.</li>
+	<li>
+		Thoáng.</li>
+	<li>
+		Nhanh khô.</li>
+	<li>
+		Dễ mặc.</li>
+	<li>
+		Co giãn phù hợp.</li>
+	<li>
+		Ít tạo cảm giác nặng áo khi vận động.</li>
+</ul>
+<div>
+	<strong>Form áo gọn gàng</strong></div>
+<div>
+	Áo quá rộng có thể gây vướng khi luyện tập.</div>
+<div>
+	Ngược lại, áo quá bó có thể hạn chế chuyển động và tạo cảm giác khó chịu.</div>
+<div>
+	Một chiếc áo tập võ phù hợp cần cân bằng giữa form thể thao đẹp và không gian cần thiết cho vận động.</div>
+
+<div>
+	<strong>Graphic phù hợp với áo thể thao</strong></div>
+<div>
+	Với công nghệ in chuyển nhiệt, graphic có thể được phát triển trên diện tích lớn mà không cần giới hạn ở một logo nhỏ giữa ngực.</div>
+<div>
+	Điều này phù hợp với những mẫu áo có:</div>
+<ul>
+	<li>
+		Gradient.</li>
+	<li>
+		Pattern.</li>
+	<li>
+		Đường chuyển động.</li>
+	<li>
+		Họa tiết toàn thân.</li>
+	<li>
+		Hình ảnh địa phương.</li>
+	<li>
+		Typography.</li>
+	<li>
+		Graphic nhận diện riêng.</li>
+</ul>
+
+<div>
+	<img loading="lazy" src="https://dny.com.vn/upload/images/vo-si-mac-ao-tap-vo-the-thao-khi-tap-luyen.jpg" alt="Võ sĩ mặc áo tập võ thể thao khi tập luyện"></div>
+
+<h3>
+	<em>Áo tập võ có form thể thao gọn gàng, nhẹ và linh hoạt, giúp người mặc thoải mái hơn khi thực hiện các động tác có biên độ lớn.</em></h3>
+<h2 id="seo-muc-3">
+	<strong>Chất liệu may áo tập võ</strong></h2>
+<div>
+	Tùy nhu cầu sử dụng, ngân sách và đặc điểm của từng CLB, áo tập võ có thể sử dụng nhiều dòng vải thể thao khác nhau.</div>
+<div>
+	DNY Sport hiện có các nhóm chất liệu như:</div>
+<ul>
+	<li>
+		<a href="https://dny.com.vn/vai-thun-lanh-cao-cap.html">Thun lạnh.</a></li>
+	<li>
+		Thun lạnh 4 chiều.</li>
+	<li>
+		<a href="https://dny.com.vn/vai-thun-me-thai.html"> Mè Thái.</a></li>
+	<li>
+		Mè Hàn Quốc.</li>
+	<li>
+		<a href="https://dny.com.vn/vai-thun-me-kim-cuong.html"> Mè kim cương.</a></li>
+	<li>
+		Các dòng polyester kết hợp spandex.</li>
+</ul>
+
+<div>
+	<strong>Vải thun lạnh</strong></div>
+<div>
+	Thun lạnh là lựa chọn phổ biến cho nhiều dòng áo thể thao.</div>
+<div>
+	Bề mặt tương đối mịn, nhẹ và phù hợp với thiết kế in chuyển nhiệt.</div>
+<div>
+	Có thể sử dụng cho:</div>
+<ul>
+	<li>
+		Áo CLB võ thuật.</li>
+	<li>
+		Áo training.</li>
+	<li>
+		Áo tập thường ngày.</li>
+	<li>
+		Áo sự kiện.</li>
+</ul>
+
+<div>
+	<strong>Vải thun lạnh 4 chiều</strong></div>
+<div>
+	Dòng vải có độ co giãn tốt phù hợp với những mẫu áo cần phạm vi chuyển động lớn.</div>
+<div>
+	Đây là lựa chọn đáng cân nhắc cho các bộ môn có nhiều động tác sử dụng vai, tay và thân người.</div>
+
+<div>
+	<strong>Vải mè Hàn Quốc</strong></div>
+<div>
+	Bề mặt vải dạng mè tạo cảm giác thể thao rõ rệt và phù hợp với các mẫu áo CLB hoặc đội tuyển.</div>
+
+<div>
+	<strong>Vải mè Thái</strong></div>
+<div>
+	Vải mè Thái có bề mặt đặc trưng, phù hợp với nhiều kiểu áo training và đồng phục thể thao.</div>
+
+<div>
+	<strong>Vải mè kim cương</strong></div>
+<div>
+	Texture trên bề mặt giúp sản phẩm trông khác biệt hơn so với vải trơn thông thường.</div>
+<div>
+	Dòng vải này phù hợp với những CLB muốn chiếc áo có cảm giác thể thao và cao cấp hơn.</div>
+<h2 id="seo-muc-4">
+	<strong>Thiết kế áo tập võ theo yêu cầu</strong></h2>
+<div>
+	Một trong những lợi thế lớn của hình thức đặt may áo võ thuật theo yêu cầu là khách hàng không bị giới hạn trong những mẫu có sẵn.</div>
+<div>
+	DNY có thể phát triển thiết kế từ:</div>
+<ul>
+	<li>
+		Logo câu lạc bộ.</li>
+	<li>
+		Logo võ đường.</li>
+	<li>
+		Logo môn phái.</li>
+	<li>
+		Màu sắc nhận diện.</li>
+	<li>
+		Tên đội.</li>
+	<li>
+		Tên võ sĩ.</li>
+	<li>
+		Biệt danh.</li>
+	<li>
+		Tên tỉnh thành.</li>
+	<li>
+		Nhà tài trợ.</li>
+	<li>
+		Slogan.</li>
+	<li>
+		Hình ảnh khách hàng cung cấp.</li>
+	<li>
+		Một mẫu áo tham khảo.</li>
+</ul>
+<div>
+	Ngay cả khi chưa có file thiết kế hoàn chỉnh, khách hàng có thể gửi logo, màu sắc và một vài hình ảnh tham khảo để định hướng phong cách.</div>
+<div>
+	Áo tập võ mang bản sắc Việt Nam</div>
+<div>
+	Thiết kế mang tinh thần Việt Nam không đồng nghĩa với việc phải đưa thật nhiều trống đồng, hoa sen hay hình ảnh truyền thống lên áo.</div>
+<div>
+	Một mẫu áo hiện đại có thể thể hiện bản sắc Việt thông qua:</div>
+<blockquote>
+	<ul>
+		<li>
+			Kiến trúc.</li>
+		<li>
+			Địa hình.</li>
+		<li>
+			Núi.</li>
+		<li>
+			Sông.</li>
+		<li>
+			Biển.</li>
+		<li>
+			Thành cổ.</li>
+		<li>
+			Hoa văn cách điệu.</li>
+		<li>
+			Hình ảnh địa phương.</li>
+		<li>
+			Chữ Việt.</li>
+		<li>
+			Các chuyển động võ thuật.</li>
+		<li>
+			Màu sắc gắn với tỉnh thành.</li>
+	</ul>
+</blockquote>
+<div>
+	Khi được xử lý bằng ngôn ngữ graphic sportswear, những chi tiết này có thể giúp chiếc áo vừa có câu chuyện riêng vừa giữ được vẻ trẻ trung và hiện đại.</div>
+<div>
+	Thiết kế áo tập võ cho CLB và võ đường</div>
+<div>
+	Với một CLB võ thuật, áo tập không chỉ là trang phục cá nhân mà còn có thể trở thành một phần của hệ thống nhận diện.</div>
+<div>
+	Thay vì mỗi thành viên sử dụng một kiểu áo khác nhau, CLB có thể xây dựng một mẫu đồng nhất để sử dụng trong:</div>
+<blockquote>
+	<ul>
+		<li>
+			Tập luyện.</li>
+		<li>
+			Khởi động.</li>
+		<li>
+			Thi đấu.</li>
+		<li>
+			Di chuyển.</li>
+		<li>
+			Sự kiện.</li>
+		<li>
+			Chụp hình đội.</li>
+		<li>
+			Workshop.</li>
+		<li>
+			Biểu diễn.</li>
+		<li>
+			Giao lưu giữa các võ đường.</li>
+	</ul>
+</blockquote>
+<div>
+	Một thiết kế đồng bộ giúp đội hình trở nên chuyên nghiệp hơn và giúp CLB dễ nhận diện khi xuất hiện tại sự kiện hoặc giải đấu.</div>
+
+<div>
+	<strong>Có thể in những gì lên áo võ thuật?</strong></div>
+<div>
+	Với hình thức thiết kế theo yêu cầu, từng vị trí trên áo có thể được sử dụng cho các nội dung khác nhau.</div>
+<div>
+	Mặt trước</div>
+<div>
+	Có thể bố trí:</div>
+<ul>
+	<li>
+		Logo võ đường.</li>
+	<li>
+		Logo CLB.</li>
+	<li>
+		Tên đội.</li>
+	<li>
+		Biểu tượng môn võ.</li>
+	<li>
+		Graphic chính.</li>
+	<li>
+		Logo nhà tài trợ.</li>
+</ul>
+<div>
+	Mặt sau</div>
+<div>
+	Có thể sử dụng:</div>
+<ul>
+	<li>
+		Tên vận động viên.</li>
+	<li>
+		Biệt danh.</li>
+	<li>
+		Tên CLB.</li>
+	<li>
+		Số áo.</li>
+	<li>
+		Slogan.</li>
+	<li>
+		Logo nhà tài trợ.</li>
+</ul>
+<div>
+	Tay áo</div>
+<div>
+	Có thể bố trí:</div>
+<blockquote>
+	<ul>
+		<li>
+			Logo môn phái.</li>
+		<li>
+			Logo tài trợ.</li>
+		<li>
+			Tên địa phương.</li>
+		<li>
+			Biểu tượng phụ.</li>
+		<li>
+			Chi tiết nhận diện CLB.</li>
+	</ul>
+</blockquote>
+<div>
+	Hai bên hông</div>
+<div>
+	Những đường graphic chạy dọc thân áo có thể tăng cảm giác chuyển động và tạo điểm nhấn cho form sản phẩm.</div>
+
+<div>
+	 <img loading="lazy" src="https://dny.com.vn/upload/images/vi-tri-in-logo-ten-va-so-tren-ao-vo-thuat.jpg" alt="Vị trí in logo tên và số trên áo võ thuật"> </div>
+<h3>
+	<em>Áo võ thuật có thể tùy chỉnh logo CLB, tên võ sĩ, số áo, nhà tài trợ và các chi tiết nhận diện tại nhiều vị trí khác nhau.</em></h3>
+
+<h2 id="seo-muc-5">
+	<strong>Công nghệ in chuyển nhiệt cho áo tập võ</strong></h2>
+<div>
+	In chuyển nhiệt đặc biệt phù hợp với các mẫu áo võ thuật thiết kế riêng có nhiều màu hoặc graphic phức tạp.</div>
+<div>
+	Thiết kế có thể sử dụng:</div>
+<ul>
+	<li>
+		Nhiều màu sắc.</li>
+	<li>
+		Gradient.</li>
+	<li>
+		Pattern.</li>
+	<li>
+		Graphic toàn thân.</li>
+	<li>
+		Logo.</li>
+	<li>
+		Hình ảnh.</li>
+	<li>
+		Typography.</li>
+	<li>
+		Họa tiết cá nhân hóa.</li>
+</ul>
+<div>
+	Nhờ đó designer có nhiều không gian hơn để phát triển sản phẩm thay vì chỉ sử dụng một mẫu áo trơn và in logo lên trên.</div>
+
+<div>
+	<strong>Xu hướng thiết kế áo võ thuật hiện nay</strong></div>
+
+<div>
+	<em>Minimal Martial Arts</em></div>
+<div>
+	Phong cách tối giản với ít họa tiết, typography rõ và màu sắc tiết chế.</div>
+<div>
+	Phù hợp với CLB thích hình ảnh sạch, trẻ và chuyên nghiệp.</div>
+
+<div>
+	<em>Vietnamese Martial Arts</em></div>
+<div>
+	Khai thác tinh thần võ thuật Việt Nam bằng graphic hiện đại, hạn chế sử dụng các biểu tượng văn hóa một cách quá trực tiếp.</div>
+<div>
+	Competition Team</div>
+<div>
+	Mang cảm giác đội tuyển với:</div>
+<ul>
+	<li>
+		Logo.</li>
+	<li>
+		Tên đội.</li>
+	<li>
+		Tỉnh thành.</li>
+	<li>
+		Nhà tài trợ.</li>
+	<li>
+		Graphic chuyển động.</li>
+</ul>
+<div>
+	<em>Fight Club</em></div>
+<div>
+	Phong cách mạnh, tương phản cao, phù hợp với Boxing, Kickboxing và MMA.</div>
+
+<div>
+	<em>Premium Training</em></div>
+<div>
+	Thiết kế tinh giản hơn, sử dụng màu trung tính, graphic nhỏ và tập trung vào chất liệu cũng như form áo.</div>
+<h2 id="seo-muc-6">
+	<strong>Tại sao nên đặt may áo tập võ tại DNY Sport?</strong></h2>
+<div>
+	<strong>Thiết kế theo yêu cầu</strong></div>
+<div>
+	Khách hàng có thể gửi ý tưởng, logo, hình ảnh tham khảo và màu sắc để phát triển một mẫu riêng cho CLB.</div>
+
+<div>
+	<strong>Nhiều lựa chọn chất liệu thể thao</strong></div>
+<div>
+	Có thể lựa chọn giữa nhiều dòng thun lạnh, thun co giãn và thun mè dựa trên nhu cầu sử dụng cũng như ngân sách.</div>
+
+<div>
+	<strong>Phù hợp cả với CLB nhỏ</strong></div>
+<div>
+	DNY nhận các đơn quần áo thể thao từ 6 bộ trở lên, phù hợp với cả những võ đường hoặc nhóm võ sinh chưa cần số lượng quá lớn.</div>
+
+<div>
+	<strong>Cá nhân hóa từng thành viên</strong></div>
+<div>
+	Cùng một mẫu thiết kế nhưng từng thành viên có thể sử dụng:</div>
+<ul>
+	<li>
+		Size riêng.</li>
+	<li>
+		Tên riêng.</li>
+	<li>
+		Biệt danh.</li>
+	<li>
+		Số riêng.</li>
+	<li>
+		Nội dung cá nhân hóa riêng.</li>
+</ul>
+<div>
+	<strong>Sản xuất trực tiếp</strong></div>
+<div>
+	Việc kết hợp thiết kế và sản xuất giúp các mẫu áo có thể được phát triển từ ý tưởng ban đầu đến thành phẩm hoàn chỉnh trong cùng một quy trình.</div>
+<div>
+	Quy trình đặt may áo tập võ tại DNY Sport</div>
+<div>
+	<em>Bước 1: Gửi ý tưởng</em></div>
+<div>
+	Khách hàng có thể gửi:</div>
+<ul>
+	<li>
+		Mẫu áo tham khảo.</li>
+	<li>
+		Logo.</li>
+	<li>
+		Màu sắc.</li>
+	<li>
+		Hình ảnh.</li>
+	<li>
+		Phong cách mong muốn.</li>
+</ul>
+<div>
+	Nếu chưa có ý tưởng cụ thể, có thể mô tả môn võ, màu sắc và phong cách của CLB để định hướng thiết kế.</div>
+<div>
+	<em>Bước 2: Gửi thông tin CLB</em></div>
+<div>
+	Chuẩn bị:</div>
+<ul>
+	<li>
+		Tên CLB hoặc võ đường.</li>
+	<li>
+		Logo.</li>
+	<li>
+		Màu chủ đạo.</li>
+	<li>
+		Số lượng.</li>
+	<li>
+		Danh sách size.</li>
+	<li>
+		Tên thành viên.</li>
+	<li>
+		Nội dung cần in.</li>
+</ul>
+<div>
+	<em>Bước 3: Thiết kế mockup</em></div>
+<div>
+	DNY phát triển thiết kế và gửi mockup để khách hàng kiểm tra trước khi sản xuất.</div>
+<div>
+	<em>Bước 4: Duyệt thiết kế và sản xuất</em></div>
+<div>
+	Sau khi thống nhất:</div>
+<ul>
+	<li>
+		Thiết kế.</li>
+	<li>
+		Màu sắc.</li>
+	<li>
+		Chất liệu.</li>
+	<li>
+		Số lượng.</li>
+	<li>
+		Danh sách tên và size.</li>
+</ul>
+<div>
+	Đơn hàng được chuyển sang sản xuất.</div>
+<div>
+	<em>Bước 5: Kiểm tra và hoàn thiện</em></div>
+<div>
+	Sản phẩm hoàn thiện được kiểm tra trước khi đóng gói và giao đến khách hàng.</div>
+
+<div>
+	 <img loading="lazy" src="https://dny.com.vn/upload/images/quy-trinh-thiet-ke-va-san-xuat-ao-tap-vo-dny-sport.jpg" alt="Quy trình thiết kế và sản xuất áo tập võ DNY Sport"> </div>
+<h3>
+	<em>Quy trình sản xuất áo tập võ theo yêu cầu từ thiết kế mockup, in chuyển nhiệt, may hoàn thiện đến kiểm tra chất lượng thành phẩm.</em></h3>
+
+<div>
+	<strong>Những ai nên đặt áo tập võ thiết kế riêng?</strong></div>
+<div>
+	Dòng sản phẩm này phù hợp với:</div>
+<ul>
+	<li>
+		Võ đường.</li>
+	<li>
+		CLB võ thuật.</li>
+	<li>
+		Đội tuyển.</li>
+	<li>
+		Trung tâm đào tạo.</li>
+	<li>
+		Trường học.</li>
+	<li>
+		CLB sinh viên.</li>
+	<li>
+		Đội biểu diễn.</li>
+	<li>
+		Giải đấu.</li>
+	<li>
+		Phòng tập Boxing.</li>
+	<li>
+		Phòng tập MMA.</li>
+	<li>
+		CLB Kickboxing.</li>
+	<li>
+		Shop đồ võ thuật.</li>
+	<li>
+		Thương hiệu sportswear.</li>
+	<li>
+		Doanh nghiệp tổ chức hoạt động thể thao.</li>
+</ul>
+<h2 id="seo-muc-7">
+	<strong>Kinh nghiệm đặt áo võ thuật cho CLB</strong></h2>
+<div>
+	Để quá trình thiết kế và sản xuất thuận tiện hơn, người phụ trách đội nên chuẩn bị trước:</div>
+<div>
+	1. Logo có chất lượng tốt.</div>
+<div>
+	2. Tên CLB hoặc võ đường.</div>
+<div>
+	3. Màu sắc chủ đạo.</div>
+<div>
+	4. Số lượng áo.</div>
+<div>
+	5. Danh sách thành viên.</div>
+<div>
+	6. Size từng người.</div>
+<div>
+	7. Tên hoặc số cần in.</div>
+<div>
+	8. Ngày dự kiến cần nhận sản phẩm.</div>
+<div>
+	9. Mẫu tham khảo nếu có.</div>
+
+
+<div>
+	Thông tin càng rõ ngay từ đầu thì quá trình thiết kế mockup và kiểm tra đơn hàng càng thuận tiện.</div>
+
+<div>
+	<strong>Câu hỏi thường gặp về áo tập võ</strong></div>
+<div>
+	Có thể thiết kế áo võ thuật hoàn toàn mới không?</div>
+<div>
+	<em>Có. Khách hàng có thể gửi logo, màu sắc, ý tưởng hoặc mẫu tham khảo để phát triển một mẫu áo riêng cho CLB.</em></div>
+
+<div>
+	Có thể in logo võ đường lên áo không?</div>
+<div>
+	<em>Có. Logo có thể bố trí tại ngực, tay áo, lưng hoặc những vị trí khác tùy theo thiết kế.</em></div>
+
+<div>
+	Có thể in tên riêng cho từng võ sinh không?</div>
+<div>
+	<em>Có. Cùng một thiết kế CLB nhưng từng thành viên có thể có tên, biệt danh hoặc số riêng.</em></div>
+
+<div>
+	CLB ít thành viên có đặt áo được không?</div>
+<div>
+	<em>DNY nhận đơn quần áo thể thao từ 6 bộ trở lên, phù hợp với những CLB hoặc nhóm tập có số lượng nhỏ.</em></div>
+
+<div>
+	Có thể đặt bổ sung áo sau này không?</div>
+<div>
+	<em>Có thể đặt bổ sung dựa trên mẫu thiết kế của đơn hàng trước, thuận tiện khi CLB có thêm thành viên mới.</em></div>
+
+<div>
+	Có thể làm áo theo màu nhận diện CLB không?</div>
+<div>
+	<em>Có. Màu sắc, pattern và graphic có thể được phát triển dựa trên bộ nhận diện hoặc màu đặc trưng của từng võ đường.</em></div>
+
+<div>
+	Có thể thiết kế cho nhiều môn võ khác nhau không?</div>
+<div>
+	<em>Có thể phát triển áo training theo phong cách của:</em></div>
+<ul>
+	<li>
+		Võ Cổ Truyền.</li>
+	<li>
+		Vovinam.</li>
+	<li>
+		Karate.</li>
+	<li>
+		Taekwondo.</li>
+	<li>
+		Boxing.</li>
+	<li>
+		Kickboxing.</li>
+	<li>
+		Muay Thai.</li>
+	<li>
+		MMA.</li>
+	<li>
+		Và các nhóm võ thuật khác.</li>
+</ul>
+<div>
+	<strong>ĐẶT MAY ÁO TẬP VÕ THIẾT KẾ THEO YÊU CẦU TẠI DNY SPORT</strong></div>
+<div>
+	Một chiếc áo tập võ thiết kế riêng không chỉ phục vụ việc luyện tập mà còn giúp võ đường hoặc câu lạc bộ xây dựng hình ảnh thống nhất và tạo bản sắc riêng.</div>
+<div>
+	Từ một logo, một màu sắc hoặc một ý tưởng ban đầu, DNY Sport có thể phát triển thành mẫu áo thể thao dành riêng cho đội của bạn.</div>
+<div>
+	DNY nhận thiết kế và sản xuất áo cho:</div>
+
+<div>
+	CLB – VÕ ĐƯỜNG – ĐỘI TUYỂN – TRƯỜNG HỌC – GIẢI ĐẤU – SHOP THỂ THAO – THƯƠNG HIỆU RIÊNG</div>
+
+<div>
+	<strong>CÔNG TY TNHH MAY MẶC ĐẠT NHƯ Ý – DNY SPORT</strong></div>
+
+<div>
+	Hotline/Zalo: 0909 362 079</div>
+<div>
+	Email: vanphong@dny.com.vn</div>
+<div>
+	Địa chỉ: 98/1A2 Đông Hưng Thuận 17, P. Đông Hưng Thuận, TP. Hồ Chí Minh.</div>
+<div>
+	Liên hệ DNY Sport để được tư vấn thiết kế áo tập võ theo phong cách riêng của CLB.<br>
+	<br>
+	<div>
+		Ngoài đặt may áo tập võ của khách hàng, DNY sport nhận đặt may các loại <a href="index.html">quần áo thể thao theo yêu cầu</a> như :</div>
+	<div>
+		
+		<div>
+			<a href="danh-muc-quan-ao-truot-patin.html"><em>Quần áo trượt patin</em></a></div>
+		<div>
+			<a href="danh-muc-dong-phuc-ao-lop.html"><i>Đồng phục áo lớp</i></a></div>
+		<div>
+			<em><a href="danh-muc-ao-game-thu-esport.html">Áo game thủ esport</a></em></div>
+		<div>
+			<div>
+				<a href="danh-muc-ao-bowling.html"><em>Áo bowling</em></a></div>
+			<div>
+				<a href="danh-muc-ao-chong-nang.html"><em>Áo chống nắng</em></a></div>
+			<div>
+				<em><a href="danh-muc-ao-chay-bo.html">Áo chạy bộ</a></em></div>
+			<div>
+				<a href="danh-muc-ao-bong-bau-duc.html"><em>Áo bóng bầu dục</em></a></div>
+			<div>
+				<a href="danh-muc-ao-cau-ca.html"><em>Áo câu cá</em></a></div>
+			<div>
+				<div>
+					<a href="danh-muc-ao-bida.html"><em>Áo bida</em></a> </div>
+				<div>
+					<div>
+						<a href="danh-muc-ao-bong-da.html"><em>Áo bóng đá</em></a></div>
+					<div>
+						<em><a href="danh-muc-ao-bong-ro.html">Áo bóng rổ</a></em></div>
+					<div>
+						<a href="danh-muc-quan-ao-thu-mon.html"><em>Quần áo thủ môn</em></a></div>
+					<div>
+						<a href="https://dny.com.vn/quan-ao-trong-tai.html"><em>Quần áo trọng tài</em></a></div>
+					<div>
+						<a href="danh-muc-ao-cau-long.html"><em>Áo cầu lông</em></a></div>
+					<div>
+						<a href="danh-muc-ao-pickleball.html"><em>Áo pickleball</em></a></div>
+					<div>
+						<a href="danh-muc-ao-bong-chuyen.html"><em>Áo bóng chuyền</em></a></div>
+					<div>
+						<a href="https://dny.com.vn/ao-tennis.html"><em>Áo tennis</em></a></div>
+					<div>
+						<a href="danh-muc-ao-bong-chay.html"><em>Áo bóng chày</em></a></div>
+					<div>
+						<a href="https://dny.com.vn/ao-bong-nem.html"><em>Áo bóng ném</em></a></div>
+					<div>
+						<a href="danh-muc-ao-polo-t-shirt.html"><em>Áo polo – Áo T-shirt</em></a></div>
+					<div>
+						<a href="https://dny.com.vn/ao-runner.html"><em>Áo runner</em></a></div>
+					<div>
+						<a href="danh-muc-ao-cua-ro-xe-dap.html"><em>Áo cua-rơ xe đạp</em></a></div>
+					<div>
+						<a href="https://dny.com.vn/ao-dien-kinh.html"><em>Áo điền kinh</em></a></div>
+					<div>
+						<a href="danh-muc-ao-tap-gym.html"><em>Quần tập Gym</em></a></div>
+					<div>
+						<a href="danh-muc-ao-khoac.html"><i>Áo khoác</i></a></div>
+					<div>
+						<a href="danh-muc-quan-muay-thai.html"><em>Quần Muay Thai</em></a></div>
+					<div>
+						<a href="https://dny.com.vn/quan-vay-tennis.html"><em>Quần/Váy tennis</em></a></div>
+					<div>
+						<a href="danh-muc-dong-phuc-hoc-sinh.html"><em>Đồng phục học sinh</em></a></div>
+					<div>
+						<a href="https://dny.com.vn/dong-phuc-cong-so.html"><em>Đồng phục công sở</em></a> <br>
+						<em><a href="danh-muc-ao-hoodie.html">Áo Hoodie</a></em></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+                            
+        </div></article></main><footer id="bao-gia" class="dny-footer"><div class="footer-grid">
+<div class="company"><h2>Công ty TNHH May Mặc Đạt Như Ý</h2><p>Địa chỉ: <strong>98/1A2 Đông Hưng Thuận 17, P. Đông Hưng Thuận, TP Hồ Chí Minh</strong></p><p><small>MST: <strong>0313393486</strong> · Cấp ngày: <strong>11/08/2015</strong></small></p><p><small>Nơi cấp: <strong>Sở KH &amp; ĐT TP.HCM</strong></small></p><p>Hotline tư vấn: <a href="tel:0909362079">0909 362 079</a> - <a href="tel:0906362079">0906 362 079</a></p><p>Email: <a href="mailto:vanphong@dny.com.vn">vanphong@dny.com.vn</a></p><img class="badge" src="assets/082d5432afaa633ae205cc83.png" alt="Đã thông báo Bộ Công Thương"></div>
+<div><h2>CHÍNH SÁCH</h2><ul><li><a href="chinh-sach.html#thanh-toan">Thanh toán</a></li><li><a href="chinh-sach.html#van-chuyen">Vận chuyển</a></li><li><a href="chinh-sach.html#chinh-sach-bao-hanh">Chính sách bảo hành</a></li><li><a href="chinh-sach.html#chinh-sach-va-quy-dinh-chung">Chính sách và quy định chung</a></li><li><a href="chinh-sach.html#bao-mat-thong-tin">Bảo mật thông tin</a></li></ul><h2>Kết nối với DNY Sport</h2><div class="social"><a href="https://www.facebook.com/DNYsportSince2015" aria-label="Facebook"><img src="assets/ea0c0b6a81630851bc577db3.png" alt=""></a><a href="https://www.youtube.com/channel/UChRXoK1uPESP1sQuIye7qFw" aria-label="YouTube"><img src="assets/d0e868aa830c04cd26b4c654.png" alt=""></a><a href="https://www.tiktok.com/search?q=DNY%20Sport" aria-label="Tìm DNY Sport trên TikTok"><img src="assets/c61d8f0622315217a6675bec.png" alt=""></a></div></div>
+<a class="footer-media" href="https://www.google.com/maps/search/?api=1&amp;query=C%C3%B4ng%20ty%20TNHH%20May%20M%E1%BA%B7c%20%C4%90%E1%BA%A1t%20Nh%C6%B0%20%C3%9D"><img src="assets/c41cffe8c37679858459d51d.png" alt="Mở vị trí công ty trên Google Maps"></a>
+<a class="footer-media" href="https://www.youtube.com/channel/UChRXoK1uPESP1sQuIye7qFw" title="Mở kênh YouTube DNY Sport"><img src="assets/7a8e1def191a79f766e75976.png" alt="Ảnh giới thiệu xưởng may DNY Sport"></a>
+</div><div class="dny-copyright">Bản quyền thuộc về <strong>dny.com.vn</strong>. Thiết kế bởi <strong>Hpsoft.vn</strong></div></footer>
+<script>
+(()=>{const section=document.getElementById('mau-ao'),cards=Array.from(section.querySelectorAll('.grid>article')),input=document.getElementById('catalog-search'),pager=document.getElementById('catalog-pagination'),status=document.getElementById('catalog-status');const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();let page=1;const size=12;document.getElementById('catalog-controls').hidden=false;function render(scroll){const query=normalize(input.value.trim()),matches=cards.filter(c=>normalize(c.textContent+' '+(c.querySelector('img')?.alt||'')).includes(query)),pages=Math.ceil(matches.length/size);page=Math.min(page,Math.max(1,pages));cards.forEach(c=>c.hidden=true);matches.slice((page-1)*size,page*size).forEach(c=>c.hidden=false);status.textContent=matches.length?'Hiển thị '+((page-1)*size+1)+'–'+Math.min(page*size,matches.length)+' / '+matches.length+' mẫu':'0 mẫu phù hợp';document.getElementById('catalog-empty').hidden=matches.length>0;pager.replaceChildren();function button(label,target,disabled,current){const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=disabled;b.setAttribute('aria-label',typeof label==='number'?'Trang '+label:label);if(current)b.setAttribute('aria-current','page');b.onclick=()=>{page=target;render(true)};pager.append(b)}if(pages>1){button('← Trước',page-1,page===1);for(let i=1;i<=pages;i++)button(i,i,false,i===page);button('Sau →',page+1,page===pages)}if(scroll){section.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}}input.addEventListener('input',()=>{page=1;render(false)});render(false)})();
+</script>
+<link rel="stylesheet" href="./dny-theme-34tt.css?v=3"><script>document.addEventListener("click",function(event){const trigger=event.target.closest(".dny-policy-trigger");document.querySelectorAll(".dny-policy-menu.is-open").forEach(function(menu){if(!trigger||!menu.contains(trigger)){menu.classList.remove("is-open");menu.querySelector(".dny-policy-trigger").setAttribute("aria-expanded","false");}});if(trigger){event.preventDefault();const menu=trigger.closest(".dny-policy-menu"),open=menu.classList.toggle("is-open");trigger.setAttribute("aria-expanded",String(open));}});document.addEventListener("keydown",function(event){if(event.key==="Escape"){document.querySelectorAll(".dny-policy-menu.is-open").forEach(function(menu){menu.classList.remove("is-open");menu.querySelector(".dny-policy-trigger").setAttribute("aria-expanded","false");});}});</script></html>

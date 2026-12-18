@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="dny-mobile.css" media="screen and (max-width: 760px)"><script defer src="dny-mobile.js"></script>
+<title>ÁO BÓNG ĐÁ | DNY SPORT</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#161616;color:#f5f5f7;font:16px/1.5 Arial,sans-serif}main{max-width:1290px;margin:auto;padding:24px clamp(16px,4vw,52px) 60px}a{color:inherit}nav{font-size:14px;margin-bottom:16px}.hero{background:linear-gradient(115deg,#0d0d0d,#0d0d0d);color:#ffffff;border-radius:22px;padding:clamp(25px,6vw,68px);border-bottom:5px solid #ffbe00}.hero span,small{font-weight:700;letter-spacing:.08em}.hero span{color:#ffbe00}h1{font-size:clamp(34px,7vw,80px);line-height:1;margin:12px 0}.hero p{display:block;width:100%;max-width:none!important;margin:16px 0 20px;color:#ffffff;font-size:clamp(16px,1.5vw,19px);line-height:1.65}.hero a{display:inline-block;background:#ffbe00;color:#f5f5f7;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700}.section-head{display:flex;gap:12px;justify-content:space-between;align-items:baseline;flex-wrap:wrap;margin:26px 0 12px}.section-head h2{margin:0}.section-head a{color:#f5f5f7}.product-count{font-size:16px;font-weight:400;color:#f5f5f7}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}article{overflow:hidden;background:#161616;border:1px solid #333333;border-radius:16px;box-shadow:0 6px 16px rgba(0,0,0,0.051)}article img{display:block;width:100%;height:auto;aspect-ratio:1}.card-body{padding:14px}small{color:#f5f5f7;font-size:11px}h3{font-size:19px;margin:4px 0}article p{margin:0 0 12px;color:#f5f5f7;font-size:14px}.cta{display:block;padding:8px;border:1px solid #333333;border-radius:8px;text-align:center;color:#f5f5f7;font-weight:700;text-decoration:none}article:first-child .cta,.cta:hover{background:#da251d;color:#ffffff}.cta:focus-visible{outline:3px solid #da251d;outline-offset:2px}@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}@media(max-width:365px){.grid{grid-template-columns:1fr}}
+.seo-section{margin-top:30px;padding:clamp(22px,4vw,42px);border:1px solid #333333;border-radius:18px;background:#161616;box-shadow:0 10px 28px rgba(0,0,0,0.039)}
+.seo-heading{max-width:850px}
+.seo-kicker{color:#f5f5f7;font-size:11px;letter-spacing:.14em}
+.seo-heading h2{margin:8px 0 10px;font-size:clamp(24px,3vw,34px);line-height:1.2;color:#f5f5f7}
+.seo-heading p,.seo-article p{color:#f5f5f7}
+.seo-heading p{margin:0;max-width:75ch}
+.seo-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:22px 0 24px}
+.seo-toc a{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid #333333;border-radius:9px;background:#161616;color:#f5f5f7;text-decoration:none;font-size:14px;font-weight:700}
+.seo-toc a:hover{border-color:#da251d;color:#f5f5f7}
+.seo-toc b{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:8px;background:#da251d;color:#ffffff;font-size:12px}
+.seo-article{max-width:900px}
+.seo-article h3{margin:22px 0 7px;color:#f5f5f7;font-size:20px}
+.seo-article p{margin:0 0 12px;line-height:1.75}
+.seo-article .seo-contact{margin-top:20px;padding:16px;border-left:3px solid #da251d;border-radius:0 8px 8px 0;background:#161616;color:#f5f5f7}
+.seo-contact a{color:#f5f5f7;font-weight:700;text-decoration:none}
+.seo-contact a:hover{text-decoration:underline}
+@media(max-width:600px){.seo-toc{grid-template-columns:1fr}.seo-section{padding:20px 16px}.seo-article h3{font-size:18px}}.seo-section{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:0!important}
+.seo-article .seo-contact{border-left:0!important;border-radius:8px!important}.seo-section{display:block!important;width:100%!important;max-width:none!important;margin-top:30px!important;padding:clamp(24px,4vw,40px)!important;background:#161616!important;border:0!important;border-radius:14px!important;box-shadow:none!important}
+.seo-heading{max-width:1000px!important}
+.seo-article{max-width:1100px!important}</style><link rel="stylesheet" href="dny-khung-trang.css"><link rel="stylesheet" href="category-seo.css"><style>
+/* Nội dung SEO hiển thị trực tiếp trên nền trắng, không có khung bao quanh. */
+main .seo-section{--seo-gutter:clamp(16px,4vw,52px);display:block!important;width:calc(100% + var(--seo-gutter) + var(--seo-gutter))!important;max-width:none!important;margin:36px calc(-1 * var(--seo-gutter)) 0!important;padding:clamp(28px,4vw,48px) var(--seo-gutter)!important;background:#161616!important;border:0!important;outline:0!important;border-radius:0!important;box-shadow:none!important}
+main .seo-article{width:100%;max-width:none!important;overflow:visible;background:#161616;border:0;border-radius:0;box-shadow:none;padding:0} main .seo-article p{font-size:16px;line-height:1.8} main .seo-article h3{margin-top:28px} main .seo-heading{max-width:none!important}
+</style>
+<header class="dny-masthead"><a href="index.html"><img src="assets/eb094750cd71a8ec5e5b16d6.jpg" alt="DNY SPORT"></a><form action="https://www.google.com/search"><input type="hidden" name="as_sitesearch" value="dny.com.vn"><input name="q" aria-label="Từ khóa tìm kiếm" placeholder="Nhập từ khóa tìm kiếm..." required><button>Tìm</button></form><small>Hotline tư vấn: <a href="tel:0909362079">0909 362 079</a> - <a href="tel:0906362079">0906 362 079</a><br>Email <a href="mailto:vanphong@dny.com.vn">vanphong@dny.com.vn</a><br>98/1A2 Đông Hưng Thuận 17, P. Đông Hưng Thuận, TP Hồ Chí Minh</small></header><style id="dny-shared-navigation-style">
+nav.dny-shared-navigation{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;align-items:center!important;gap:12px 38px!important;width:100%!important;max-width:none!important;margin:0!important;padding:10px 20px!important;background:#da251d!important;color:#ffffff!important;font:700 14px/1.55 Arial,sans-serif!important;border:0!important;border-radius:0!important;box-shadow:none!important;min-height:0!important}
+nav.dny-shared-navigation>a{display:inline-block!important;color:#ffffff!important;font:inherit!important;text-decoration:none!important;background:transparent!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;letter-spacing:normal!important;white-space:nowrap}
+nav.dny-shared-navigation>a::after,nav.dny-shared-navigation>a::before{display:none!important}
+nav.dny-shared-navigation>a:hover{text-decoration:underline!important}
+nav.dny-shared-navigation>a:focus-visible{outline:2px solid #333333;outline-offset:4px}
+nav.dny-shared-navigation .dny-nav-favorites{position:relative;display:inline-flex;align-items:center;margin-left:26px;width:32px;height:22px;color:#ffffff}
+nav.dny-shared-navigation .dny-nav-favorites svg{width:28px;height:28px;fill:currentColor}
+nav.dny-shared-navigation .dny-nav-favorites b{position:absolute;right:-1px;top:-9px;background:#da251d;color:#ffffff;border-radius:50%;width:15px;height:15px;text-align:center;font:700 10px/15px Arial,sans-serif}
+@media(max-width:900px){nav.dny-shared-navigation{gap:12px 20px!important}nav.dny-shared-navigation .dny-nav-favorites{margin-left:0}}
+</style><nav class="dny-shared-navigation" aria-label="Điều hướng"><a href="index.html">TRANG CHỦ</a><style id="dny-about-menu-style">.dny-about-menu{position:relative;display:inline-block;color:#ffffff;font:inherit}.dny-about-menu>a{color:#ffffff;text-decoration:none;font:inherit}.dny-about-sub{display:none;position:absolute;top:100%;left:0;min-width:210px;padding-top:12px;z-index:9999;text-align:left}.dny-about-sub>a{display:block;background:#da251d;color:#ffffff!important;padding:12px 14px;border-bottom:1px solid rgba(51,51,51,0.188);text-decoration:none;font:14px Arial,sans-serif;white-space:nowrap}.dny-about-sub>a:hover{background:#0d0d0d}.dny-about-menu:hover>.dny-about-sub,.dny-about-menu:focus-within>.dny-about-sub{display:block}</style><span class="dny-about-menu"><a href="gioi-thieu-cong-ty.html">GIỚI THIỆU</a><span class="dny-about-sub"><a href="thu-ngo.html">Thư ngỏ</a><a href="gioi-thieu-cong-ty.html">Giới thiệu công ty</a><a href="ly-do-chon-chung-toi.html">Lý do chọn chúng tôi</a><a href="quy-trinh-san-xuat.html">Quy trình sản xuất</a></span></span><a href="index.html#san-pham">QUẦN ÁO THỂ THAO</a><span class="dny-policy-menu"><a class="dny-policy-trigger" href="chinh-sach.html" aria-haspopup="true" aria-expanded="false">CHÍNH SÁCH</a><span class="dny-policy-dropdown"><a href="chinh-sach.html#thanh-toan">Thanh toán</a><a href="chinh-sach.html#van-chuyen">Vận chuyển</a><a href="chinh-sach.html#chinh-sach-bao-hanh">Chính sách bảo hành</a><a href="chinh-sach.html#chinh-sach-va-quy-dinh-chung">Chính sách và quy định chung</a><a href="chinh-sach.html#bao-mat-thong-tin">Bảo mật thông tin</a></span></span><a href="font-so-chu.html">FONT SỐ - CHỮ</a><a href="vai-thun-the-thao.html">VẢI THUN THỂ THAO</a><a href="tin-tuc.html">TIN TỨC</a><a href="lien-he.html">LIÊN HỆ</a><span class="dny-nav-favorites" role="img" aria-label="Sản phẩm yêu thích: 0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.2 12.4C-2 7.3 5.2-.8 12 6.1 18.8-.8 26 7.3 20.8 12.4Z"/></svg><b>0</b></span></nav><style id="catalog-paging-style">
+.catalog-controls{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 22px}.catalog-search{display:flex;flex-direction:column;gap:7px;font-weight:700;color:#f5f5f7;flex:1;max-width:440px}.catalog-search input{padding:12px 15px;border:1px solid #333333;border-radius:10px;font:inherit;background:#161616;width:100%;box-sizing:border-box}.catalog-status{color:#ffbe00;font-size:14px}.catalog-pagination{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin:26px 0 12px}.catalog-pagination button{min-width:42px;min-height:42px;padding:9px 14px;border:1px solid #333333;border-radius:9px;background:#161616;color:#f5f5f7;font-weight:700;cursor:pointer}.catalog-pagination button[aria-current="page"]{background:#da251d;border-color:#da251d;color:#ffffff}.catalog-pagination button:disabled{opacity:.4;cursor:default}.catalog-pagination button:focus-visible,.catalog-search input:focus-visible{outline:3px solid #ffbe00;outline-offset:3px}#mau-ao .grid>article[hidden]{display:none!important}.catalog-empty{text-align:center;padding:30px;color:#ffbe00}
+</style><main><nav aria-label="Đường dẫn"><a href="index.html">Trang chủ</a> / ÁO BÓNG ĐÁ</nav><header class="hero"><span>DNY SPORT · DANH MỤC SẢN PHẨM</span><h1>ÁO BÓNG ĐÁ</h1><p>Khám phá bộ sưu tập <strong>áo bóng đá thiết kế theo yêu cầu</strong> tại DNY SPORT với nhiều mẫu mã ấn tượng, phù hợp cho đội bóng, CLB và nhóm thể thao. Tùy chỉnh màu sắc, logo, tên và số áo để tạo dấu ấn riêng cho đội. Xem mẫu ngay và nhận tư vấn thiết kế, báo giá theo nhu cầu!</p><a href="#mau-ao">Xem các mẫu sản phẩm ↓</a></header><section id="mau-ao" aria-labelledby="collection"><div class="section-head"><h2 id="collection">ÁO BÓNG ĐÁ <span class="product-count">(153 sản phẩm)</span></h2><a href="./danh-muc-ao-bong-da.html">Xem trên website DNY →</a></div><div class="catalog-controls" hidden id="catalog-controls"><label class="catalog-search">Tìm mẫu sản phẩm<input id="catalog-search" type="search" placeholder="Nhập tên hoặc mã sản phẩm" autocomplete="off"></label><p class="catalog-status" id="catalog-status" role="status" aria-live="polite"></p></div><div class="grid"><article><a href="./san-pham-57ede84e915870f5.html"><img loading="lazy" width="265" height="265" src="assets/catalog-70867d624c5af2b1.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY – 2610220153"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY – 2610220153</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-57ede84e915870f5.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-1b822ea70d7fe3ca.html"><img loading="lazy" width="265" height="265" src="assets/catalog-f47fd53f787142d3.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY – 2610220152"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY – 2610220152</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-1b822ea70d7fe3ca.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a5866944c42933fd.html"><img loading="lazy" width="265" height="265" src="assets/catalog-bec44d4a9666b5c8.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY – 2610220151"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY – 2610220151</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a5866944c42933fd.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-b6d6a0754e8a3747.html"><img loading="lazy" width="265" height="265" src="assets/catalog-d8b6de2dca8d9eeb.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY – 2610230150"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY – 2610230150</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-b6d6a0754e8a3747.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a635dacafd8e7df4.html"><img loading="lazy" width="265" height="265" src="assets/catalog-2e332875f65caebe.jpg" alt="Áo Bóng Đá Tia Chớp Xanh Vàng – DNY 2610100149"></a><div class="card-body"><h3>Áo Bóng Đá Tia Chớp Xanh Vàng – DNY 2610100149</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a635dacafd8e7df4.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d675017e6542aae5.html"><img loading="lazy" width="265" height="265" src="assets/catalog-892a863e607d25ac.jpg" alt="Áo Bóng Đá Thái Dương Vàng Cam – DNY 2610100148"></a><div class="card-body"><h3>Áo Bóng Đá Thái Dương Vàng Cam – DNY 2610100148</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d675017e6542aae5.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a953056fde6a3bdd.html"><img loading="lazy" width="265" height="265" src="assets/catalog-4b474ee6fa3e9187.jpg" alt="Áo Bóng Đá Hỏa Phong Đỏ Xanh - DNY 2610100147"></a><div class="card-body"><h3>Áo Bóng Đá Hỏa Phong Đỏ Xanh - DNY 2610100147</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a953056fde6a3bdd.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-fc85c61c65ad69fb.html"><img loading="lazy" width="265" height="265" src="assets/catalog-dfbf8fa0c42198f8.jpg" alt="Áo Bóng Đá Lam Sóng Xanh Da Trời Phối Đỏ – DNY 2610100146"></a><div class="card-body"><h3>Áo Bóng Đá Lam Sóng Xanh Da Trời Phối Đỏ – DNY 2610100146</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-fc85c61c65ad69fb.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-63149a7911b72c9b.html"><img loading="lazy" width="265" height="265" src="assets/catalog-95cfc2586f44c118.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2608150145"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2608150145</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-63149a7911b72c9b.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-ae8bd43a3b633ede.html"><img loading="lazy" width="265" height="265" src="assets/catalog-898c2cb583c7ba51.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2608150144"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2608150144</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-ae8bd43a3b633ede.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-212db4dccd442a51.html"><img loading="lazy" width="265" height="265" src="assets/catalog-abe18913b96135da.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2608150143"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2608150143</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-212db4dccd442a51.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-cbd688a8a65db492.html"><img loading="lazy" width="265" height="265" src="assets/catalog-34c13d668e41ae04.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2607160142"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2607160142</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-cbd688a8a65db492.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a1d867fa910e3457.html"><img loading="lazy" width="265" height="265" src="assets/catalog-0785e4767a452762.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2607160141"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2607160141</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a1d867fa910e3457.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-ccc2a78977ab1ba5.html"><img loading="lazy" width="265" height="265" src="assets/catalog-509a382cea1b8157.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2607160140"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2607160140</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-ccc2a78977ab1ba5.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-159b539c81b8280e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-3184ae170f8944d0.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2607160139"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2607160139</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-159b539c81b8280e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-ea886a3a5ea368b4.html"><img loading="lazy" width="265" height="265" src="assets/catalog-da934c7896476219.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2606030138"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2606030138</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-ea886a3a5ea368b4.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-ff346e51e5d41d48.html"><img loading="lazy" width="265" height="265" src="assets/catalog-ad7863a85a9123b0.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2606030137"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2606030137</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-ff346e51e5d41d48.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-6162c856221d4b7d.html"><img loading="lazy" width="265" height="265" src="assets/catalog-90fc796601f1d062.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2606030136"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2606030136</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-6162c856221d4b7d.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-06742a833510619a.html"><img loading="lazy" width="265" height="265" src="assets/catalog-4a629ff9ec4a3fb0.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2606030135"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2606030135</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-06742a833510619a.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-f11c89a8d60fd256.html"><img loading="lazy" width="265" height="265" src="assets/catalog-c8e0d94491903739.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605110134"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605110134</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-f11c89a8d60fd256.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-1cd8393bb486c438.html"><img loading="lazy" width="265" height="265" src="assets/catalog-0839ac7bef0d65c0.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605110133"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605110133</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-1cd8393bb486c438.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a9a43b8f856b9e57.html"><img loading="lazy" width="265" height="265" src="assets/catalog-f446a1185fe2d6e0.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605110132"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605110132</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a9a43b8f856b9e57.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-12da70d318afafa9.html"><img loading="lazy" width="265" height="265" src="assets/catalog-df1aeb3aba1af792.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605110131"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605110131</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-12da70d318afafa9.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-f54fc075be97aff3.html"><img loading="lazy" width="265" height="265" src="assets/catalog-4eb1a7d3f9494f23.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605060130"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605060130</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-f54fc075be97aff3.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c08a5b84e9f3ca6d.html"><img loading="lazy" width="265" height="265" src="assets/catalog-7e3729ad702553b2.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605060129"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605060129</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c08a5b84e9f3ca6d.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-6a5b012ce04e3c86.html"><img loading="lazy" width="265" height="265" src="assets/catalog-2308d2fa2380f257.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605060128"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605060128</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-6a5b012ce04e3c86.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-6004157d4fe7a713.html"><img loading="lazy" width="265" height="265" src="assets/catalog-0add4d2306af0693.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605060127"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2605060127</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-6004157d4fe7a713.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-078b17eb6b1dacf7.html"><img loading="lazy" width="265" height="265" src="assets/catalog-6741dcdab0a6f044.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604140126"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604140126</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-078b17eb6b1dacf7.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-0e0db1fae4cb4a5f.html"><img loading="lazy" width="265" height="265" src="assets/catalog-42b36b8ece23cc9a.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604140125"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604140125</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-0e0db1fae4cb4a5f.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-0bba333ed2a1d4db.html"><img loading="lazy" width="265" height="265" src="assets/catalog-50ec0de050052eb9.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604140124"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604140124</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-0bba333ed2a1d4db.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-570b94c9476bb7bb.html"><img loading="lazy" width="265" height="265" src="assets/catalog-9d5328b5c5d8fae6.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604140123"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604140123</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-570b94c9476bb7bb.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-1b19307e4f0e0fd3.html"><img loading="lazy" width="265" height="265" src="assets/catalog-f23c71365ad296e2.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604080122"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604080122</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-1b19307e4f0e0fd3.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-34914826c91dc1bc.html"><img loading="lazy" width="265" height="265" src="assets/catalog-c8601e474a6d1252.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604080121"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604080121</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-34914826c91dc1bc.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-7999c2db30868e0d.html"><img loading="lazy" width="265" height="265" src="assets/catalog-0794ad36a6921142.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604080120"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604080120</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-7999c2db30868e0d.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-0bc6c46b8d63737b.html"><img loading="lazy" width="265" height="265" src="assets/catalog-1c056f408f711a2d.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604080119"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2604080119</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-0bc6c46b8d63737b.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-076ddf9d918378de.html"><img loading="lazy" width="265" height="265" src="assets/catalog-71e0b132d7af4188.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603240118"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603240118</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-076ddf9d918378de.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-69f4b8719f866d84.html"><img loading="lazy" width="265" height="265" src="assets/catalog-7fca3b608f44affd.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603240117"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603240117</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-69f4b8719f866d84.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d009af47dca80424.html"><img loading="lazy" width="265" height="265" src="assets/catalog-b8dbe10582fecbde.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603240116"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603240116</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d009af47dca80424.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-f12f1faf68764fab.html"><img loading="lazy" width="265" height="265" src="assets/catalog-dedf45d411dbaa95.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603240115"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603240115</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-f12f1faf68764fab.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-989bb14981f70ca8.html"><img loading="lazy" width="265" height="265" src="assets/catalog-f3083a926413b30a.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603230114"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603230114</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-989bb14981f70ca8.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c4965c2c517c7832.html"><img loading="lazy" width="265" height="265" src="assets/catalog-574bdaebe8778ad8.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603230113"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603230113</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c4965c2c517c7832.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-502ae008f05e58a9.html"><img loading="lazy" width="265" height="265" src="assets/catalog-17b88a944c48d183.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603230112"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603230112</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-502ae008f05e58a9.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a1a858543e0885ed.html"><img loading="lazy" width="265" height="265" src="assets/catalog-7b9ff9948a1cb0bf.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603230111"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603230111</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a1a858543e0885ed.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-883b45df2353c01b.html"><img loading="lazy" width="265" height="265" src="assets/catalog-e08402073d4c94f5.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603070110"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603070110</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-883b45df2353c01b.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-3317aa67d5dd0d5e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-f352e70b200051e0.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603070109"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603070109</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-3317aa67d5dd0d5e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a92d3886bac75d65.html"><img loading="lazy" width="265" height="265" src="assets/catalog-db9a52f5908298c1.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603070108"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603070108</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a92d3886bac75d65.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-86612a9099f05a59.html"><img loading="lazy" width="265" height="265" src="assets/catalog-9bec9304dce67f3c.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603070107"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2603070107</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-86612a9099f05a59.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-fffc73c96d500311.html"><img loading="lazy" width="265" height="265" src="assets/catalog-17437bf8e2c4141a.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2512310106"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2512310106</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-fffc73c96d500311.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c0e2d089b72c5e8a.html"><img loading="lazy" width="265" height="265" src="assets/catalog-c89df8ab8375b338.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2512310105"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2512310105</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c0e2d089b72c5e8a.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-044a982d2b50a8e4.html"><img loading="lazy" width="265" height="265" src="assets/catalog-49a83ead83a5a008.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2512310104"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2512310104</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-044a982d2b50a8e4.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d817bd3c322cddfe.html"><img loading="lazy" width="265" height="265" src="assets/catalog-22f056fbe99943ff.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2512310103"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2512310103</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d817bd3c322cddfe.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-822f47020f955336.html"><img loading="lazy" width="265" height="265" src="assets/catalog-db6040d6079092c0.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511270102"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511270102</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-822f47020f955336.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-565683516f6c6907.html"><img loading="lazy" width="265" height="265" src="assets/catalog-3cea892abd370136.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511270101"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511270101</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-565683516f6c6907.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-45bd87d381b50657.html"><img loading="lazy" width="265" height="265" src="assets/catalog-08636539a1d45671.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511270100"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511270100</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-45bd87d381b50657.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-e25b701ed5e72ead.html"><img loading="lazy" width="265" height="265" src="assets/catalog-63977c71a0b87dbd.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511270099"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511270099</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-e25b701ed5e72ead.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-93b59d312716d704.html"><img loading="lazy" width="265" height="265" src="assets/catalog-08c129d04917d789.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511130098"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511130098</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-93b59d312716d704.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-39cb49bc1ea95fce.html"><img loading="lazy" width="265" height="265" src="assets/catalog-91df7a1c3d7e4949.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511130097"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511130097</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-39cb49bc1ea95fce.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-0c3733a81b84c020.html"><img loading="lazy" width="265" height="265" src="assets/catalog-1cb224cfead6b632.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511130096"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511130096</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-0c3733a81b84c020.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-637f9e47f44639e0.html"><img loading="lazy" width="265" height="265" src="assets/catalog-671a3944a575502b.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511130095"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2511130095</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-637f9e47f44639e0.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-1e5cb15e910dd775.html"><img loading="lazy" width="265" height="265" src="assets/catalog-8017a5538d0126cc.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510230094"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510230094</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-1e5cb15e910dd775.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-7bc73a798f4e4986.html"><img loading="lazy" width="265" height="265" src="assets/catalog-7ce94f14bad15df4.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510230093"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510230093</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-7bc73a798f4e4986.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-f26c2b8de769b361.html"><img loading="lazy" width="265" height="265" src="assets/catalog-fa8e824aad506204.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510230092"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510230092</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-f26c2b8de769b361.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-33f4a1705b973c6c.html"><img loading="lazy" width="265" height="265" src="assets/catalog-a9d3627fc6702721.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510230091"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510230091</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-33f4a1705b973c6c.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-eb3d8f29e4dec736.html"><img loading="lazy" width="265" height="265" src="assets/catalog-6263693a8386a156.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510180090"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510180090</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-eb3d8f29e4dec736.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-51961028a15b6142.html"><img loading="lazy" width="265" height="265" src="assets/catalog-5b3eb8024b9a83ee.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510180089"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510180089</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-51961028a15b6142.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c219a4cef2c7745d.html"><img loading="lazy" width="265" height="265" src="assets/catalog-780664e911fd025a.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510180088"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510180088</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c219a4cef2c7745d.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-64bfe7477236c95e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-b21f41683ad59524.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510180087"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510180087</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-64bfe7477236c95e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c10e7d23e4c3b304.html"><img loading="lazy" width="265" height="265" src="assets/catalog-66349856328557e4.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510030086"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510030086</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c10e7d23e4c3b304.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-43b27d555b6e5332.html"><img loading="lazy" width="265" height="265" src="assets/catalog-b9775abd233c8513.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510030085"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510030085</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-43b27d555b6e5332.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d84fc4eeb91fa5e0.html"><img loading="lazy" width="265" height="265" src="assets/catalog-79b699fa1f22db3c.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510030084"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510030084</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d84fc4eeb91fa5e0.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-17f2478a32f6540c.html"><img loading="lazy" width="265" height="265" src="assets/catalog-a6d7a6d6c53355a6.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510030083"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2510030083</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-17f2478a32f6540c.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-17fb81d810a3d865.html"><img loading="lazy" width="265" height="265" src="assets/catalog-ef0343b56e812c04.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2509290082"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2509290082</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-17fb81d810a3d865.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d037d55e5769fd5e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-9959c8af84d645eb.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2509290081"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2509290081</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d037d55e5769fd5e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-4abf57a17449fd25.html"><img loading="lazy" width="265" height="265" src="assets/catalog-98fbb3a5caea4d65.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2509290080"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2509290080</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-4abf57a17449fd25.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-04d3d005dafeceb4.html"><img loading="lazy" width="265" height="265" src="assets/catalog-9cc5fefe83679077.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2509290079"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2509290079</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-04d3d005dafeceb4.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d0756762e75879ad.html"><img loading="lazy" width="265" height="265" src="assets/catalog-d7eb2214e1996f88.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2508160078"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2508160078</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d0756762e75879ad.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-2b37424afb0ae68b.html"><img loading="lazy" width="265" height="265" src="assets/catalog-8f130fdf1a2d7fca.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2508160077"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2508160077</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-2b37424afb0ae68b.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a0213410bda16221.html"><img loading="lazy" width="265" height="265" src="assets/catalog-d16f891aa183d403.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2508160076"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2508160076</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a0213410bda16221.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-970757991d7403e8.html"><img loading="lazy" width="265" height="265" src="assets/catalog-d92037ac18267e58.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2508160075"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2508160075</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-970757991d7403e8.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-401831f95ba784c6.html"><img loading="lazy" width="265" height="265" src="assets/catalog-5295998260a036b2.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2507010074"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2507010074</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-401831f95ba784c6.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d57a621a8b7fc0c1.html"><img loading="lazy" width="265" height="265" src="assets/catalog-6feb0d12ee6c224c.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2507010073"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2507010073</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d57a621a8b7fc0c1.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-1359da77876d9d66.html"><img loading="lazy" width="265" height="265" src="assets/catalog-3a13840dd3ba1982.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2507010072"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2507010072</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-1359da77876d9d66.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-11af86ea7e2d3aaa.html"><img loading="lazy" width="265" height="265" src="assets/catalog-669e4ccff03b5205.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2507010071"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2507010071</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-11af86ea7e2d3aaa.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-15248ef0418f5a8b.html"><img loading="lazy" width="265" height="265" src="assets/catalog-d8714c106cbc4d61.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2505290070"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2505290070</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-15248ef0418f5a8b.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d63245bab552df90.html"><img loading="lazy" width="265" height="265" src="assets/catalog-bd6743df330de3d8.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2505290069"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2505290069</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d63245bab552df90.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-0ed707e48c2b0834.html"><img loading="lazy" width="265" height="265" src="assets/catalog-414c96b173651e02.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2505290068"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2505290068</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-0ed707e48c2b0834.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-1a6f5fe392328db2.html"><img loading="lazy" width="265" height="265" src="assets/catalog-8e56784d840f1f68.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2505290067"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2505290067</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-1a6f5fe392328db2.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-e4f5c6fdb9c4673f.html"><img loading="lazy" width="265" height="265" src="assets/catalog-4a6ce15a841011ac.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504040066"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504040066</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-e4f5c6fdb9c4673f.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-f27938f189d235dc.html"><img loading="lazy" width="265" height="265" src="assets/catalog-26df9c1dbf7f4ce1.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504040065"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504040065</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-f27938f189d235dc.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c65bbb3bdb3034d4.html"><img loading="lazy" width="265" height="265" src="assets/catalog-c613f916142d3f0a.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504040064"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504040064</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c65bbb3bdb3034d4.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-50cdfedb3df046bd.html"><img loading="lazy" width="265" height="265" src="assets/catalog-8b0570c09416e248.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504040063"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504040063</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-50cdfedb3df046bd.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-bcfbb4bd30e56451.html"><img loading="lazy" width="265" height="265" src="assets/catalog-9d9eb404078d37f2.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504030062"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504030062</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-bcfbb4bd30e56451.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-32ec51f163df78b0.html"><img loading="lazy" width="265" height="265" src="assets/catalog-d9eb6940f13fe2a3.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504030061"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504030061</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-32ec51f163df78b0.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d10a148df7c0dbcd.html"><img loading="lazy" width="265" height="265" src="assets/catalog-5bc741c623243264.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504030060"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504030060</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d10a148df7c0dbcd.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-6136173aa4a96153.html"><img loading="lazy" width="265" height="265" src="assets/catalog-f4d825cc29cdd2d9.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504030059"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2504030059</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-6136173aa4a96153.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-e9377faccb4262e9.html"><img loading="lazy" width="265" height="265" src="assets/catalog-0227d0d23c81f5c3.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502210058"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502210058</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-e9377faccb4262e9.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-fdb788b4c7ffd1ef.html"><img loading="lazy" width="265" height="265" src="assets/catalog-e04811497c1ef9b0.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502210057"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502210057</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-fdb788b4c7ffd1ef.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-b7809c69fe74dfad.html"><img loading="lazy" width="265" height="265" src="assets/catalog-32e83b2cc21a1a08.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502210056"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502210056</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-b7809c69fe74dfad.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c1632f6466720a4d.html"><img loading="lazy" width="265" height="265" src="assets/catalog-9aebb827ccfbf0fa.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502210055"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502210055</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c1632f6466720a4d.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-aaf6eb99659ade50.html"><img loading="lazy" width="265" height="265" src="assets/catalog-89c17141adb246f0.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502080054"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502080054</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-aaf6eb99659ade50.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c8e1ff056b588fac.html"><img loading="lazy" width="265" height="265" src="assets/catalog-764871bffe3a1057.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411210013"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411210013</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c8e1ff056b588fac.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-8927841fb1393bfd.html"><img loading="lazy" width="265" height="265" src="assets/catalog-892ebfa9bc714d88.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411210012"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411210012</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-8927841fb1393bfd.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-fa73078fb2f33965.html"><img loading="lazy" width="265" height="265" src="assets/catalog-4e046ad68ee97d5b.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411210011"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411210011</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-fa73078fb2f33965.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-3b08c99d9f5dd209.html"><img loading="lazy" width="265" height="265" src="assets/catalog-5ef9c0959c5534b6.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411140010"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411140010</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-3b08c99d9f5dd209.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-33e720b4ebd0fe77.html"><img loading="lazy" width="265" height="265" src="assets/catalog-927e4f519616dba8.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411140009"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411140009</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-33e720b4ebd0fe77.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-dfe1ac3b3d1b6c11.html"><img loading="lazy" width="265" height="265" src="assets/catalog-10aa8c7463c19874.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411140008"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411140008</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-dfe1ac3b3d1b6c11.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-51e60116993ecdb6.html"><img loading="lazy" width="265" height="265" src="assets/catalog-c1540481c06fb2f0.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411140007"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411140007</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-51e60116993ecdb6.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-fe5aa74e0c942057.html"><img loading="lazy" width="265" height="265" src="assets/catalog-e58285d1d8272aa1.png" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2110170006"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2110170006</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-fe5aa74e0c942057.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-61cd31749151e808.html"><img loading="lazy" width="265" height="265" src="assets/catalog-c9e6338b248f737f.png" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2110170005"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2110170005</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-61cd31749151e808.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-cfbc07a4ccbd97c1.html"><img loading="lazy" width="265" height="265" src="assets/catalog-438740c2ab518b17.png" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2110170004"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2110170004</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-cfbc07a4ccbd97c1.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-8a83213d1c8f5f0f.html"><img loading="lazy" width="265" height="265" src="assets/catalog-fd6764e7177cb1ac.png" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2110170003"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2110170003</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-8a83213d1c8f5f0f.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-b38378c7b6329820.html"><img loading="lazy" width="265" height="265" src="assets/catalog-fd6c8b96b7a1599d.png" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 202110080002"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 202110080002</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-b38378c7b6329820.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-02a2dd986364fa36.html"><img loading="lazy" width="265" height="265" src="assets/catalog-57aae7b9d694c30a.png" alt="ÁO BÓNG ĐÁ MAY THEO YÊU CẦU | DNY-2109230001"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ MAY THEO YÊU CẦU | DNY-2109230001</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-02a2dd986364fa36.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-98f7ef0224e54e1b.html"><img loading="lazy" width="265" height="265" src="assets/catalog-5926fd0a9d768c91.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502080053"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502080053</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-98f7ef0224e54e1b.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-acf46e4d7fb7eba8.html"><img loading="lazy" width="265" height="265" src="assets/catalog-a1ceffac54a1d288.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502080052"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502080052</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-acf46e4d7fb7eba8.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-186b90e8ee943ebe.html"><img loading="lazy" width="265" height="265" src="assets/catalog-d64e504ec3f25351.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502080051"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2502080051</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-186b90e8ee943ebe.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-0041ac1a30e73b18.html"><img loading="lazy" width="265" height="265" src="assets/catalog-fa6c1153beb7bd9a.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501090050"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501090050</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-0041ac1a30e73b18.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-5c5e06dd739db296.html"><img loading="lazy" width="265" height="265" src="assets/catalog-09946808b66f9aa9.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501090049"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501090049</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-5c5e06dd739db296.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-81ed881f0c2d8af3.html"><img loading="lazy" width="265" height="265" src="assets/catalog-98d5f3ef64e28f1d.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501090048"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501090048</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-81ed881f0c2d8af3.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-0772d0a1ab10a47f.html"><img loading="lazy" width="265" height="265" src="assets/catalog-73fb3925400e55a3.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501090047"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501090047</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-0772d0a1ab10a47f.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-8aa52ac8136f8e08.html"><img loading="lazy" width="265" height="265" src="assets/catalog-fbcfe60598295776.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501030046"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501030046</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-8aa52ac8136f8e08.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-65f8d97e7ed930f6.html"><img loading="lazy" width="265" height="265" src="assets/catalog-a163c461dd4ec00b.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501030045"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501030045</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-65f8d97e7ed930f6.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-248a7a870e85a38f.html"><img loading="lazy" width="265" height="265" src="assets/catalog-ec1fc72337f6de30.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501030044"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2501030044</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-248a7a870e85a38f.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-029dc5f783ee043e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-12f3ce87938c6247.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | 2501030043"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | 2501030043</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-029dc5f783ee043e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-3b66852a5c8106bb.html"><img loading="lazy" width="265" height="265" src="assets/catalog-50264fa216abe00f.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412240042"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412240042</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-3b66852a5c8106bb.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-e90cc49e613f877c.html"><img loading="lazy" width="265" height="265" src="assets/catalog-309f1e89a7cf52cd.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412240041"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412240041</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-e90cc49e613f877c.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-c5d42c79a0dfb97e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-5d1d902a1eaaa9f3.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412240040"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412240040</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-c5d42c79a0dfb97e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-e92495d9251eadac.html"><img loading="lazy" width="265" height="265" src="assets/catalog-3e4b3cece663a9e9.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412240039"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412240039</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-e92495d9251eadac.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-342c35a6533139dd.html"><img loading="lazy" width="265" height="265" src="assets/catalog-cbb2bea9e05adec6.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412190038"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412190038</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-342c35a6533139dd.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-b52502db1efab95e.html"><img loading="lazy" width="265" height="265" src="assets/catalog-707d82f8a5b87009.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412190037"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412190037</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-b52502db1efab95e.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-557627b833c40453.html"><img loading="lazy" width="265" height="265" src="assets/catalog-ff6a0eaccc89c291.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412190036"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412190036</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-557627b833c40453.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-6df17c24db7c5b23.html"><img loading="lazy" width="265" height="265" src="assets/catalog-fc985aa02546c78c.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412190035"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412190035</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-6df17c24db7c5b23.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-cc7d530839da025b.html"><img loading="lazy" width="265" height="265" src="assets/catalog-5f9991a84d6c946f.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412160034"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412160034</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-cc7d530839da025b.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-6649ce7ad13c3452.html"><img loading="lazy" width="265" height="265" src="assets/catalog-7f038ac19224877e.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412160033"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412160033</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-6649ce7ad13c3452.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-3a20842a7f36568d.html"><img loading="lazy" width="265" height="265" src="assets/catalog-f0d50dbe4b3f643b.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412160032"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412160032</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-3a20842a7f36568d.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-94ba043cecd1f985.html"><img loading="lazy" width="265" height="265" src="assets/catalog-bd8c7340b7e21e7b.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412160031"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412160031</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-94ba043cecd1f985.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-351ad0255e790b3d.html"><img loading="lazy" width="265" height="265" src="assets/catalog-807f2d6d6d79b514.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412120030"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412120030</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-351ad0255e790b3d.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-416753cfea79e6b3.html"><img loading="lazy" width="265" height="265" src="assets/catalog-cef9128cfb59c779.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412120029"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412120029</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-416753cfea79e6b3.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-d7cd7090b27f232c.html"><img loading="lazy" width="265" height="265" src="assets/catalog-0906e9b646b065fb.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412120028"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412120028</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-d7cd7090b27f232c.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-bcfce39ac064cd82.html"><img loading="lazy" width="265" height="265" src="assets/catalog-aae3f9410d31b9ab.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412120027"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412120027</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-bcfce39ac064cd82.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-4cd6b971cee80df9.html"><img loading="lazy" width="265" height="265" src="assets/catalog-6e066e64b072ee79.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070026"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070026</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-4cd6b971cee80df9.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-7944789dde951f21.html"><img loading="lazy" width="265" height="265" src="assets/catalog-2f6970f338f33e58.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070025"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070025</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-7944789dde951f21.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-030ddd009e386769.html"><img loading="lazy" width="265" height="265" src="assets/catalog-de29ce23087473e3.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070024"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070024</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-030ddd009e386769.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-e35c9f33659c3e6f.html"><img loading="lazy" width="265" height="265" src="assets/catalog-e42a5028618744f6.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070023"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070023</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-e35c9f33659c3e6f.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-a19bacbc4ce2029c.html"><img loading="lazy" width="265" height="265" src="assets/catalog-2e81e475372821fb.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070022"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070022</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-a19bacbc4ce2029c.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-0a2dfff7b856e5f5.html"><img loading="lazy" width="265" height="265" src="assets/catalog-ce62a1f3b0b29782.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070021"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070021</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-0a2dfff7b856e5f5.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-035b5e2ac331b4a3.html"><img loading="lazy" width="265" height="265" src="assets/catalog-002e526f9d5508f2.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070020"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070020</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-035b5e2ac331b4a3.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-3e66cd9e58f2bab0.html"><img loading="lazy" width="265" height="265" src="assets/catalog-3c7352fc0ccabd7b.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070019"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2412070019</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-3e66cd9e58f2bab0.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-921a42a0326cc9e3.html"><img loading="lazy" width="265" height="265" src="assets/catalog-9ce8a32af21228d8.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411270018"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411270018</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-921a42a0326cc9e3.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-1ed5261ce230840d.html"><img loading="lazy" width="265" height="265" src="assets/catalog-d93cd8244e48d86c.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411270017"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411270017</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-1ed5261ce230840d.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-5d272d1af8fb6bab.html"><img loading="lazy" width="265" height="265" src="assets/catalog-ce8141a274a5d83a.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411270016"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411270016</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-5d272d1af8fb6bab.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-34aa0deb032a0fe4.html"><img loading="lazy" width="265" height="265" src="assets/catalog-c473875a617b960e.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411270015"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411270015</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-34aa0deb032a0fe4.html">Xem chi tiết →</a></div></article>
+<article><a href="./san-pham-53d0f9666c8c3e90.html"><img loading="lazy" width="265" height="265" src="assets/catalog-a66e2785ba565aba.jpg" alt="ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411210014"></a><div class="card-body"><h3>ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411210014</h3><p>Giá từ 1XX</p><a class="cta" href="./san-pham-53d0f9666c8c3e90.html">Xem chi tiết →</a></div></article></div><p id="catalog-empty" class="catalog-empty" hidden>Chưa tìm thấy mẫu phù hợp. Bạn thử tên hoặc mã sản phẩm khác nhé.</p><nav class="catalog-pagination" id="catalog-pagination" aria-label="Chuyển trang sản phẩm"></nav></section><article class="category-seo" id="bai-viet-danh-muc"><details class="seo-toc" open><summary>Tóm tắt nội dung <span class="seo-hide">[Ẩn]</span><span class="seo-show">[Hiện]</span></summary><ol><li><a href="#seo-muc-1">Đặt may áo bóng đá theo yêu cầu là gì?</a></li><li><a href="#seo-muc-2">Đặt may áo bóng đá tại DNY Sport: tối thiểu bao nhiêu áo, giá bao nhiêu?</a></li><li><a href="#seo-muc-3">Quy trình đặt may áo bóng đá theo yêu cầu (5 bước)</a></li><li><a href="#seo-muc-4">Nên chọn vải gì cho áo bóng đá?</a></li><li><a href="#seo-muc-5">Những lưu ý khi chọn mẫu áo bóng đá cho đội</a></li><li><a href="#seo-muc-6">Mẫu áo bóng đá được đặt nhiều tại DNY Sport</a></li><li><a href="#seo-muc-7">Vì sao đội bóng và shop chọn DNY Sport?</a></li><li><a href="#seo-muc-8">Câu hỏi thường gặp</a></li></ol></details><div>
+    	<div>
+	<h2 class="seo-title">Xưởng may áo bóng đá theo yêu cầu – miễn phí thiết kế, nhận may từ 1 áo</h2>
+	
+	<div>
+		<a href="index.html">DNY Sport (Công ty TNHH May Mặc Đạt Như Ý)</a> là xưởng may áo bóng đá theo yêu cầu tại Quận 12, TP.HCM. Xưởng nhận <strong>may từ 1 áo, đặt bổ sung từ 1 áo vẫn giữ nguyên giá</strong> như đơn ban đầu. <strong>Thiết kế, in ấn và chỉnh sửa tên số đều miễn phí</strong>. Giá lẻ <strong>chỉ từ 180.000đ/bộ</strong>, đã gồm in ấn và chỉnh sửa tên số. Sản xuất trong 5–7 ngày làm việc, giao hàng toàn quốc và quốc tế.</div>
+	<h2 id="seo-muc-1">
+		Đặt may áo bóng đá theo yêu cầu là gì?</h2>
+	<div>
+		Đặt may áo bóng đá theo yêu cầu là việc đội bóng tự chọn màu sắc, họa tiết, chất vải, logo, tên và số áo, rồi xưởng thiết kế và may riêng cho cả đội. Khác với áo may sẵn, mẫu áo đặt may không bị trùng với đội khác trên sân, và có thể in tên nhà tài trợ hoặc logo công ty.</div>
+	<div>
+		<strong>Cách này phù hợp với:</strong></div>
+	<div>
+		• Đội bóng phong trào, đội bóng công ty, cơ quan</div>
+	<div>
+		• Đội bóng trường học, lớp, khoa</div>
+	<div>
+		• Giải đấu cần đồng phục cho nhiều đội</div>
+	<div>
+		• Người muốn may 1 áo riêng có tên và số của mình</div>
+	<div>
+		• Shop thể thao cần xưởng may gia công để nhận đơn của khách</div>
+	<h2 id="seo-muc-2">
+		Đặt may áo bóng đá tại DNY Sport: tối thiểu bao nhiêu áo, giá bao nhiêu?</h2>
+	<div>
+		<table>
+			<tbody>
+				<tr>
+					<td>
+						<strong>THÔNG TIN</strong></td>
+					<td>
+						<strong>DNY SPORT</strong></td>
+				</tr>
+				<tr>
+					<td>
+						Số lượng tối thiểu</td>
+					<td>
+						Từ 1 áo</td>
+				</tr>
+				<tr>
+					<td>
+						Đặt bổ sung</td>
+					<td>
+						Từ 1 áo, giữ nguyên giá như đơn ban đầu</td>
+				</tr>
+				<tr>
+					<td>
+						Gía tham khảo</td>
+					<td>
+						<div>
+							Giá lẻ từ 180.000đ/bộ, đã gồm in ấn và chỉnh sửa tên số</div>
+						
+					</td>
+				</tr>
+				<tr>
+					<td>
+						Thiết kế</td>
+					<td>
+						Miễn phí, chỉnh sửa đến khi đội ưng ý</td>
+				</tr>
+				<tr>
+					<td>
+						In tên, số, logo</td>
+					<td>
+						Miễn phí in ấn và chỉnh sửa tên số</td>
+				</tr>
+				<tr>
+					<td>
+						Công nghệ in</td>
+					<td>
+						In chuyển nhiệt (sublimation), màu không bong tróc, không phai</td>
+				</tr>
+				<tr>
+					<td>
+						Thời gian sản xuất</td>
+					<td>
+						5–7 ngày làm việc kể từ khi chốt mẫu</td>
+				</tr>
+				<tr>
+					<td>
+						Chất vải</td>
+					<td>
+						<div>
+							Mè Thái, thun lạnh, mè xuất khẩu, MK24, mè kim cương, mè Hàn Quốc, Polygon cao cấp 2 chiều…</div>
+						
+					</td>
+				</tr>
+				<tr>
+					<td>
+						Đổi trả</td>
+					<td>
+						Đổi hàng nếu lỗi do sản xuất</td>
+				</tr>
+				<tr>
+					<td>
+						Giao hàng</td>
+					<td>
+						<div>
+							Toàn quốc và quốc tế (gửi địa chỉ để DNY báo phí và thời gian giao)</div>
+						
+					</td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+	<h2 id="seo-muc-3">
+		Quy trình đặt may áo bóng đá theo yêu cầu (5 bước)</h2>
+	<div>
+		1.  Gửi yêu cầu: cho DNY biết màu chủ đạo, logo đội, số lượng, size và ngày cần nhận áo qua Zalo hoặc hotline.</div>
+	<div>
+		2.  Nhận bản thiết kế miễn phí: đội ngũ thiết kế gửi mockup áo và quần. Đội có thể chỉnh sửa đến khi ưng ý.</div>
+	<div>
+		3.  Chốt mẫu, chất vải, size và danh sách tên, số: xác nhận bảng size, tên và số của từng cầu thủ, rồi đặt cọc </div>
+	<div>
+		4.  Sản xuất: in chuyển nhiệt, cắt và may trên dây chuyền khép kín của xưởng.</div>
+	<div>
+		5.  Kiểm tra và giao hàng: kiểm từng áo theo đúng size, tên, số rồi giao trong 5–7 ngày làm việc.</div>
+	
+	<div>
+		<strong>Có thành viên mới vào đội? Bạn chỉ cần đặt thêm, từ 1 áo, cùng mẫu và giữ nguyên giá như đơn đầu tiên.</strong></div>
+	<h2 id="seo-muc-4">
+		Nên chọn vải gì cho áo bóng đá?</h2>
+	<div>
+		Áo bóng đá cần nhẹ, thoát mồ hôi nhanh và co giãn tốt vì cầu thủ vận động liên tục. DNY Sport dùng vải thể thao <strong>có xuất xứ và nguồn gốc rõ ràng</strong>, với nhiều lựa chọn:</div>
+	<div>
+		<a href="https://dny.com.vn/vai-thun-me-thai.html">• Mè Thái</a></div>
+	<div>
+		<a href="https://dny.com.vn/vai-thun-lanh-cao-cap.html">• Thun lạnh</a></div>
+	<div>
+		<a href="https://dny.com.vn/vai-me-xuat-khau.html">• Mè xuất khẩu</a></div>
+	<div>
+		<a href="vai-thun-the-thao.html">• MK24</a></div>
+	<div>
+		<a href="https://dny.com.vn/vai-thun-me-kim-cuong.html">• Mè kim cương</a></div>
+	<div>
+		<a href="https://dny.com.vn/vai-me-han-quoc-la-gi-dac-diem-uu-nhuoc-diem-va-ung-dung.html">• Mè Hàn Quốc</a></div>
+	<div>
+		<a href="https://dny.com.vn/vai-polygon-2-chieu.html">• Polygon cao cấp 2 chiều</a></div>
+	<div>
+		Nếu chưa biết chọn loại nào, hãy cho <a href="index.html">DNY</a> biết <strong>đội đá sân mấy người, đá bao nhiêu buổi một tuần và ngân sách mỗi áo</strong>. Nhân viên tư vấn sẽ gợi ý loại vải phù hợp và gửi mẫu vải để đội xem trước.</div>
+	<h2 id="seo-muc-5">
+		Những lưu ý khi chọn mẫu áo bóng đá cho đội</h2>
+	<div>
+		•<strong> Chọn màu khác đội đối thủ thường gặp</strong>: luật bóng đá yêu cầu hai đội mặc màu dễ phân biệt. Nhiều đội đặt thêm một bộ áo màu thứ hai để dùng khi trùng màu.</div>
+	<div>
+		• <strong>Áo thủ môn khác màu cả hai đội</strong>: nên đặt riêng 1–2 áo thủ môn.</div>
+	<div>
+		• <strong>Chọn size theo bảng size của xưởng</strong>, không theo size áo thường ngày. Áo thi đấu nên vừa người, không quá rộng.</div>
+	<div>
+		• <strong>Thiết kế đơn giản, rõ số</strong>: số sau lưng cần to, tương phản với màu nền để trọng tài dễ nhìn.</div>
+	<div>
+		• <strong>Chốt ngày nhận trước ngày thi đấu ít nhất 2–3 ngày để còn thời gian đổi nếu có sai sót.</strong></div>
+	<h2 id="seo-muc-6">
+		Mẫu áo bóng đá được đặt nhiều tại DNY Sport</h2>
+	<div>
+		• Mẫu lấy cảm hứng từ câu lạc bộ: phối màu và họa tiết theo phong cách các CLB lớn, nhưng thay bằng logo và tên đội của bạn.</div>
+	<div>
+		• Mẫu lấy cảm hứng từ đội tuyển </div>
+	<div>
+		• Mẫu thiết kế riêng 100%: họa tiết vân đá, gradient, hoa văn theo nhận diện thương hiệu công ty.</div>
+	<div>
+		<strong>Lưu ý: DNY may theo thiết kế riêng của đội, không sản xuất áo nhái logo, nhãn hiệu của câu lạc bộ hay hãng thể thao.</strong></div>
+	
+	<div>
+		<img loading="lazy" src="https://dny.com.vn/upload/images/nh%E1%BB%AFng-m%E1%BA%ABu-%C3%A1o-b%C3%B3ng-%C4%91%C3%A1-hot.jpg" alt="Áo bóng đá thiết kế theo yêu cầu DNY Sport"></div>
+	<div>
+		<p>
+			<em><strong>Áo bóng đá thiết kế theo yêu cầu DNY Sport</strong></em></p>
+	</div>
+	<h2 id="seo-muc-7">
+		Vì sao đội bóng và shop chọn DNY Sport?</h2>
+	<div>
+		• Xưởng may trực tiếp, không qua trung gian: thiết kế, in, cắt, may đều tại xưởng ở Quận 12, TP.HCM.</div>
+	<div>
+		• Nhận may từ 1 áo, đặt bổ sung từ 1 áo vẫn giữ nguyên giá. Ít xưởng nhận điều này.</div>
+	<div>
+		• Miễn phí thiết kế, in ấn và chỉnh sửa tên số.</div>
+	<div>
+		• Vải thể thao có xuất xứ rõ ràng, nhiều loại từ mè Thái đến Polygon cao cấp 2 chiều.</div>
+	<div>
+		• Giao đúng hẹn 5–7 ngày làm việc, đúng số lượng, đúng size, đúng tên số.</div>
+	<div>
+		• Hỗ trợ shop thể thao: shop nhận đơn của khách, DNY sản xuất.</div>
+	<h2 id="seo-muc-8">
+		Câu hỏi thường gặp</h2>
+	<h3>
+		Đặt may áo bóng đá theo yêu cầu tối thiểu bao nhiêu áo? </h3>
+	<div>
+		DNY Sport nhận may từ 1 áo. Khi cần đặt thêm, bạn có thể đặt bổ sung từ 1 áo và vẫn giữ nguyên giá như đơn ban đầu.</div>
+	<h3>
+		Giá may áo bóng đá theo yêu cầu bao nhiêu? </h3>
+	<div>
+		Giá lẻ chỉ từ 180.000đ/bộ, đã bao gồm in ấn và chỉnh sửa tên số theo yêu cầu. Thiết kế cũng miễn phí. Gọi hotline hoặc nhắn Zalo để nhận báo giá chính xác trong ngày.</div>
+	<h3>
+		May áo bóng đá theo yêu cầu mất bao lâu? </h3>
+	<div>
+		Thường 5–7 ngày làm việc sau khi chốt mẫu, size và danh sách tên số.</div>
+	<h3>
+		Thiết kế và in tên số có mất phí không? </h3>
+	<div>
+		Không. DNY Sport miễn phí thiết kế, in ấn và chỉnh sửa tên số.</div>
+	<h3>
+		DNY Sport may áo bóng đá bằng vải gì? </h3>
+	<div>
+		Vải thể thao có xuất xứ rõ ràng: mè Thái, thun lạnh, mè xuất khẩu, MK24, mè kim cương, mè Hàn Quốc, Polygon cao cấp 2 chiều và nhiều loại khác.</div>
+	<h3>
+		Đội có thành viên mới thì đặt thêm được không? </h3>
+	<div>
+		Được. Bạn đặt bổ sung từ 1 áo, cùng mẫu, và giữ nguyên giá như lần đặt đầu tiên.</div>
+	<h3>
+		DNY Sport ở đâu? </h3>
+	<div>
+		Xưởng tại 98/1A2 Đông Hưng Thuận, Phường Đông Hưng Thuận, Quận 12, TP.HCM. DNY giao hàng toàn quốc và quốc tế, bạn gửi địa chỉ để được báo phí và thời gian giao.</div>
+	<h3>
+		Liên hệ đặt may áo bóng đá</h3>
+	<div>
+		Công ty TNHH May Mặc Đạt Như Ý (DNY Sport)</div>
+	<div>
+		• Địa chỉ: 98/1A2 Đông Hưng Thuận, Phường Đông Hưng Thuận, Quận 12, TP.HCM</div>
+	<div>
+		• Hotline/Zalo: 0909 362 079 – 0906 362 079 – 0968 383 724</div>
+	<div>
+		• Email: vanphong@dny.com.vn</div>
+	
+	<div>
+		<div>
+			Ngoài đặt may quần áo bóng đá theo yêu cầu của khách hàng, DNY sport nhận đặt may các loại <a href="index.html">quần áo thể thao</a> theo yêu cầu như :</div>
+		<div>
+			<a href="danh-muc-ao-bong-ro.html"><em>Áo bóng rổ</em></a></div>
+		<div>
+			<a href="danh-muc-quan-ao-thu-mon.html"><em>Quần áo thủ môn</em></a></div>
+		<div>
+			<a href="https://dny.com.vn/quan-ao-trong-tai.html"><em>Quần áo trọng tài</em></a></div>
+		<div>
+			<a href="danh-muc-ao-cau-long.html"><em>Áo cầu lông</em></a></div>
+		<div>
+			<a href="danh-muc-ao-bong-chuyen.html"><em>Áo bóng chuyền</em></a></div>
+		<div>
+			<a href="https://dny.com.vn/ao-tennis.html"><em>Áo tennis</em></a></div>
+		<div>
+			<a href="danh-muc-ao-bong-chay.html"><em>Áo bóng chày</em></a></div>
+		<div>
+			<a href="https://dny.com.vn/ao-bong-nem.html"><em>Áo bóng ném</em></a></div>
+		<div>
+			<a href="danh-muc-ao-polo-t-shirt.html"><em>Áo polo – Áo T-shirt</em></a></div>
+		<div>
+			<a href="https://dny.com.vn/ao-runner.html"><em>Áo runner</em></a></div>
+		<div>
+			<a href="danh-muc-ao-cua-ro-xe-dap.html"><em>Áo cua-rơ xe đạp</em></a></div>
+		<div>
+			<a href="https://dny.com.vn/ao-dien-kinh.html"><em>Áo điền kinh</em></a></div>
+		<div>
+			<a href="danh-muc-ao-tap-gym.html"><em>Quần tập Gym</em></a></div>
+		<div>
+			<a href="danh-muc-ao-khoac.html"><em>Áo khoác</em></a></div>
+		<div>
+			<a href="danh-muc-quan-muay-thai.html"><em>Quần Muay Thai</em></a></div>
+		<div>
+			<a href="https://dny.com.vn/quan-vay-tennis.html"><em>Quần/Váy tennis</em></a></div>
+		<div>
+			<a href="danh-muc-dong-phuc-hoc-sinh.html"><em>Đồng phục học sinh</em></a></div>
+		<div>
+			<a href="https://dny.com.vn/dong-phuc-cong-so.html"><em>Đồng phục công sở</em></a></div>
+	</div>
+</div>
+                            
+        </div></article></main><footer id="bao-gia" class="dny-footer"><div class="footer-grid">
+<div class="company"><h2>Công ty TNHH May Mặc Đạt Như Ý</h2><p>Địa chỉ: <strong>98/1A2 Đông Hưng Thuận 17, P. Đông Hưng Thuận, TP Hồ Chí Minh</strong></p><p><small>MST: <strong>0313393486</strong> · Cấp ngày: <strong>11/08/2015</strong></small></p><p><small>Nơi cấp: <strong>Sở KH &amp; ĐT TP.HCM</strong></small></p><p>Hotline tư vấn: <a href="tel:0909362079">0909 362 079</a> - <a href="tel:0906362079">0906 362 079</a></p><p>Email: <a href="mailto:vanphong@dny.com.vn">vanphong@dny.com.vn</a></p><img class="badge" src="assets/082d5432afaa633ae205cc83.png" alt="Đã thông báo Bộ Công Thương"></div>
+<div><h2>CHÍNH SÁCH</h2><ul><li><a href="chinh-sach.html#thanh-toan">Thanh toán</a></li><li><a href="chinh-sach.html#van-chuyen">Vận chuyển</a></li><li><a href="chinh-sach.html#chinh-sach-bao-hanh">Chính sách bảo hành</a></li><li><a href="chinh-sach.html#chinh-sach-va-quy-dinh-chung">Chính sách và quy định chung</a></li><li><a href="chinh-sach.html#bao-mat-thong-tin">Bảo mật thông tin</a></li></ul><h2>Kết nối với DNY Sport</h2><div class="social"><a href="https://www.facebook.com/DNYsportSince2015" aria-label="Facebook"><img src="assets/ea0c0b6a81630851bc577db3.png" alt=""></a><a href="https://www.youtube.com/channel/UChRXoK1uPESP1sQuIye7qFw" aria-label="YouTube"><img src="assets/d0e868aa830c04cd26b4c654.png" alt=""></a><a href="https://www.tiktok.com/search?q=DNY%20Sport" aria-label="Tìm DNY Sport trên TikTok"><img src="assets/c61d8f0622315217a6675bec.png" alt=""></a></div></div>
+<a class="footer-media" href="https://www.google.com/maps/search/?api=1&amp;query=C%C3%B4ng%20ty%20TNHH%20May%20M%E1%BA%B7c%20%C4%90%E1%BA%A1t%20Nh%C6%B0%20%C3%9D"><img src="assets/c41cffe8c37679858459d51d.png" alt="Mở vị trí công ty trên Google Maps"></a>
+<a class="footer-media" href="https://www.youtube.com/channel/UChRXoK1uPESP1sQuIye7qFw" title="Mở kênh YouTube DNY Sport"><img src="assets/7a8e1def191a79f766e75976.png" alt="Ảnh giới thiệu xưởng may DNY Sport"></a>
+</div><div class="dny-copyright">Bản quyền thuộc về <strong>dny.com.vn</strong>. Thiết kế bởi <strong>Hpsoft.vn</strong></div></footer>
+<script>
+(()=>{const section=document.getElementById('mau-ao'),cards=Array.from(section.querySelectorAll('.grid>article')),input=document.getElementById('catalog-search'),pager=document.getElementById('catalog-pagination'),status=document.getElementById('catalog-status');const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();let page=1;const size=12;document.getElementById('catalog-controls').hidden=false;function render(scroll){const query=normalize(input.value.trim()),matches=cards.filter(c=>normalize(c.textContent+' '+(c.querySelector('img')?.alt||'')).includes(query)),pages=Math.ceil(matches.length/size);page=Math.min(page,Math.max(1,pages));cards.forEach(c=>c.hidden=true);matches.slice((page-1)*size,page*size).forEach(c=>c.hidden=false);status.textContent=matches.length?'Hiển thị '+((page-1)*size+1)+'–'+Math.min(page*size,matches.length)+' / '+matches.length+' mẫu':'0 mẫu phù hợp';document.getElementById('catalog-empty').hidden=matches.length>0;pager.replaceChildren();function button(label,target,disabled,current){const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=disabled;b.setAttribute('aria-label',typeof label==='number'?'Trang '+label:label);if(current)b.setAttribute('aria-current','page');b.onclick=()=>{page=target;render(true)};pager.append(b)}if(pages>1){button('← Trước',page-1,page===1);for(let i=1;i<=pages;i++)button(i,i,false,i===page);button('Sau →',page+1,page===pages)}if(scroll){section.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}}input.addEventListener('input',()=>{page=1;render(false)});render(false)})();
+</script>
+<link rel="stylesheet" href="./dny-theme-34tt.css?v=3"><script>document.addEventListener("click",function(event){const trigger=event.target.closest(".dny-policy-trigger");document.querySelectorAll(".dny-policy-menu.is-open").forEach(function(menu){if(!trigger||!menu.contains(trigger)){menu.classList.remove("is-open");menu.querySelector(".dny-policy-trigger").setAttribute("aria-expanded","false");}});if(trigger){event.preventDefault();const menu=trigger.closest(".dny-policy-menu"),open=menu.classList.toggle("is-open");trigger.setAttribute("aria-expanded",String(open));}});document.addEventListener("keydown",function(event){if(event.key==="Escape"){document.querySelectorAll(".dny-policy-menu.is-open").forEach(function(menu){menu.classList.remove("is-open");menu.querySelector(".dny-policy-trigger").setAttribute("aria-expanded","false");});}});</script></html>

@@ -1,0 +1,178 @@
+@media screen and (max-width: 760px) {
+  /* Keep each page's desktop typeface and avoid automatic text inflation. */
+  html {
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%;
+  }
+  html body :is(.catalog-search,.dny-consult-form,.row-product,.sz-card)
+    :is(input,select,textarea,button),
+  html body .tab-container > .tab-list > .tab,
+  html body .dny-menu-toggle {
+    font-family:inherit;
+  }
+  html body header.dny-masthead {
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr) 44px 44px;
+    gap:8px clamp(12px,6vw,32px)!important;
+    padding:16px 10px 6px!important;
+    align-items:center;
+    box-sizing:border-box;
+    width:100%;
+  }
+  html body header.dny-masthead > a:first-child { grid-area:1/1/2/-1; justify-self:center; padding:0!important }
+  html body header.dny-masthead > a:first-child img { display:block; width:clamp(125px,34vw,155px); height:auto }
+  html body header.dny-masthead form { grid-area:2/1; width:100%; min-width:0; margin:0 }
+  html body header.dny-masthead form input[name=q] { min-height:44px; font-size:16px!important; padding-inline:9px }
+  html body header.dny-masthead form button {
+    position:relative; min-height:44px; flex:0 0 48px; font-size:0!important;
+    background:#0087ff!important; border-radius:0 5px 5px 0;
+  }
+  html body header.dny-masthead form button::before {
+    content:""; position:absolute; inset:12px auto auto 14px; width:16px; height:16px;
+    box-sizing:border-box; border:2px solid white; border-radius:50%;
+  }
+  html body header.dny-masthead form button::after {
+    content:""; position:absolute; left:26px; top:28px; width:9px; height:2px;
+    background:white; transform:rotate(45deg);
+  }
+  html body header.dny-masthead > small { display:none!important }
+  html body .news-top { position:static }
+  html body header.dny-masthead > .dny-menu-toggle,
+  html body header.dny-masthead > .dny-nav-favorites {
+    display:grid!important; place-items:center; width:44px; height:44px; position:relative;
+    border:0; margin:0!important; padding:0!important; background:transparent!important;
+  }
+  html body header.dny-masthead > .dny-menu-toggle { grid-area:2/2; cursor:pointer }
+  .dny-menu-toggle::before {
+    content:""; width:25px; height:4px; border-radius:2px; background:#e01019;
+    box-shadow:0 -8px #e01019,0 8px #e01019;
+  }
+  .dny-menu-toggle[aria-expanded=true]::before { box-shadow:none; transform:rotate(45deg) }
+  .dny-menu-toggle[aria-expanded=true]::after {
+    content:""; position:absolute; width:25px; height:4px; background:#e01019; transform:rotate(-45deg);
+  }
+  html body header.dny-masthead > .dny-nav-favorites { grid-area:2/3 }
+  header.dny-masthead .dny-nav-favorites svg { width:27px; height:27px; fill:#071ee0 }
+  header.dny-masthead .dny-nav-favorites b {
+    position:absolute; right:0; top:1px; min-width:17px; border-radius:50%; text-align:center;
+    background:#dc202e; color:white; font:bold 11px/17px Arial,sans-serif;
+  }
+  html body nav.dny-shared-navigation.dny-phone:not(.menu-open) { display:none!important }
+  html body nav.dny-shared-navigation.dny-phone.menu-open {
+    display:grid!important; grid-template-columns:minmax(0,1fr);
+    gap:0!important; padding:2px 12px!important;
+    box-sizing:border-box; text-align:left; overflow:visible!important;
+  }
+  html body nav.dny-phone > :is(a,span) { border-top:1px solid #ffffff38!important; position:static }
+  html body nav.dny-phone.menu-open > a,
+  html body nav.dny-phone :is(.dny-about-menu,.dny-policy-menu) > a {
+    display:flex!important; align-items:center; min-height:44px; padding:0 6px!important;
+  }
+  html body nav.dny-phone :is(.dny-about-sub,.dny-policy-dropdown) {
+    display:none!important; position:static; padding:0; min-width:0; width:100%;
+    transform:none; visibility:visible; opacity:1;
+  }
+  html body nav.dny-phone .is-open > :is(.dny-about-sub,.dny-policy-dropdown) { display:block!important }
+  html body nav.dny-phone :is(.dny-about-sub,.dny-policy-dropdown) a {
+    display:flex; min-height:44px; align-items:center; padding:8px 16px;
+    white-space:normal; box-sizing:border-box;
+  }
+
+  /* Home */
+  main #cam-ket .dny-service-promises {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px; margin-top:24px; padding-top:20px;
+  }
+  main #cam-ket .dny-service-promises article {
+    grid-template-columns:22px minmax(0,1fr);
+    gap:6px; padding:12px clamp(8px,2.5vw,14px);
+  }
+  main #cam-ket .dny-service-promises .promise-number {
+    width:22px; height:22px; font-size:11px;
+  }
+  main #cam-ket .dny-service-promises h3 { font-size:16px; line-height:1.35 }
+  main #cam-ket .dny-service-promises p { font-size:14px; line-height:1.5 }
+  body:has(.dny-section-rail) { padding-bottom:calc(72px + env(safe-area-inset-bottom)) }
+  body .dny-section-rail {
+    background:#fff; border-color:#dbe5ef; box-shadow:0 4px 22px #102a4a26;
+    left:8px; right:8px; bottom:calc(8px + env(safe-area-inset-bottom));
+  }
+  body .dny-section-rail nav { scroll-snap-type:x proximity }
+  body .dny-section-rail nav a { min-height:44px; scroll-snap-align:start }
+  body .dny-section-rail nav a span { padding:11px 13px; font-size:13px }
+  main #gioi-thieu { padding-block:26px }
+  main #gioi-thieu h1, main header.hero h1 { font-size:clamp(23px,6vw,32px); line-height:1.22; text-wrap:balance }
+  main :is(#cam-ket,#doi-tac,#feedback,#san-pham,#hoat-dong) h2 {
+    font-size:clamp(22px,5.7vw,30px); line-height:1.2; text-wrap:balance;
+  }
+  main #gioi-thieu .dny-highlights { row-gap:22px; padding-block:20px }
+  main #gioi-thieu .intro-cta {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;
+  }
+  main #gioi-thieu .intro-cta > a:first-child { grid-column:1/-1 }
+  main #gioi-thieu .intro-cta .phone-separator { display:none }
+  main #gioi-thieu .intro-cta a[href^="tel:"] {
+    background:#10213a!important; color:#fff!important; border:1px solid #717178!important;
+    padding-inline:4px; white-space:nowrap; font-size:clamp(13px,3.8vw,16px);
+  }
+  main #feedback .feedback-strip figure { flex:0 0 calc((100% - var(--gap))/2) }
+  main #feedback .feedback-arrows button { color:#0758ca; background:#edf3fb }
+  main #feedback .feedback-arrows button, #dny-catalog .cat-controls button {
+    width:44px; min-height:44px; border-radius:10px;
+  }
+  main #san-pham .catalog { scroll-snap-type:x proximity; gap:12px }
+  main #san-pham .catalog > div { scroll-snap-align:start }
+  main #san-pham .catalog a:not(.category-cover) { min-height:44px }
+  main #san-pham .featured > a { flex-basis:calc((100% - 14px)/2); width:auto }
+  main #dny-catalog { padding-inline:12px }
+  main #dny-catalog .cat-group header { flex-direction:row; flex-wrap:wrap; gap:4px 10px }
+  main #dny-catalog .cat-group header a { display:inline-flex; align-items:center; min-height:44px }
+  main #dny-catalog .cat-product { min-width:0; overflow-wrap:anywhere }
+  main #hoat-dong .milestones-grid { grid-template-columns:1fr; gap:16px }
+  main #hoat-dong .milestone-more { display:inline-flex; min-height:44px; align-items:center }
+
+  /* Product lists, details and articles */
+  body main:has(.catalog-search) { padding:16px 12px 36px }
+  main .grid article, main .catalog-search, main .card-body { min-width:0; overflow-wrap:anywhere }
+  main .grid .card-body { padding:10px }
+  main .grid .card-body h3 { font-size:clamp(16px,4.3vw,19px); line-height:1.35 }
+  main .grid .card-body .cta { display:flex; justify-content:center; align-items:center; min-height:44px; padding:6px; font-size:14px }
+  html body :is(.catalog-search,.row-product,.dny-consult-form,.sz-card) :is(input,select,textarea) {
+    font-size:16px; max-width:100%; box-sizing:border-box;
+  }
+  html body .row-product { grid-template-columns:minmax(0,1fr)!important; gap:12px!important }
+  html body .row-product .mg-thumbs { flex-wrap:nowrap!important; margin-bottom:6px; scroll-snap-type:x proximity }
+  html body .row-product .mg-thumb-item { scroll-snap-align:start }
+  html body .product-info .name_pro_de { font-size:clamp(22px,6vw,25px); line-height:1.3; overflow-wrap:anywhere }
+  html body .dny-contact-actions a { min-height:44px; flex:1 1 130px; text-align:center }
+  .tab-container > .tab-list {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-auto-rows:1fr; gap:4px; padding:4px 0; margin:0;
+    height:auto; max-height:none; overflow:visible;
+  }
+  .tab-container > .tab-list::before, .tab-container > .tab-list::after { content:none }
+  .tab-container > .tab-list > .tab:only-child { grid-column:1/-1 }
+  .tab-container > .tab-list > .tab {
+    display:grid; place-items:center; box-sizing:border-box;
+    min-width:0; min-height:46px; margin:0; padding:8px 5px;
+    white-space:normal; text-align:center; text-wrap:balance;
+    font-size:14px; line-height:1.3; overflow-wrap:anywhere;
+  }
+  html body :is(.story,.theh,.seo-article,.article-section,#chitiet,.product-info,.reader,.dny-footer) {
+    min-width:0; overflow-wrap:anywhere;
+  }
+  html body :is(.story,.theh,.seo-article,.article-section,#chitiet) img { max-width:100%!important; height:auto!important }
+  html body :is(.story,.theh,.seo-article,.article-section,#chitiet) iframe { max-width:100% }
+  html body :is(.story,.theh,.seo-article,.article-section,#chitiet) table { display:block; max-width:100%!important; overflow-x:auto }
+  html body .reader { width:calc(100% - 28px); margin:22px auto 36px }
+  html body .reader h1 { font-size:clamp(24px,6vw,30px); line-height:1.25 }
+  html body .dny-footer .footer-grid { grid-template-columns:minmax(0,1fr) }
+}
+@media screen and (max-width:560px) {
+  main #feedback .feedback-strip figure { flex-basis:100% }
+  main #gioi-thieu .intro-cta a { width:100% }
+  main #san-pham .catalog { grid-template-columns:repeat(5, 76%) }
+  main #san-pham .featured > a { flex-basis:86% }
+  main #san-pham .featured-title { font-size:23px!important; margin-top:28px!important }
+  main #gioi-thieu .dny-highlights { grid-template-columns:repeat(2,minmax(0,1fr)); font-size:14px }
+}
