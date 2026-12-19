@@ -10,7 +10,7 @@
   overflow-wrap: anywhere;
 }
 .category-seo :is(h2,h3,h4) { color: #102b4e; line-height: 1.35; margin: 1.5em 0 .6em; }
-.category-seo p { margin: .9em 0; }
+.category-seo p { margin: .9em 0; color: inherit; font-size: inherit; }
 .category-seo a { color: #0758ca; text-decoration: underline; }
 #bai-viet-danh-muc img {
   display: block;
@@ -23,7 +23,20 @@
 }
 .category-seo :is(ul,ol) { padding-inline-start: 1.5em; }
 .category-seo table { display: block; overflow-x: auto; max-width: 100%; border-collapse: collapse; }
-.category-seo :is(td,th) { border: 1px solid #555; padding: .5em; }.category-seo { max-width: 1190px; padding: clamp(14px,2vw,26px); }
+#bai-viet-danh-muc :is(td,th) {
+  background: #fff;
+  color: #101317;
+  padding: .55em .75em;
+  border: 1px solid #cbd5e1;
+  line-height: 1.55;
+}
+#bai-viet-danh-muc :is(th, thead td, tbody:first-child > tr:first-child > td:has(strong)) {
+  background: #edf4fc;
+  color: #102b4e;
+}
+#bai-viet-danh-muc :is(td,th) p { margin: 0; }
+#bai-viet-danh-muc :is(td,th) p + p { margin-top: .5em; }
+.category-seo { max-width: 1190px; padding: clamp(14px,2vw,26px); }
 #bai-viet-danh-muc .seo-toc {
   display: block;
   width: 100%;
@@ -84,7 +97,7 @@
   color: #0758ca;
   border-radius: 6px;
 }
-#bai-viet-danh-muc .seo-toc li a:hover { background: #392329; border-color: #bd454c; }
+#bai-viet-danh-muc .seo-toc li a:hover { background: #edf4fc; border-color: #0758ca; }
 .seo-toc :is(summary,a):focus-visible { outline: 2px solid #0758ca; outline-offset: 2px; }
 @media (max-width: 700px) {
   #bai-viet-danh-muc .seo-toc ol { grid-template-columns: 1fr; }
