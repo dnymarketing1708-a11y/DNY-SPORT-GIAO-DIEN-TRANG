@@ -1,0 +1,101 @@
+/* Dấu ấn DNY — shared palette for the three landing pages */
+body > section.hero, main {
+  --navy:#102a4a;
+  --blue:#0758ca;
+  --muted:#40536d;
+  --edge:#dbe5ef;
+  --panel:linear-gradient(145deg,#f8fbff,#edf3fb);
+  font:16px/1.6 Arial,sans-serif;
+  color:var(--navy);
+  overflow-wrap:anywhere;
+}
+body > section.hero {
+  background:var(--panel) !important;
+  border-bottom:1px solid var(--edge);
+}
+section.hero .hero-copy h1 {
+  color:var(--navy); font:700 clamp(34px,4vw,54px)/1.16 Arial,sans-serif;
+  letter-spacing:normal; text-wrap:balance; margin:16px 0;
+}
+section.hero .hero-copy small, main .intro .section-kicker {
+  color:var(--blue); font:700 12px/1.55 Arial,sans-serif;
+  letter-spacing:.13em; border-color:var(--blue);
+}
+section.hero .hero-copy p, main .intro p {
+  color:var(--muted); font-size:17px; line-height:1.6;
+}
+section.hero .hero-art, section.hero .community-photo {
+  border:1px solid var(--edge) !important;
+  box-shadow:0 12px 30px #102a4a1a !important;
+  background:#edf3fb !important; border-radius:16px !important;
+}
+section.hero .hero-art span, main .story-card .photo span {
+  color:white; text-shadow:0 1px 4px #102a4a;
+}
+main .back { color:var(--blue); font-size:15px; font-weight:700 }
+main .back:hover { text-decoration:underline }
+main .intro h2 {
+  font:700 clamp(25px,3vw,34px)/1.24 Arial,sans-serif;
+  margin:6px 0 0; color:var(--navy);
+}
+main .grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px }
+main .grid:has(> :last-child:nth-child(2)) { grid-template-columns:repeat(2,minmax(0,1fr)) }
+main .grid > :is(article,.story-card) {
+  display:flex; flex-direction:column; min-width:0;
+  background:white; color:var(--navy); border:1px solid var(--edge);
+  border-radius:16px; overflow:hidden; box-shadow:0 8px 24px #102a4a10;
+}
+main .grid > :is(article,.story-card):hover {
+  border-color:#b4cfed; box-shadow:0 12px 30px #102a4a20;
+}
+main .grid .body {
+  display:flex; flex:1; flex-direction:column; align-items:flex-start;
+  padding:clamp(18px,2vw,24px); background:#fff;
+}
+main .grid .body .draft {
+  color:#064aa6; background:#edf4ff; font:700 11px/1.5 Arial,sans-serif;
+  padding:5px 9px; border-radius:6px; letter-spacing:.05em;
+}
+main .grid .body h2 {
+  color:var(--navy); font:700 clamp(19px,2vw,22px)/1.35 Arial,sans-serif;
+  margin:14px 0 8px;
+}
+main .grid .body p { font-size:16px; line-height:1.65; color:var(--muted) !important; margin:0 0 20px }
+main .grid .project-card-image, main .grid article .photo, main .grid .story-photo {
+  background:var(--panel); color:var(--blue);
+}
+main .grid article .photo :is(svg,span,small) { color:var(--blue) !important }
+main .grid article .photo::before, main .grid article .photo::after { border-color:#0758ca26 }
+main .grid .body :is(.story-link,.story-more,.collection-cta), section.hero .hero-copy .hero-jump {
+  display:inline-flex; align-items:center; justify-content:center; gap:12px;
+  min-height:44px; padding:10px 16px; border:0; border-radius:8px;
+  color:white; background:var(--blue); text-decoration:none;
+  font:700 15px/1.4 Arial,sans-serif; box-shadow:0 4px 12px #0758ca20;
+}
+main .grid .body :is(.story-link,.story-more,.collection-cta) { margin:auto 0 0; max-width:100% }
+main .grid .body :is(.story-link,.collection-cta):hover,
+main .grid .story-card:hover .story-more, section.hero .hero-copy .hero-jump:hover { background:#073e8d; color:white }
+main .page-bottom {
+  background:linear-gradient(115deg,#073870,#0758ca);
+  color:white; box-shadow:0 12px 30px #102a4a1a; border-radius:16px;
+}
+main .page-bottom p { color:#f1f6ff }
+main .page-bottom a { color:#064aa6; background:white; box-shadow:0 4px 12px #102a4a24 }
+main .page-bottom a:hover { background:#edf3fb; color:var(--navy) }
+main a:focus-visible, section.hero .hero-copy a:focus-visible { outline:3px solid #0758ca; outline-offset:4px }
+main .page-bottom a:focus-visible { outline-color:white }
+@media(max-width:950px) {
+  main .grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  main .intro { display:block }
+  main .intro p { text-align:left; margin-top:10px; max-width:none }
+}
+@media(max-width:760px) {
+  section.hero .hero-inner { grid-template-columns:1fr; gap:22px; padding:32px 16px }
+  section.hero .hero-copy h1 { font-size:clamp(28px,7vw,36px) }
+  section.hero .hero-copy p, main .intro p { font-size:16px }
+  main { padding-inline:16px }
+  main .grid, main .grid:has(> :last-child:nth-child(2)) { grid-template-columns:1fr }
+  main .page-bottom { flex-direction:column; align-items:stretch; padding:22px }
+  main .page-bottom a { text-align:center }
+}
+main .grid .story-more span, main .grid .collection-cta span, section.hero .hero-jump span { color:inherit }

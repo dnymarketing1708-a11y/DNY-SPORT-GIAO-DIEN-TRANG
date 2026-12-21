@@ -540,12 +540,12 @@ setTimeout(function() {
                                         });
                                     });
                                 </script>
-                </ul><div class="dny-contact-row"><a class="dny-product-contact" href="tel:0909362079">Gọi hotline 0909 362 079</a><a class="dny-product-contact" href="tel:0906362079">0906 362 079</a><a class="dny-product-contact" href="https://zalo.me/0909362079">Chat qua Zalo</a></div>  
+                </ul><div class="dny-contact-row"><a class="dny-product-contact" href="tel:0909362079">Gọi hotline 0909 362 079</a><a class="dny-product-contact" href="https://zalo.me/0909362079">Chat qua Zalo</a></div>
                   <div class="box_mota">
                   	<h2>
 	<span style="font-size: 18px;;"><strong>Sự Đơn Giản L&agrave;m L&ecirc;n Sự Sang Trọng V&agrave; Thanh Lịch Của Mầu Quần &Aacute;o Xe Đạp Thiết Kế</strong></span></h2>
 <div style="text-align: justify;;">
-	<span style="font-size: 16px;;"><strong>Thiết kế đơn giản những đầy tinh tế:</strong> <a href="./san-pham-cfb2b5019bd9ba06.html"><span style="color:#ffbe00;;"><span style="background-color:#161616;;">Mẫu quần &aacute;o đua xe thanh lịch </span></span></a>n&agrave;y sử dụng gam m&agrave;u trắng, x&aacute;m v&agrave; đen &ndash; ba sắc m&agrave;u kinh điển tạo n&ecirc;n phong c&aacute;ch tối giản nhưng v&ocirc; c&ugrave;ng đẳng cấp. Đường sọc ch&eacute;o to bản với m&agrave;u hồng nhạt, x&aacute;m đậm v&agrave; đen tr&ecirc;n phần th&acirc;n &aacute;o mang đến vẻ đẹp kh&aacute;c biệt, đầy tinh tế. Tay &aacute;o c&oacute; thể t&ugrave;y biến tay ngắn hoặc tay d&agrave;i t&ugrave;y theo sở th&iacute;ch. Phong c&aacute;ch đơn giản nhưng kh&ocirc;ng k&eacute;m phần sang trọng, rất ph&ugrave; hợp với những người y&ecirc;u th&iacute;ch sự tối giản nhưng vẫn muốn nổi bật.</span></div>
+	<span style="font-size: 16px;;"><strong>Thiết kế đơn giản những đầy tinh tế:</strong> <a href="./san-pham-cfb2b5019bd9ba06.html">Mẫu quần &aacute;o đua xe thanh lịch </a>n&agrave;y sử dụng gam m&agrave;u trắng, x&aacute;m v&agrave; đen &ndash; ba sắc m&agrave;u kinh điển tạo n&ecirc;n phong c&aacute;ch tối giản nhưng v&ocirc; c&ugrave;ng đẳng cấp. Đường sọc ch&eacute;o to bản với m&agrave;u hồng nhạt, x&aacute;m đậm v&agrave; đen tr&ecirc;n phần th&acirc;n &aacute;o mang đến vẻ đẹp kh&aacute;c biệt, đầy tinh tế. Tay &aacute;o c&oacute; thể t&ugrave;y biến tay ngắn hoặc tay d&agrave;i t&ugrave;y theo sở th&iacute;ch. Phong c&aacute;ch đơn giản nhưng kh&ocirc;ng k&eacute;m phần sang trọng, rất ph&ugrave; hợp với những người y&ecirc;u th&iacute;ch sự tối giản nhưng vẫn muốn nổi bật.</span></div>
 <div style="text-align: justify;;">
 	<span style="font-size: 16px;;"><strong>Chất liệu m&egrave; H&agrave;n Quốc co gi&atilde;n 4 chiều: </strong><a href="./san-pham-393e741f6fad4394.html"><span style="color:#ffbe00;;">Mẫu quần &aacute;o đua xe đạp cao cấp</span></a> n&agrave;y sử dụng chất liệu m&egrave; H&agrave;n Quốc cao cấp với đặc t&iacute;nh thấm h&uacute;t mồ h&ocirc;i hiệu quả v&agrave; co gi&atilde;n 4 chiều, mang lại cảm gi&aacute;c thoải m&aacute;i khi vận động. Chất liệu mềm mại, nhẹ nh&agrave;ng, giữ form tốt, kh&ocirc;ng x&ugrave; l&ocirc;ng v&agrave; kh&ocirc;ng phai m&agrave;u, gi&uacute;p &aacute;o lu&ocirc;n đẹp sau nhiều lần giặt.</span></div>
 <div style="text-align: justify;;">
@@ -570,6 +570,7 @@ setTimeout(function() {
                                         <label class="dny-form-label">Họ và tên của bạn</label>
                                         <input type="text" class="dny-form-input" id="hoten" placeholder="Nhập họ tên của bạn">
                                     </div>   
+                                    <div class="dny-form-group" style="margin-bottom:15px"><label class="dny-form-label" for="dny-email">Email (không bắt buộc)</label><input class="dny-form-input" id="dny-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="Ví dụ tenban@gmail.com"></div>
                                     <div class="dny-form-row">
                                         <div class="dny-form-group">
                                             <label class="dny-form-label">Số điện thoại / Zalo</label>
@@ -599,6 +600,9 @@ $(document).ready(function() {
         let phone = $('#dny-phone').val().trim();
         let quantity = $('#dny-quantity').val().trim();
         let note = $('#dny-note').val().trim();
+        const emailInput = document.getElementById('dny-email');
+        if (!emailInput.reportValidity()) return false;
+        const email = emailInput.value.trim();
         let hoten = $('#hoten').val().trim();
 
         // 2. Các biểu thức quy tắc (Regex)
@@ -640,7 +644,7 @@ $(document).ready(function() {
             data: {
                 sdt: phone,
                 soluong: quantity,
-                ghichu: note,
+                ghichu: email ? note + '\nEmail: ' + email : note,
 				hoten: hoten,
                 product: 'MẪU ÁO XE ĐẠP THIẾT KẾ THEO YÊU CẦU | DNY BIKE-2412100020' // 
             },
@@ -651,7 +655,7 @@ $(document).ready(function() {
                 // Giả sử server trả về json có status 'success'
              //   alert('Gửi yêu cầu tư vấn thành công! Chúng tôi sẽ liên hệ lại sớm.');
                 // Xóa trắng form sau khi gửi
-                $('#dny-phone, #dny-quantity, #dny-note').val('');
+                $('#dny-phone, #dny-quantity, #dny-note, #dny-email').val('');
             },
             error: function() {
                 alert('Có lỗi xảy ra, vui lòng thử lại sau.');

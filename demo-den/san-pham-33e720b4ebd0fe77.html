@@ -539,7 +539,7 @@ setTimeout(function() {
                                         });
                                     });
                                 </script>
-                </ul><div class="dny-contact-row"><a class="dny-product-contact" href="tel:0909362079">Gọi hotline 0909 362 079</a><a class="dny-product-contact" href="tel:0906362079">0906 362 079</a><a class="dny-product-contact" href="https://zalo.me/0909362079">Chat qua Zalo</a></div>  
+                </ul><div class="dny-contact-row"><a class="dny-product-contact" href="tel:0909362079">Gọi hotline 0909 362 079</a><a class="dny-product-contact" href="https://zalo.me/0909362079">Chat qua Zalo</a></div>
                   <div class="box_mota">
                   	<div style="text-align: justify;;">
 	<h2>
@@ -573,6 +573,7 @@ setTimeout(function() {
                                         <label class="dny-form-label">Họ và tên của bạn</label>
                                         <input type="text" class="dny-form-input" id="hoten" placeholder="Nhập họ tên của bạn">
                                     </div>   
+                                    <div class="dny-form-group" style="margin-bottom:15px"><label class="dny-form-label" for="dny-email">Email (không bắt buộc)</label><input class="dny-form-input" id="dny-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="Ví dụ tenban@gmail.com"></div>
                                     <div class="dny-form-row">
                                         <div class="dny-form-group">
                                             <label class="dny-form-label">Số điện thoại / Zalo</label>
@@ -602,6 +603,9 @@ $(document).ready(function() {
         let phone = $('#dny-phone').val().trim();
         let quantity = $('#dny-quantity').val().trim();
         let note = $('#dny-note').val().trim();
+        const emailInput = document.getElementById('dny-email');
+        if (!emailInput.reportValidity()) return false;
+        const email = emailInput.value.trim();
         let hoten = $('#hoten').val().trim();
 
         // 2. Các biểu thức quy tắc (Regex)
@@ -643,7 +647,7 @@ $(document).ready(function() {
             data: {
                 sdt: phone,
                 soluong: quantity,
-                ghichu: note,
+                ghichu: email ? note + '\nEmail: ' + email : note,
 				hoten: hoten,
                 product: 'ÁO BÓNG ĐÁ TỰ THIẾT KẾ | DNY 2411140009' // 
             },
@@ -654,7 +658,7 @@ $(document).ready(function() {
                 // Giả sử server trả về json có status 'success'
              //   alert('Gửi yêu cầu tư vấn thành công! Chúng tôi sẽ liên hệ lại sớm.');
                 // Xóa trắng form sau khi gửi
-                $('#dny-phone, #dny-quantity, #dny-note').val('');
+                $('#dny-phone, #dny-quantity, #dny-note, #dny-email').val('');
             },
             error: function() {
                 alert('Có lỗi xảy ra, vui lòng thử lại sau.');

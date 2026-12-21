@@ -18,6 +18,7 @@
       'Chào DNY SPORT, tôi muốn nhận báo giá đặt may.',
       'Họ tên: ' + fields.customer.value.trim(),
       'Điện thoại / Zalo: ' + phone,
+      ...(fields.email?.value.trim() ? ['Email: ' + fields.email.value.trim()] : []),
       'Số lượng: ' + fields.quantity.value,
       'Môn / Loại áo: ' + fields.sport.value,
       'Nơi nhận: ' + fields.city.value.trim(),
