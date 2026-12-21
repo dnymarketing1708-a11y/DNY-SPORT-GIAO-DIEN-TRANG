@@ -1,0 +1,30 @@
+/* Article typography shared by the legacy pages, resources and news reader. */
+html body :is(.title_caten h1, .reader article header h1, .dny-resource h1) {
+  font: 700 clamp(24px, 3vw, 32px)/1.3 Arial, sans-serif;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+  margin: 12px 0 20px;
+}
+html body .title_caten:has(h1) { margin-bottom: 0; }
+.title_caten:has(h1) + br { display: none; }
+html body .theh:has(> .dny-copy) { padding-top: 0; }
+html body .dny-copy {
+  font: 400 16px/1.7 Arial, sans-serif;
+  text-align: left;
+}
+html body .dny-copy :is(p, div, li, td, th, blockquote) {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+html body .dny-copy :is(b,strong) { font-weight: 700; }
+html body .dny-copy :is(h2,h3,h4) { font-family: Arial, sans-serif; font-weight: 700; }
+html body .dny-copy h2 { font-size: clamp(20px, 2vw, 24px); }
+html body .dny-copy h3 { font-size: 19px; }
+html body .dny-copy h4 { font-size: 17px; }
+html body .dny-copy > .dny-intro-title {
+  font: 700 clamp(18px, 1.8vw, 22px)/1.45 Arial, sans-serif;
+  margin: 0 0 1rem;
+  color: #102b4e;
+  text-wrap: balance;
+}
