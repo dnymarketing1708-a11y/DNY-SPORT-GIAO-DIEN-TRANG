@@ -1,0 +1,62 @@
+#dang-ky-bao-gia {
+  box-sizing:border-box; width:min(1096px,calc(100% - 64px)); margin:0 auto 56px;
+  padding:clamp(22px,3vw,40px); display:grid; grid-template-columns: .85fr 1.15fr;
+  gap:clamp(26px,3vw,48px); border-radius:20px; overflow:hidden; position:relative;
+  background:linear-gradient(122deg,#073670,#0758c9 65%,#0875da);
+  font:16px/1.55 Arial,sans-serif; text-align:left; scroll-margin-top:110px;
+}
+.dq *, .dq *::before { box-sizing:border-box }
+.dq [hidden] { display:none!important }
+.dq .dq-info { color:#fff; position:relative; padding:18px 0; min-width:0 }
+.dq-info::before { content:""; position:absolute; inset:auto 0 -72px auto; width:96%; height:220px;
+  transform:skew(-32deg); background:linear-gradient(90deg,transparent 28%,#ffffff09 28% 50%,transparent 50% 53%,#ffffff0f 53% 65%,transparent 65% 68%,#ffffff12 68% 75%,transparent 75%); pointer-events:none }
+#dang-ky-bao-gia .dq-info h2 { color:white; font:700 clamp(28px,2.5vw,36px)/1.2 Arial,sans-serif; letter-spacing:-.6px; margin:0 0 18px; text-align:left }
+.dq .dq-info p { margin:0; color:#eff6ff }
+.dq .dq-info ul { padding:0; margin:28px 0; list-style:none; display:grid; gap:15px }
+.dq-info li { display:flex; gap:12px; align-items:flex-start; color:white }
+.dq-info li::before { content:"✓"; background:white; color:#0758c9; font:bold 15px/22px Arial; flex:0 0 22px; text-align:center; border-radius:50% }
+.dq-hot { border-top:1px solid #ffffff52; padding-top:22px; position:relative }
+.dq .dq-hot a { display:inline-block; color:white; font-weight:700; margin:6px 12px 0 0; text-decoration:underline; text-underline-offset:4px }
+.dq .dq-hot a:first-of-type { font-size:23px; text-decoration:none }
+.dq-card { background:white; border-radius:15px; padding:clamp(20px,2.3vw,32px); min-width:0; position:relative; color:#102a4a; box-shadow:0 10px 32px #06265029 }
+.dq .dq-card h3 { font:700 23px/1.25 Arial,sans-serif; color:#102a4a; margin:0; text-align:left }
+.dq-card p,.dq-card small { color:#475973; font:14px/1.5 Arial,sans-serif; margin:6px 0 18px }
+.dq-card b { color:#be1828 }
+#dq-form { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; padding:0; margin:0 }
+.dq-wide { grid-column:1/-1 }
+.dq-card label { display:block; min-width:0; margin:0; color:#102a4a; font:700 15px/1.4 Arial,sans-serif }
+.dq-card :is(input:not([type=checkbox]),select,textarea) {
+  display:block; width:100%; min-width:0; margin:6px 0 0; padding:11px 12px; min-height:46px;
+  border:1px solid #b8c8dc; border-radius:8px; background:#fff; color:#102a4a;
+  font:400 16px/1.4 Arial,sans-serif; resize:vertical; scroll-margin:130px 0 100px;
+}
+.dq-card ::placeholder { color:#60728a; opacity:1 }
+.dq-card .dq-agree { display:flex; gap:10px; font-weight:400; font-size:14px; align-items:flex-start; cursor:pointer }
+.dq-agree input { flex:none; width:18px; height:18px; margin:1px 0; accent-color:#0758c9 }
+.dq :focus-visible { outline:3px solid #469bff; outline-offset:2px }
+.dq-card button,.dq-card .dq-mail { display:block; border:0; cursor:pointer; text-decoration:none; background:#0758c9; color:white; padding:14px; text-align:center; border-radius:9px; font:700 16px/1.4 Arial,sans-serif }
+.dq-card button:hover,.dq-card .dq-mail:hover { background:#073e8d }
+.dq-card small { text-align:center; margin:-6px 0 0; font-size:13px }
+#dq-review { margin-top:18px }
+.dq-options { display:flex; align-items:center; flex-wrap:wrap; justify-content:center; gap:12px; margin:15px 0 }
+.dq-card .dq-options button,.dq-card .dq-edit { color:#064ca8; background:#eef5ff; font-size:14px }
+.dq-card .dq-edit { background:none; padding-left:0 }
+.dq-options a { color:#064ca8; font-weight:bold }
+.dq-card [role=status] { font-size:14px }
+@media(min-width:761px) and (max-width:1399px) {
+  #dang-ky-bao-gia { width:min(1096px,calc(100% - 180px)); margin-right:max(150px,calc(50% - 548px)) }
+}
+@media(max-width:1090px) {
+  #dang-ky-bao-gia { grid-template-columns:minmax(0,1fr); gap:20px }
+  .dq .dq-info { padding:0 }
+  .dq-info::before { display:none }
+  .dq .dq-info ul { margin:20px 0; gap:10px }
+  .dq-hot { padding-top:12px }
+}
+@media(max-width:760px) {
+  #dang-ky-bao-gia { width:calc(100% - 24px); padding:20px 12px 12px; border-radius:15px; margin-bottom:30px }
+  .dq .dq-info { padding:4px 8px }
+  .dq-card { padding:18px 14px }
+  .dq-info::before { display:none }
+}
+@media(max-width:580px) { #dq-form { grid-template-columns:minmax(0,1fr); gap:14px } }
