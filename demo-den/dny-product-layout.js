@@ -195,36 +195,7 @@
       <a href="ly-do-chon-chung-toi.html">Tìm hiểu về hợp tác với DNY SPORT</a>
     </section>
   </div>
-</div><div class="dny-related-categories"><p>Ngoài đặt may <span data-product-category></span> theo yêu cầu khách hàng, DNY SPORT nhận đặt may các loại <a href="index.html">quần áo thể thao</a> theo yêu cầu như sau.</p><ul><li><a href="./danh-muc-ao-hoodie.html">&#193;o hoodie</a></li>
-<li><a href="./danh-muc-quan-ao-truot-patin.html">Quần &#225;o trượt patin</a></li>
-<li><a href="./danh-muc-dong-phuc-ao-lop.html">Đồng phục &#225;o lớp</a></li>
-<li><a href="./danh-muc-ao-game-thu-esport.html">&#193;o game thủ esport</a></li>
-<li><a href="./danh-muc-ao-bowling.html">&#193;o bowling</a></li>
-<li><a href="./danh-muc-ao-chong-nang.html">&#193;o chống nắng</a></li>
-<li><a href="./danh-muc-ao-chay-bo.html">&#193;o chạy bộ</a></li>
-<li><a href="./danh-muc-ao-bong-bau-duc.html">&#193;o b&#243;ng bầu dục</a></li>
-<li><a href="./danh-muc-ao-cau-ca.html">&#193;o c&#226;u c&#225;</a></li>
-<li><a href="./danh-muc-ao-bida.html">&#193;o bida</a></li>
-<li><a href="./danh-muc-ao-bong-da.html">&#193;o b&#243;ng đ&#225;</a></li>
-<li><a href="./danh-muc-ao-bong-ro.html">&#193;o b&#243;ng rổ</a></li>
-<li><a href="./danh-muc-quan-ao-thu-mon.html">Quần &#225;o thủ m&#244;n</a></li>
-<li><a href="https://dny.com.vn/quan-ao-trong-tai.html">Quần &#225;o trọng t&#224;i</a></li>
-<li><a href="./danh-muc-ao-cau-long.html">&#193;o cầu l&#244;ng</a></li>
-<li><a href="./danh-muc-ao-pickleball.html">&#193;o pickleball</a></li>
-<li><a href="./danh-muc-ao-bong-chuyen.html">&#193;o b&#243;ng chuyền</a></li>
-<li><a href="https://dny.com.vn/ao-tennis.html">&#193;o tennis</a></li>
-<li><a href="./danh-muc-ao-bong-chay.html">&#193;o b&#243;ng ch&#224;y</a></li>
-<li><a href="https://dny.com.vn/ao-bong-nem.html">&#193;o b&#243;ng n&#233;m</a></li>
-<li><a href="./danh-muc-ao-polo-t-shirt.html">&#193;o polo – &#193;o T-shirt</a></li>
-<li><a href="https://dny.com.vn/ao-runner.html">&#193;o runner</a></li>
-<li><a href="./danh-muc-ao-cua-ro-xe-dap.html">&#193;o cua-rơ xe đạp</a></li>
-<li><a href="https://dny.com.vn/ao-dien-kinh.html">&#193;o điền kinh</a></li>
-<li><a href="./danh-muc-ao-tap-gym.html">Quần tập Gym</a></li>
-<li><a href="./danh-muc-ao-khoac.html">&#193;o kho&#225;c</a></li>
-<li><a href="./danh-muc-quan-muay-thai.html">Quần Muay Thai</a></li>
-<li><a href="https://dny.com.vn/quan-vay-tennis.html">Quần/V&#225;y tennis</a></li>
-<li><a href="./danh-muc-dong-phuc-hoc-sinh.html">Đồng phục học sinh</a></li>
-<li><a href="https://dny.com.vn/dong-phuc-cong-so.html">Đồng phục c&#244;ng sở</a></li></ul></div>`;
+</div>`;
   const lower = orderTemplate.content;
   const newHeadings = Array.from(lower.querySelectorAll('h2'));
   const prefixes = [/^bang_gi/, /^(dny_sport_cam|cam_ket)/, /^loi_ch/, /^dny_sport_don/, /^dny_sport_dong/];
@@ -237,8 +208,11 @@
       if (link.title === '#' + heading.id) link.textContent = heading.textContent;
     }
   });
-  const related = lower.querySelector('.dny-related-categories');
-  related.querySelector('[data-product-category]').textContent = category || 'trang phục thể thao';
+  const related = document.querySelector('.dny-related-note');
+  if (related) {
+    related.classList.add('dny-related-categories');
+    lower.append(related);
+  }
   const firstOld = oldSections.find(Boolean);
   if (firstOld) {
     // Legacy articles sometimes use extra headings inside the order or shop copy.
